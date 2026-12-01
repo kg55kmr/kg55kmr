@@ -125,6 +125,7 @@ import { Route as EducationalWorkCaPrimroseIndexRouteImport } from './routes/edu
 import { Route as EducationalWorkCaPrimroseCharterRouteImport } from './routes/educational-work/ca-primrose.charter'
 import { Route as EducationalWorkCaPrimroseConditionsForEffectivenessRouteImport } from './routes/educational-work/ca-primrose.conditions-for-effectiveness'
 import { Route as EducationalWorkCaPrimroseDirectionsRouteImport } from './routes/educational-work/ca-primrose.directions'
+import { Route as EducationalWorkCaPrimroseEventsRouteImport } from './routes/educational-work/ca-primrose.events'
 import { Route as EducationalWorkCaPrimroseRulesRouteImport } from './routes/educational-work/ca-primrose.rules'
 import { Route as EducationalWorkCaPrimroseStructureRouteImport } from './routes/educational-work/ca-primrose.structure'
 import { Route as EducationalWorkCareerGuidanceWorkIndexRouteImport } from './routes/educational-work/career-guidance-work.index'
@@ -851,6 +852,12 @@ const EducationalWorkCaPrimroseDirectionsRoute =
     path: '/ca-primrose/directions',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
+const EducationalWorkCaPrimroseEventsRoute =
+  EducationalWorkCaPrimroseEventsRouteImport.update({
+    id: '/ca-primrose/events',
+    path: '/ca-primrose/events',
+    getParentRoute: () => EducationalWorkRouteRoute,
+  } as any)
 const EducationalWorkCaPrimroseRulesRoute =
   EducationalWorkCaPrimroseRulesRouteImport.update({
     id: '/ca-primrose/rules',
@@ -1502,6 +1509,7 @@ export interface FileRoutesByFullPath {
   '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
   '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
+  '/educational-work/ca-primrose/events': typeof EducationalWorkCaPrimroseEventsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
   '/educational-work/career-guidance-work/announcements': typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
@@ -1690,6 +1698,7 @@ export interface FileRoutesByTo {
   '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
   '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
+  '/educational-work/ca-primrose/events': typeof EducationalWorkCaPrimroseEventsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
   '/educational-work/career-guidance-work/announcements': typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
@@ -1892,6 +1901,7 @@ export interface FileRoutesById {
   '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
   '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
+  '/educational-work/ca-primrose/events': typeof EducationalWorkCaPrimroseEventsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
   '/educational-work/career-guidance-work/announcements': typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
@@ -2094,6 +2104,7 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/charter'
     | '/educational-work/ca-primrose/conditions-for-effectiveness'
     | '/educational-work/ca-primrose/directions'
+    | '/educational-work/ca-primrose/events'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
     | '/educational-work/career-guidance-work/announcements'
@@ -2282,6 +2293,7 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/charter'
     | '/educational-work/ca-primrose/conditions-for-effectiveness'
     | '/educational-work/ca-primrose/directions'
+    | '/educational-work/ca-primrose/events'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
     | '/educational-work/career-guidance-work/announcements'
@@ -2483,6 +2495,7 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/charter'
     | '/educational-work/ca-primrose/conditions-for-effectiveness'
     | '/educational-work/ca-primrose/directions'
+    | '/educational-work/ca-primrose/events'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
     | '/educational-work/career-guidance-work/announcements'
@@ -3401,6 +3414,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EducationalWorkCaPrimroseDirectionsRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
+    '/educational-work/ca-primrose/events': {
+      id: '/educational-work/ca-primrose/events'
+      path: '/ca-primrose/events'
+      fullPath: '/educational-work/ca-primrose/events'
+      preLoaderRoute: typeof EducationalWorkCaPrimroseEventsRouteImport
+      parentRoute: typeof EducationalWorkRouteRoute
+    }
     '/educational-work/ca-primrose/rules': {
       id: '/educational-work/ca-primrose/rules'
       path: '/ca-primrose/rules'
@@ -4143,6 +4163,7 @@ interface EducationalWorkRouteRouteChildren {
   EducationalWorkCaPrimroseCharterRoute: typeof EducationalWorkCaPrimroseCharterRoute
   EducationalWorkCaPrimroseConditionsForEffectivenessRoute: typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   EducationalWorkCaPrimroseDirectionsRoute: typeof EducationalWorkCaPrimroseDirectionsRoute
+  EducationalWorkCaPrimroseEventsRoute: typeof EducationalWorkCaPrimroseEventsRoute
   EducationalWorkCaPrimroseRulesRoute: typeof EducationalWorkCaPrimroseRulesRoute
   EducationalWorkCaPrimroseStructureRoute: typeof EducationalWorkCaPrimroseStructureRoute
   EducationalWorkCareerGuidanceWorkAnnouncementsRoute: typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
@@ -4187,6 +4208,7 @@ const EducationalWorkRouteRouteChildren: EducationalWorkRouteRouteChildren = {
     EducationalWorkCaPrimroseConditionsForEffectivenessRoute,
   EducationalWorkCaPrimroseDirectionsRoute:
     EducationalWorkCaPrimroseDirectionsRoute,
+  EducationalWorkCaPrimroseEventsRoute: EducationalWorkCaPrimroseEventsRoute,
   EducationalWorkCaPrimroseRulesRoute: EducationalWorkCaPrimroseRulesRoute,
   EducationalWorkCaPrimroseStructureRoute:
     EducationalWorkCaPrimroseStructureRoute,

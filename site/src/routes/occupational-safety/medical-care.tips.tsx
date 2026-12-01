@@ -16,5 +16,5 @@ const items = import.meta.glob<Post>("./-medical-care.tips/*/*.tsx", {
 });
 
 function RouteComponent() {
-  return <Posts items={items} id={Route.useSearch().id} />;
+  return <Posts items={items} postId={Route.useSearch().id} />;
 }

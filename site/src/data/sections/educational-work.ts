@@ -5,6 +5,7 @@ import {
   BookOpen,
   BookText,
   Briefcase,
+  CalendarClock,
   Compass,
   FileCheck,
   FileText,
@@ -145,7 +146,7 @@ export const educationalWork = [
         ],
       },
       {
-        groupTitle: 'Дитяче об\'єднання "Первоцвіт"',
+        groupTitle: 'ДЮГО "Первоцвіт"',
         items: [
           { to: "/educational-work/ca-primrose", icon: Flower2 },
           { to: "/educational-work/ca-primrose/charter", icon: FileText },
@@ -155,6 +156,10 @@ export const educationalWork = [
           {
             to: "/educational-work/ca-primrose/conditions-for-effectiveness",
             icon: Zap,
+          },
+          {
+            to: "/educational-work/ca-primrose/events",
+            icon: CalendarClock,
           },
         ],
       },

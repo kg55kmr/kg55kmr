@@ -22,6 +22,6 @@ const items = import.meta.glob<Post>(
 
 function RouteComponent() {
   const { id } = Route.useSearch();
-  return <Posts items={items} id={id} />;
+  return <Posts items={items} postId={id} />;
 }
 

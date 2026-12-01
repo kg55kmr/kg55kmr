@@ -4,9 +4,16 @@ import { type PropsWithChildren, type ReactElement } from "react";
 import { useSticky } from "~/hooks/use-sticky";
 import { ExternalLink } from "./link";
 
+export type Post = {
+  title: string;
+  preview: string;
+  url?: string;
+  content?: ReactElement | (() => ReactElement);
+};
+
 type PostsProps = {
   items: Record<string, Post>;
-  id?: number;
+  postId?: number;
 };
 
 export function Posts(props: PostsProps) {
@@ -15,27 +22,10 @@ export function Posts(props: PostsProps) {
     .map((v) => v[1]);
 
   const itemsLen = items.length;
-  const ref = useSticky();
 
-  if (props.id) {
-    const item = items[itemsLen - props.id];
-
-    return (
-      <div>
-        <div
-          ref={ref}
-          className="z-1 -mx-(--main-offset) mb-5 flex items-center border-y bg-slate-100 p-2"
-        >
-          <Link to="." resetScroll={false} search={{ id: undefined }}>
-            <ArrowLeft className="size-8" />
-          </Link>
-          <h1 className="font-roboto-condensed flex-1 text-center text-3xl">
-            {item.title}
-          </h1>
-        </div>
-        {item.content && <div className="content">{item.content}</div>}
-      </div>
-    );
+  if (props.postId) {
+    const post = items[itemsLen - props.postId];
+    return <ViewPost post={post} />;
   }
 
   return (
@@ -57,6 +47,30 @@ export function Posts(props: PostsProps) {
           </DynamicLink>
         );
       })}
+    </div>
+  );
+}
+
+function ViewPost({ post }: { post: Post }) {
+  const ref = useSticky();
+  return (
+    <div>
+      <div
+        ref={ref}
+        className="z-1 -mx-(--main-offset) mb-5 flex items-center border-y bg-slate-100 p-2"
+      >
+        <Link to="." resetScroll={false} search={{ id: undefined }}>
+          <ArrowLeft className="size-8" />
+        </Link>
+        <h1 className="font-roboto-condensed flex-1 text-center text-3xl">
+          {post.title}
+        </h1>
+      </div>
+      {post.content && (
+        <div className="content">
+          {typeof post.content === "function" ? <post.content /> : post.content}
+        </div>
+      )}
     </div>
   );
 }
@@ -88,10 +102,3 @@ function DynamicLink(props: PropsWithChildren<{ post: Post; id: number }>) {
 export function definePost(post: Post) {
   return post;
 }
-
-export type Post = {
-  title: string;
-  preview: string;
-  url?: string;
-  content?: ReactElement;
-};

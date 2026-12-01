@@ -2,10 +2,17 @@ import type { Class } from "distance-learning";
 import type { YouTubeItem } from "~/server/youtube";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { getImagesSize } from "~/lib/images";
-import { getYouTubePlayList } from "~/server/server-fn";
+import { getPost, getYouTubePlayList } from "~/server/server-fn";
 import { getPostImages } from "~/server/server-fn";
 import { getImages } from "~/server/server-fn";
 import { getGoogleSheet } from "~/server/server-fn";
+
+export function usePost(type: string, id: string) {
+  return useSuspenseQuery({
+    queryKey: ["post", type, id],
+    queryFn: () => getPost({ data: { type, id } }),
+  }).data;
+}
 
 export function useImages(path: string) {
   return useSuspenseQuery({

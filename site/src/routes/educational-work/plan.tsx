@@ -10,6 +10,6 @@ export const Route = createFileRoute("/educational-work/plan")({
 
 function RouteComponent() {
   return (
-    <Embed src="https://docs.google.com/document/d/1KSXlnhPwTR1-63HymfXNCZdkqjP0W_CU/preview" />
+    <Embed src="https://drive.google.com/file/d/13obRdZlOjj_JsPpaE5KAKNdaqE7MQ1V4/preview" />
   );
 }

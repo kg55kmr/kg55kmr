@@ -5,6 +5,7 @@ export const Route = createFileRoute("/educational-work/ma-class-teachers")({
   component: RouteComponent,
   staticData: {
     title: "МО класних керівників",
+    dev: true,
   },
 });
 

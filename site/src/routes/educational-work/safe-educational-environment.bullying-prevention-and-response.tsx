@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { FileText } from "lucide-react";
 import { ExternalLink } from "~/components/link";
+import { type Group, groups } from "~/data/bullying";
 
 export const Route = createFileRoute(
   "/educational-work/safe-educational-environment/bullying-prevention-and-response",
@@ -10,60 +12,39 @@ export const Route = createFileRoute(
   },
 });
 
-const documents = [
-  {
-    title:
-      "Положення про запобігання і протидію насильству та жорстокому поводженню з дітьми",
-    url: "https://drive.google.com/file/d/1s_yen3VjMJ10bid-07MygswJebe6kBbn/view",
-  },
-  {
-    title:
-      "Щодо впровадження в закладі заходів спрямованих на запобігання та протидію булінгу",
-    url: "https://drive.google.com/file/d/1EpfHUNfyDTL4QlIP5FsHpkylD6qRQQ1j/view",
-  },
-  {
-    title: "Правила поведінки здобувачів освіти у КГ №55 КМР",
-    url: "https://drive.google.com/file/d/1wjy8ugpCRuLuZ5HEojj06Dg_RGWJZlN4/view",
-  },
-  {
-    title:
-      "План заходів, спрямованих на запобігання та протидію булінгу (цькуванню) в КГ №55 КМР",
-    url: "https://drive.google.com/file/d/1ETRbZOmT6TQ9qs-g292jxVBgfUFjiDsd/view",
-  },
-  {
-    title:
-      "Порядок подання та розгляду (з дотриманням конфіденційності) заяв про випадки булінгу (цькуванню) в закладі освіти",
-    url: "https://drive.google.com/file/d/1hIx9yBrFoV2MFYyJ3QObu1O2keKPJ6QT/view",
-  },
-  {
-    title:
-      "Порядок реагування на доведені випадки булінгу (цькуванню) в закладі освіти та відповідальність осіб, причетних до булінгу (цькуванню)",
-    url: "https://drive.google.com/file/d/1GfQEehKmX6or04AJQALIT1E1iVkSTIwr/view",
-  },
-  {
-    title: "Порядок дій щодо запобігання і протидії булінгу в закладі освіти",
-    url: "https://drive.google.com/file/d/1ygfzK4R5x81BSJpPguu9oWJ0oEkH0oj6/view",
-  },
-  {
-    title: "Порядок у разі вчинення учнями правопорушень та злочинів",
-    url: "https://drive.google.com/file/d/177PoqdyhdI5Io1ew0EzrBg-KklMnnSp5/view",
-  },
-  {
-    title: "Зразок заяви про випадки булінгу (цькуванню)",
-    url: "https://drive.google.com/file/d/1PrCmOcfCVmFFNDTablKC4CPHaaaWKoDa/view",
-  },
-];
-
-function RouteComponent() {
+function DocumentGroup({ group }: { group: Group }) {
   return (
-    <div className="content">
-      <ul>
-        {documents.map((d) => (
-          <li key={d.url}>
-            <ExternalLink href={d.url}>{d.title}</ExternalLink>
+    <section className="flex flex-col gap-3">
+      <div>
+        <h1 className="font-roboto-condensed text-lg font-bold">
+          {group.title}
+        </h1>
+      </div>
+      <ul className="flex flex-col gap-2">
+        {group.documents.map((d) => (
+          <li
+            key={d.url}
+            className="flex items-center gap-3 rounded-xl border border-slate-200 p-3"
+          >
+            <FileText className="size-10 shrink-0 rounded-2xl bg-blue-100 p-2 text-blue-500" />
+            <div className="min-w-0">
+              <ExternalLink href={d.url} unstyled>
+                {d.title}
+              </ExternalLink>
+            </div>
           </li>
         ))}
       </ul>
+    </section>
+  );
+}
+
+function RouteComponent() {
+  return (
+    <div className="flex flex-col gap-8">
+      {groups.map((g) => (
+        <DocumentGroup key={g.title} group={g} />
+      ))}
     </div>
   );
 }

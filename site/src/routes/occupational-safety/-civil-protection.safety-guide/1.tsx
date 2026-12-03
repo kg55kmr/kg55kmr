@@ -1,4 +1,5 @@
 import { definePost } from "~/components/posts";
+import image from "./1.jpg";
 
 export default definePost({
   title: "Ожеледиця",
@@ -6,6 +7,7 @@ export default definePost({
     "Пам'ятка про безпечну поведінку під час ожеледиці: вибір взуття та підручні льодоступи, техніка ходьби, обережність поблизу будівель і бурульок та рекомендації для груп ризику.",
   content: (
     <div className="content">
+      <img src={image} className="mx-auto w-130" />
       <p>
         Щорічно Міністерством охорони здоров'я України реєструється статистика
         травмувань, пов'язаних з ожеледдю: за небезпечний сезон лікарі надають

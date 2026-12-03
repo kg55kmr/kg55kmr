@@ -1,4 +1,5 @@
 import { definePost } from "~/components/posts";
+import image from "./4.jpg";
 
 export default definePost({
   title: "Перші дії при пожежі в побуті",
@@ -6,6 +7,8 @@ export default definePost({
     "Пам'ятка про першочергові дії під час побутової пожежі: виклик рятувальників за номером «101», використання вогнегасників і пожежних кранів та безпечна евакуація із задимленого приміщення.",
   content: (
     <div className="content">
+      <img src={image} className="mx-auto w-170" />
+
       <p>
         Щорічно внаслідок пожеж гине та страждає значна кількість людей. В дим
         та попіл перетворюються матеріальні цінності.

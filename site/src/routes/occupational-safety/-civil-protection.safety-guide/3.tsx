@@ -1,4 +1,5 @@
 import { definePost } from "~/components/posts";
+import image from "./3.jpg";
 
 export default definePost({
   title: "Безпека на льоду",
@@ -6,6 +7,7 @@ export default definePost({
     "Пам'ятка про безпечну поведінку на льоду взимку: товщина та колір криги, правила пересування й зимової риболовлі, а також алгоритм дій, якщо людина провалилася під лід.",
   content: (
     <div className="content">
+      <img src={image} className="mx-auto w-130" />
       <p>
         В зимовий час особливу занепокоєність викликає загибель людей на льоду.
         Найчастіше це настає із-за необачності, знехтування елементарних правил

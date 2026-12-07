@@ -134,6 +134,7 @@ import { Route as EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRout
 import { Route as EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRouteImport } from './routes/educational-work/career-guidance-work.student-career-guidance-card'
 import { Route as EducationalWorkCareerGuidanceWorkUsefulInformationRouteImport } from './routes/educational-work/career-guidance-work.useful-information'
 import { Route as EducationalWorkFalconDzhuraIndexRouteImport } from './routes/educational-work/falcon-dzhura.index'
+import { Route as EducationalWorkFalconDzhuraGuidelinesRouteImport } from './routes/educational-work/falcon-dzhura.guidelines'
 import { Route as EducationalWorkFalconDzhuraPatrolsRouteImport } from './routes/educational-work/falcon-dzhura.patrols'
 import { Route as EducationalWorkFalconDzhuraRegulationRouteImport } from './routes/educational-work/falcon-dzhura.regulation'
 import { Route as EducationalWorkFalconDzhuraTermsRouteImport } from './routes/educational-work/falcon-dzhura.terms'
@@ -906,6 +907,12 @@ const EducationalWorkFalconDzhuraIndexRoute =
     path: '/falcon-dzhura/',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
+const EducationalWorkFalconDzhuraGuidelinesRoute =
+  EducationalWorkFalconDzhuraGuidelinesRouteImport.update({
+    id: '/falcon-dzhura/guidelines',
+    path: '/falcon-dzhura/guidelines',
+    getParentRoute: () => EducationalWorkRouteRoute,
+  } as any)
 const EducationalWorkFalconDzhuraPatrolsRoute =
   EducationalWorkFalconDzhuraPatrolsRouteImport.update({
     id: '/falcon-dzhura/patrols',
@@ -1516,6 +1523,7 @@ export interface FileRoutesByFullPath {
   '/educational-work/career-guidance-work/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
   '/educational-work/career-guidance-work/student-career-guidance-card': typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
   '/educational-work/career-guidance-work/useful-information': typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
   '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
   '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
   '/educational-work/falcon-dzhura/terms': typeof EducationalWorkFalconDzhuraTermsRoute
@@ -1705,6 +1713,7 @@ export interface FileRoutesByTo {
   '/educational-work/career-guidance-work/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
   '/educational-work/career-guidance-work/student-career-guidance-card': typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
   '/educational-work/career-guidance-work/useful-information': typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
   '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
   '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
   '/educational-work/falcon-dzhura/terms': typeof EducationalWorkFalconDzhuraTermsRoute
@@ -1908,6 +1917,7 @@ export interface FileRoutesById {
   '/educational-work/career-guidance-work/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
   '/educational-work/career-guidance-work/student-career-guidance-card': typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
   '/educational-work/career-guidance-work/useful-information': typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
   '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
   '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
   '/educational-work/falcon-dzhura/terms': typeof EducationalWorkFalconDzhuraTermsRoute
@@ -2111,6 +2121,7 @@ export interface FileRouteTypes {
     | '/educational-work/career-guidance-work/new-challenges-and-prospects'
     | '/educational-work/career-guidance-work/student-career-guidance-card'
     | '/educational-work/career-guidance-work/useful-information'
+    | '/educational-work/falcon-dzhura/guidelines'
     | '/educational-work/falcon-dzhura/patrols'
     | '/educational-work/falcon-dzhura/regulation'
     | '/educational-work/falcon-dzhura/terms'
@@ -2300,6 +2311,7 @@ export interface FileRouteTypes {
     | '/educational-work/career-guidance-work/new-challenges-and-prospects'
     | '/educational-work/career-guidance-work/student-career-guidance-card'
     | '/educational-work/career-guidance-work/useful-information'
+    | '/educational-work/falcon-dzhura/guidelines'
     | '/educational-work/falcon-dzhura/patrols'
     | '/educational-work/falcon-dzhura/regulation'
     | '/educational-work/falcon-dzhura/terms'
@@ -2502,6 +2514,7 @@ export interface FileRouteTypes {
     | '/educational-work/career-guidance-work/new-challenges-and-prospects'
     | '/educational-work/career-guidance-work/student-career-guidance-card'
     | '/educational-work/career-guidance-work/useful-information'
+    | '/educational-work/falcon-dzhura/guidelines'
     | '/educational-work/falcon-dzhura/patrols'
     | '/educational-work/falcon-dzhura/regulation'
     | '/educational-work/falcon-dzhura/terms'
@@ -3477,6 +3490,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EducationalWorkFalconDzhuraIndexRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
+    '/educational-work/falcon-dzhura/guidelines': {
+      id: '/educational-work/falcon-dzhura/guidelines'
+      path: '/falcon-dzhura/guidelines'
+      fullPath: '/educational-work/falcon-dzhura/guidelines'
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraGuidelinesRouteImport
+      parentRoute: typeof EducationalWorkRouteRoute
+    }
     '/educational-work/falcon-dzhura/patrols': {
       id: '/educational-work/falcon-dzhura/patrols'
       path: '/falcon-dzhura/patrols'
@@ -4170,6 +4190,7 @@ interface EducationalWorkRouteRouteChildren {
   EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute: typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
   EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute: typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
   EducationalWorkCareerGuidanceWorkUsefulInformationRoute: typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  EducationalWorkFalconDzhuraGuidelinesRoute: typeof EducationalWorkFalconDzhuraGuidelinesRoute
   EducationalWorkFalconDzhuraPatrolsRoute: typeof EducationalWorkFalconDzhuraPatrolsRoute
   EducationalWorkFalconDzhuraRegulationRoute: typeof EducationalWorkFalconDzhuraRegulationRoute
   EducationalWorkFalconDzhuraTermsRoute: typeof EducationalWorkFalconDzhuraTermsRoute
@@ -4220,6 +4241,8 @@ const EducationalWorkRouteRouteChildren: EducationalWorkRouteRouteChildren = {
     EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute,
   EducationalWorkCareerGuidanceWorkUsefulInformationRoute:
     EducationalWorkCareerGuidanceWorkUsefulInformationRoute,
+  EducationalWorkFalconDzhuraGuidelinesRoute:
+    EducationalWorkFalconDzhuraGuidelinesRoute,
   EducationalWorkFalconDzhuraPatrolsRoute:
     EducationalWorkFalconDzhuraPatrolsRoute,
   EducationalWorkFalconDzhuraRegulationRoute:

@@ -1,8 +1,10 @@
 export type RegulatoryDocuments = RegulatoryDocumentSection[];
+
 export type RegulatoryDocumentSection = {
   section: string;
   items: Item[] | RegulatoryDocumentSection[];
 };
+
 type Item = { title: string; url: string };
 
 export function isItem(

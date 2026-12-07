@@ -143,6 +143,7 @@ export const educationalWork = [
           { to: "/educational-work/falcon-dzhura/regulation", icon: Scroll },
           { to: "/educational-work/falcon-dzhura/terms", icon: Scroll },
           { to: "/educational-work/falcon-dzhura/patrols", icon: Users },
+          { to: "/educational-work/falcon-dzhura/guidelines", icon: Users },
         ],
       },
       {

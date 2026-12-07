@@ -24,7 +24,7 @@ function DocumentGroup({ group }: { group: Group }) {
         {group.documents.map((d) => (
           <li
             key={d.url}
-            className="flex items-center gap-3 rounded-xl border border-slate-200 p-3"
+            className="flex items-center gap-3 rounded-xl border border-slate-300 p-3"
           >
             <FileText className="size-10 shrink-0 rounded-2xl bg-blue-100 p-2 text-blue-500" />
             <div className="min-w-0">

@@ -135,7 +135,7 @@ function RouteComponent() {
         виховання.
       </p>
 
-      <p className="mt-8 rounded-3xl bg-emerald-50 p-6 text-lg sm:p-10">
+      <p className="mt-8 rounded-3xl bg-emerald-50 p-6 sm:p-10">
         <b className="mb-2 block text-2xl text-emerald-950">
           Екологічні ініціативи.
         </b>

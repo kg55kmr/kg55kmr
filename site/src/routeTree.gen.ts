@@ -45,6 +45,7 @@ import { Route as mainTextbooksRouteImport } from './routes/(main)/textbooks'
 import { Route as EducationalProcessIndexRouteImport } from './routes/educational-process/index'
 import { Route as EducationalProcessClassDistributionRouteImport } from './routes/educational-process/class-distribution'
 import { Route as EducationalProcessClassPeriodRouteImport } from './routes/educational-process/class-period'
+import { Route as EducationalProcessCompetitionRegulationsRouteImport } from './routes/educational-process/competition-regulations'
 import { Route as EducationalProcessEducationalProgramsRouteImport } from './routes/educational-process/educational-programs'
 import { Route as EducationalProcessEnrollmentTransfersGraduationRouteImport } from './routes/educational-process/enrollment-transfers-graduation'
 import { Route as EducationalProcessEvaluationCriteriaRouteImport } from './routes/educational-process/evaluation-criteria'
@@ -54,7 +55,6 @@ import { Route as EducationalProcessResultsOfTextbookSelectionRouteImport } from
 import { Route as EducationalProcessSitemapRouteImport } from './routes/educational-process/sitemap'
 import { Route as EducationalProcessSubjectWeeksRouteImport } from './routes/educational-process/subject-weeks'
 import { Route as EducationalProcessWorkPlanRouteImport } from './routes/educational-process/work-plan'
-import { Route as EducationalProcessChar1057ompetitionRegulationsRouteImport } from './routes/educational-process/сompetition-regulations'
 import { Route as EducationalWorkIndexRouteImport } from './routes/educational-work/index'
 import { Route as EducationalWorkAnnualSummaryRouteImport } from './routes/educational-work/annual-summary'
 import { Route as EducationalWorkMaClassTeachersRouteImport } from './routes/educational-work/ma-class-teachers'
@@ -396,6 +396,12 @@ const EducationalProcessClassPeriodRoute =
     path: '/class-period',
     getParentRoute: () => EducationalProcessRouteRoute,
   } as any)
+const EducationalProcessCompetitionRegulationsRoute =
+  EducationalProcessCompetitionRegulationsRouteImport.update({
+    id: '/competition-regulations',
+    path: '/competition-regulations',
+    getParentRoute: () => EducationalProcessRouteRoute,
+  } as any)
 const EducationalProcessEducationalProgramsRoute =
   EducationalProcessEducationalProgramsRouteImport.update({
     id: '/educational-programs',
@@ -450,12 +456,6 @@ const EducationalProcessWorkPlanRoute =
   EducationalProcessWorkPlanRouteImport.update({
     id: '/work-plan',
     path: '/work-plan',
-    getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
-const EducationalProcessChar1057ompetitionRegulationsRoute =
-  EducationalProcessChar1057ompetitionRegulationsRouteImport.update({
-    id: '/сompetition-regulations',
-    path: '/сompetition-regulations',
     getParentRoute: () => EducationalProcessRouteRoute,
   } as any)
 const EducationalWorkIndexRoute = EducationalWorkIndexRouteImport.update({
@@ -1438,6 +1438,7 @@ export interface FileRoutesByFullPath {
   '/textbooks': typeof mainTextbooksRoute
   '/educational-process/class-distribution': typeof EducationalProcessClassDistributionRoute
   '/educational-process/class-period': typeof EducationalProcessClassPeriodRoute
+  '/educational-process/competition-regulations': typeof EducationalProcessCompetitionRegulationsRoute
   '/educational-process/educational-programs': typeof EducationalProcessEducationalProgramsRoute
   '/educational-process/enrollment-transfers-graduation': typeof EducationalProcessEnrollmentTransfersGraduationRoute
   '/educational-process/evaluation-criteria': typeof EducationalProcessEvaluationCriteriaRoute
@@ -1447,7 +1448,6 @@ export interface FileRoutesByFullPath {
   '/educational-process/sitemap': typeof EducationalProcessSitemapRoute
   '/educational-process/subject-weeks': typeof EducationalProcessSubjectWeeksRoute
   '/educational-process/work-plan': typeof EducationalProcessWorkPlanRoute
-  '/educational-process/сompetition-regulations': typeof EducationalProcessChar1057ompetitionRegulationsRoute
   '/educational-work/annual-summary': typeof EducationalWorkAnnualSummaryRoute
   '/educational-work/ma-class-teachers': typeof EducationalWorkMaClassTeachersRoute
   '/educational-work/memorandum-of-cooperation': typeof EducationalWorkMemorandumOfCooperationRoute
@@ -1628,6 +1628,7 @@ export interface FileRoutesByTo {
   '/textbooks': typeof mainTextbooksRoute
   '/educational-process/class-distribution': typeof EducationalProcessClassDistributionRoute
   '/educational-process/class-period': typeof EducationalProcessClassPeriodRoute
+  '/educational-process/competition-regulations': typeof EducationalProcessCompetitionRegulationsRoute
   '/educational-process/educational-programs': typeof EducationalProcessEducationalProgramsRoute
   '/educational-process/enrollment-transfers-graduation': typeof EducationalProcessEnrollmentTransfersGraduationRoute
   '/educational-process/evaluation-criteria': typeof EducationalProcessEvaluationCriteriaRoute
@@ -1637,7 +1638,6 @@ export interface FileRoutesByTo {
   '/educational-process/sitemap': typeof EducationalProcessSitemapRoute
   '/educational-process/subject-weeks': typeof EducationalProcessSubjectWeeksRoute
   '/educational-process/work-plan': typeof EducationalProcessWorkPlanRoute
-  '/educational-process/сompetition-regulations': typeof EducationalProcessChar1057ompetitionRegulationsRoute
   '/educational-work/annual-summary': typeof EducationalWorkAnnualSummaryRoute
   '/educational-work/ma-class-teachers': typeof EducationalWorkMaClassTeachersRoute
   '/educational-work/memorandum-of-cooperation': typeof EducationalWorkMemorandumOfCooperationRoute
@@ -1831,6 +1831,7 @@ export interface FileRoutesById {
   '/(main)/textbooks': typeof mainTextbooksRoute
   '/educational-process/class-distribution': typeof EducationalProcessClassDistributionRoute
   '/educational-process/class-period': typeof EducationalProcessClassPeriodRoute
+  '/educational-process/competition-regulations': typeof EducationalProcessCompetitionRegulationsRoute
   '/educational-process/educational-programs': typeof EducationalProcessEducationalProgramsRoute
   '/educational-process/enrollment-transfers-graduation': typeof EducationalProcessEnrollmentTransfersGraduationRoute
   '/educational-process/evaluation-criteria': typeof EducationalProcessEvaluationCriteriaRoute
@@ -1840,7 +1841,6 @@ export interface FileRoutesById {
   '/educational-process/sitemap': typeof EducationalProcessSitemapRoute
   '/educational-process/subject-weeks': typeof EducationalProcessSubjectWeeksRoute
   '/educational-process/work-plan': typeof EducationalProcessWorkPlanRoute
-  '/educational-process/сompetition-regulations': typeof EducationalProcessChar1057ompetitionRegulationsRoute
   '/educational-work/annual-summary': typeof EducationalWorkAnnualSummaryRoute
   '/educational-work/ma-class-teachers': typeof EducationalWorkMaClassTeachersRoute
   '/educational-work/memorandum-of-cooperation': typeof EducationalWorkMemorandumOfCooperationRoute
@@ -2036,6 +2036,7 @@ export interface FileRouteTypes {
     | '/textbooks'
     | '/educational-process/class-distribution'
     | '/educational-process/class-period'
+    | '/educational-process/competition-regulations'
     | '/educational-process/educational-programs'
     | '/educational-process/enrollment-transfers-graduation'
     | '/educational-process/evaluation-criteria'
@@ -2045,7 +2046,6 @@ export interface FileRouteTypes {
     | '/educational-process/sitemap'
     | '/educational-process/subject-weeks'
     | '/educational-process/work-plan'
-    | '/educational-process/сompetition-regulations'
     | '/educational-work/annual-summary'
     | '/educational-work/ma-class-teachers'
     | '/educational-work/memorandum-of-cooperation'
@@ -2226,6 +2226,7 @@ export interface FileRouteTypes {
     | '/textbooks'
     | '/educational-process/class-distribution'
     | '/educational-process/class-period'
+    | '/educational-process/competition-regulations'
     | '/educational-process/educational-programs'
     | '/educational-process/enrollment-transfers-graduation'
     | '/educational-process/evaluation-criteria'
@@ -2235,7 +2236,6 @@ export interface FileRouteTypes {
     | '/educational-process/sitemap'
     | '/educational-process/subject-weeks'
     | '/educational-process/work-plan'
-    | '/educational-process/сompetition-regulations'
     | '/educational-work/annual-summary'
     | '/educational-work/ma-class-teachers'
     | '/educational-work/memorandum-of-cooperation'
@@ -2428,6 +2428,7 @@ export interface FileRouteTypes {
     | '/(main)/textbooks'
     | '/educational-process/class-distribution'
     | '/educational-process/class-period'
+    | '/educational-process/competition-regulations'
     | '/educational-process/educational-programs'
     | '/educational-process/enrollment-transfers-graduation'
     | '/educational-process/evaluation-criteria'
@@ -2437,7 +2438,6 @@ export interface FileRouteTypes {
     | '/educational-process/sitemap'
     | '/educational-process/subject-weeks'
     | '/educational-process/work-plan'
-    | '/educational-process/сompetition-regulations'
     | '/educational-work/annual-summary'
     | '/educational-work/ma-class-teachers'
     | '/educational-work/memorandum-of-cooperation'
@@ -2867,6 +2867,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EducationalProcessClassPeriodRouteImport
       parentRoute: typeof EducationalProcessRouteRoute
     }
+    '/educational-process/competition-regulations': {
+      id: '/educational-process/competition-regulations'
+      path: '/competition-regulations'
+      fullPath: '/educational-process/competition-regulations'
+      preLoaderRoute: typeof EducationalProcessCompetitionRegulationsRouteImport
+      parentRoute: typeof EducationalProcessRouteRoute
+    }
     '/educational-process/educational-programs': {
       id: '/educational-process/educational-programs'
       path: '/educational-programs'
@@ -2928,13 +2935,6 @@ declare module '@tanstack/react-router' {
       path: '/work-plan'
       fullPath: '/educational-process/work-plan'
       preLoaderRoute: typeof EducationalProcessWorkPlanRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/сompetition-regulations': {
-      id: '/educational-process/сompetition-regulations'
-      path: '/сompetition-regulations'
-      fullPath: '/educational-process/сompetition-regulations'
-      preLoaderRoute: typeof EducationalProcessChar1057ompetitionRegulationsRouteImport
       parentRoute: typeof EducationalProcessRouteRoute
     }
     '/educational-work/': {
@@ -4119,6 +4119,7 @@ const mainRouteRouteWithChildren = mainRouteRoute._addFileChildren(
 interface EducationalProcessRouteRouteChildren {
   EducationalProcessClassDistributionRoute: typeof EducationalProcessClassDistributionRoute
   EducationalProcessClassPeriodRoute: typeof EducationalProcessClassPeriodRoute
+  EducationalProcessCompetitionRegulationsRoute: typeof EducationalProcessCompetitionRegulationsRoute
   EducationalProcessEducationalProgramsRoute: typeof EducationalProcessEducationalProgramsRoute
   EducationalProcessEnrollmentTransfersGraduationRoute: typeof EducationalProcessEnrollmentTransfersGraduationRoute
   EducationalProcessEvaluationCriteriaRoute: typeof EducationalProcessEvaluationCriteriaRoute
@@ -4128,7 +4129,6 @@ interface EducationalProcessRouteRouteChildren {
   EducationalProcessSitemapRoute: typeof EducationalProcessSitemapRoute
   EducationalProcessSubjectWeeksRoute: typeof EducationalProcessSubjectWeeksRoute
   EducationalProcessWorkPlanRoute: typeof EducationalProcessWorkPlanRoute
-  EducationalProcessChar1057ompetitionRegulationsRoute: typeof EducationalProcessChar1057ompetitionRegulationsRoute
   EducationalProcessIndexRoute: typeof EducationalProcessIndexRoute
   EducationalProcessGiftedPupilsScientificResearchWorkRoute: typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute
   EducationalProcessGiftedPupilsIndexRoute: typeof EducationalProcessGiftedPupilsIndexRoute
@@ -4139,6 +4139,8 @@ const EducationalProcessRouteRouteChildren: EducationalProcessRouteRouteChildren
     EducationalProcessClassDistributionRoute:
       EducationalProcessClassDistributionRoute,
     EducationalProcessClassPeriodRoute: EducationalProcessClassPeriodRoute,
+    EducationalProcessCompetitionRegulationsRoute:
+      EducationalProcessCompetitionRegulationsRoute,
     EducationalProcessEducationalProgramsRoute:
       EducationalProcessEducationalProgramsRoute,
     EducationalProcessEnrollmentTransfersGraduationRoute:
@@ -4154,8 +4156,6 @@ const EducationalProcessRouteRouteChildren: EducationalProcessRouteRouteChildren
     EducationalProcessSitemapRoute: EducationalProcessSitemapRoute,
     EducationalProcessSubjectWeeksRoute: EducationalProcessSubjectWeeksRoute,
     EducationalProcessWorkPlanRoute: EducationalProcessWorkPlanRoute,
-    EducationalProcessChar1057ompetitionRegulationsRoute:
-      EducationalProcessChar1057ompetitionRegulationsRoute,
     EducationalProcessIndexRoute: EducationalProcessIndexRoute,
     EducationalProcessGiftedPupilsScientificResearchWorkRoute:
       EducationalProcessGiftedPupilsScientificResearchWorkRoute,

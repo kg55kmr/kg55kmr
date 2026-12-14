@@ -20,6 +20,7 @@ import {
   Map,
   Megaphone,
   Network,
+  Presentation,
   Rainbow,
   Scale,
   Scroll,
@@ -157,6 +158,10 @@ export const educationalWork = [
           {
             to: "/educational-work/ca-primrose/conditions-for-effectiveness",
             icon: Zap,
+          },
+          {
+            to: "/educational-work/ca-primrose/presentations",
+            icon: Presentation,
           },
           {
             to: "/educational-work/ca-primrose/events",

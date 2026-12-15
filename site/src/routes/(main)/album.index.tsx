@@ -72,6 +72,7 @@ function RouteComponent() {
                   <Link
                     params={{ id: item.id }}
                     to="/album/$id"
+                    unstyled
                     className="font-bold"
                   >
                     {formatPostDate(item.date)}
@@ -81,6 +82,7 @@ function RouteComponent() {
                   <Link
                     params={{ id: item.id }}
                     to="/album/$id"
+                    unstyled
                     className="block"
                   >
                     {item.title}

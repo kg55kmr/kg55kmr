@@ -118,21 +118,21 @@ export const educationalWork = [
       {
         groupTitle: "Профорієнтаційна робота",
         items: [
-          { to: "/educational-work/career-guidance-work", icon: Briefcase },
+          { to: "/educational-work/career-guidance", icon: Briefcase },
           {
-            to: "/educational-work/career-guidance-work/announcements",
+            to: "/educational-work/career-guidance/news",
             icon: Megaphone,
           },
           {
-            to: "/educational-work/career-guidance-work/new-challenges-and-prospects",
+            to: "/educational-work/career-guidance/new-challenges-and-prospects",
             icon: TrendingUp,
           },
           {
-            to: "/educational-work/career-guidance-work/useful-information",
+            to: "/educational-work/career-guidance/useful-information",
             icon: Lightbulb,
           },
           {
-            to: "/educational-work/career-guidance-work/student-career-guidance-card",
+            to: "/educational-work/career-guidance/student-career-guidance-card",
             icon: IdCard,
           },
         ],

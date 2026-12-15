@@ -129,11 +129,11 @@ import { Route as EducationalWorkCaPrimroseEventsRouteImport } from './routes/ed
 import { Route as EducationalWorkCaPrimrosePresentationsRouteImport } from './routes/educational-work/ca-primrose.presentations'
 import { Route as EducationalWorkCaPrimroseRulesRouteImport } from './routes/educational-work/ca-primrose.rules'
 import { Route as EducationalWorkCaPrimroseStructureRouteImport } from './routes/educational-work/ca-primrose.structure'
-import { Route as EducationalWorkCareerGuidanceWorkIndexRouteImport } from './routes/educational-work/career-guidance-work.index'
-import { Route as EducationalWorkCareerGuidanceWorkAnnouncementsRouteImport } from './routes/educational-work/career-guidance-work.announcements'
-import { Route as EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRouteImport } from './routes/educational-work/career-guidance-work.new-challenges-and-prospects'
-import { Route as EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRouteImport } from './routes/educational-work/career-guidance-work.student-career-guidance-card'
-import { Route as EducationalWorkCareerGuidanceWorkUsefulInformationRouteImport } from './routes/educational-work/career-guidance-work.useful-information'
+import { Route as EducationalWorkCareerGuidanceIndexRouteImport } from './routes/educational-work/career-guidance.index'
+import { Route as EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport } from './routes/educational-work/career-guidance.new-challenges-and-prospects'
+import { Route as EducationalWorkCareerGuidanceNewsRouteImport } from './routes/educational-work/career-guidance.news'
+import { Route as EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport } from './routes/educational-work/career-guidance.student-career-guidance-card'
+import { Route as EducationalWorkCareerGuidanceUsefulInformationRouteImport } from './routes/educational-work/career-guidance.useful-information'
 import { Route as EducationalWorkFalconDzhuraIndexRouteImport } from './routes/educational-work/falcon-dzhura.index'
 import { Route as EducationalWorkFalconDzhuraGuidelinesRouteImport } from './routes/educational-work/falcon-dzhura.guidelines'
 import { Route as EducationalWorkFalconDzhuraPatrolsRouteImport } from './routes/educational-work/falcon-dzhura.patrols'
@@ -878,34 +878,34 @@ const EducationalWorkCaPrimroseStructureRoute =
     path: '/ca-primrose/structure',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
-const EducationalWorkCareerGuidanceWorkIndexRoute =
-  EducationalWorkCareerGuidanceWorkIndexRouteImport.update({
-    id: '/career-guidance-work/',
-    path: '/career-guidance-work/',
+const EducationalWorkCareerGuidanceIndexRoute =
+  EducationalWorkCareerGuidanceIndexRouteImport.update({
+    id: '/career-guidance/',
+    path: '/career-guidance/',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
-const EducationalWorkCareerGuidanceWorkAnnouncementsRoute =
-  EducationalWorkCareerGuidanceWorkAnnouncementsRouteImport.update({
-    id: '/career-guidance-work/announcements',
-    path: '/career-guidance-work/announcements',
+const EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute =
+  EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport.update({
+    id: '/career-guidance/new-challenges-and-prospects',
+    path: '/career-guidance/new-challenges-and-prospects',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
-const EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute =
-  EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRouteImport.update({
-    id: '/career-guidance-work/new-challenges-and-prospects',
-    path: '/career-guidance-work/new-challenges-and-prospects',
+const EducationalWorkCareerGuidanceNewsRoute =
+  EducationalWorkCareerGuidanceNewsRouteImport.update({
+    id: '/career-guidance/news',
+    path: '/career-guidance/news',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
-const EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute =
-  EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRouteImport.update({
-    id: '/career-guidance-work/student-career-guidance-card',
-    path: '/career-guidance-work/student-career-guidance-card',
+const EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute =
+  EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport.update({
+    id: '/career-guidance/student-career-guidance-card',
+    path: '/career-guidance/student-career-guidance-card',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
-const EducationalWorkCareerGuidanceWorkUsefulInformationRoute =
-  EducationalWorkCareerGuidanceWorkUsefulInformationRouteImport.update({
-    id: '/career-guidance-work/useful-information',
-    path: '/career-guidance-work/useful-information',
+const EducationalWorkCareerGuidanceUsefulInformationRoute =
+  EducationalWorkCareerGuidanceUsefulInformationRouteImport.update({
+    id: '/career-guidance/useful-information',
+    path: '/career-guidance/useful-information',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
 const EducationalWorkFalconDzhuraIndexRoute =
@@ -1527,10 +1527,10 @@ export interface FileRoutesByFullPath {
   '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
-  '/educational-work/career-guidance-work/announcements': typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
-  '/educational-work/career-guidance-work/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
-  '/educational-work/career-guidance-work/student-career-guidance-card': typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
-  '/educational-work/career-guidance-work/useful-information': typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  '/educational-work/career-guidance/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
+  '/educational-work/career-guidance/news': typeof EducationalWorkCareerGuidanceNewsRoute
+  '/educational-work/career-guidance/student-career-guidance-card': typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
+  '/educational-work/career-guidance/useful-information': typeof EducationalWorkCareerGuidanceUsefulInformationRoute
   '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
   '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
   '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
@@ -1599,7 +1599,7 @@ export interface FileRoutesByFullPath {
   '/album/': typeof mainAlbumIndexRoute
   '/educational-process/gifted-pupils/': typeof EducationalProcessGiftedPupilsIndexRoute
   '/educational-work/ca-primrose/': typeof EducationalWorkCaPrimroseIndexRoute
-  '/educational-work/career-guidance-work/': typeof EducationalWorkCareerGuidanceWorkIndexRoute
+  '/educational-work/career-guidance/': typeof EducationalWorkCareerGuidanceIndexRoute
   '/educational-work/falcon-dzhura/': typeof EducationalWorkFalconDzhuraIndexRoute
   '/educational-work/national-and-patriotic-education/': typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
   '/educational-work/safe-educational-environment/': typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
@@ -1718,10 +1718,10 @@ export interface FileRoutesByTo {
   '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
-  '/educational-work/career-guidance-work/announcements': typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
-  '/educational-work/career-guidance-work/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
-  '/educational-work/career-guidance-work/student-career-guidance-card': typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
-  '/educational-work/career-guidance-work/useful-information': typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  '/educational-work/career-guidance/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
+  '/educational-work/career-guidance/news': typeof EducationalWorkCareerGuidanceNewsRoute
+  '/educational-work/career-guidance/student-career-guidance-card': typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
+  '/educational-work/career-guidance/useful-information': typeof EducationalWorkCareerGuidanceUsefulInformationRoute
   '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
   '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
   '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
@@ -1790,7 +1790,7 @@ export interface FileRoutesByTo {
   '/album': typeof mainAlbumIndexRoute
   '/educational-process/gifted-pupils': typeof EducationalProcessGiftedPupilsIndexRoute
   '/educational-work/ca-primrose': typeof EducationalWorkCaPrimroseIndexRoute
-  '/educational-work/career-guidance-work': typeof EducationalWorkCareerGuidanceWorkIndexRoute
+  '/educational-work/career-guidance': typeof EducationalWorkCareerGuidanceIndexRoute
   '/educational-work/falcon-dzhura': typeof EducationalWorkFalconDzhuraIndexRoute
   '/educational-work/national-and-patriotic-education': typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
   '/educational-work/safe-educational-environment': typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
@@ -1923,10 +1923,10 @@ export interface FileRoutesById {
   '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
-  '/educational-work/career-guidance-work/announcements': typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
-  '/educational-work/career-guidance-work/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
-  '/educational-work/career-guidance-work/student-career-guidance-card': typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
-  '/educational-work/career-guidance-work/useful-information': typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  '/educational-work/career-guidance/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
+  '/educational-work/career-guidance/news': typeof EducationalWorkCareerGuidanceNewsRoute
+  '/educational-work/career-guidance/student-career-guidance-card': typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
+  '/educational-work/career-guidance/useful-information': typeof EducationalWorkCareerGuidanceUsefulInformationRoute
   '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
   '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
   '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
@@ -1995,7 +1995,7 @@ export interface FileRoutesById {
   '/(main)/album/': typeof mainAlbumIndexRoute
   '/educational-process/gifted-pupils/': typeof EducationalProcessGiftedPupilsIndexRoute
   '/educational-work/ca-primrose/': typeof EducationalWorkCaPrimroseIndexRoute
-  '/educational-work/career-guidance-work/': typeof EducationalWorkCareerGuidanceWorkIndexRoute
+  '/educational-work/career-guidance/': typeof EducationalWorkCareerGuidanceIndexRoute
   '/educational-work/falcon-dzhura/': typeof EducationalWorkFalconDzhuraIndexRoute
   '/educational-work/national-and-patriotic-education/': typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
   '/educational-work/safe-educational-environment/': typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
@@ -2128,10 +2128,10 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/presentations'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
-    | '/educational-work/career-guidance-work/announcements'
-    | '/educational-work/career-guidance-work/new-challenges-and-prospects'
-    | '/educational-work/career-guidance-work/student-career-guidance-card'
-    | '/educational-work/career-guidance-work/useful-information'
+    | '/educational-work/career-guidance/new-challenges-and-prospects'
+    | '/educational-work/career-guidance/news'
+    | '/educational-work/career-guidance/student-career-guidance-card'
+    | '/educational-work/career-guidance/useful-information'
     | '/educational-work/falcon-dzhura/guidelines'
     | '/educational-work/falcon-dzhura/patrols'
     | '/educational-work/falcon-dzhura/regulation'
@@ -2200,7 +2200,7 @@ export interface FileRouteTypes {
     | '/album/'
     | '/educational-process/gifted-pupils/'
     | '/educational-work/ca-primrose/'
-    | '/educational-work/career-guidance-work/'
+    | '/educational-work/career-guidance/'
     | '/educational-work/falcon-dzhura/'
     | '/educational-work/national-and-patriotic-education/'
     | '/educational-work/safe-educational-environment/'
@@ -2319,10 +2319,10 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/presentations'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
-    | '/educational-work/career-guidance-work/announcements'
-    | '/educational-work/career-guidance-work/new-challenges-and-prospects'
-    | '/educational-work/career-guidance-work/student-career-guidance-card'
-    | '/educational-work/career-guidance-work/useful-information'
+    | '/educational-work/career-guidance/new-challenges-and-prospects'
+    | '/educational-work/career-guidance/news'
+    | '/educational-work/career-guidance/student-career-guidance-card'
+    | '/educational-work/career-guidance/useful-information'
     | '/educational-work/falcon-dzhura/guidelines'
     | '/educational-work/falcon-dzhura/patrols'
     | '/educational-work/falcon-dzhura/regulation'
@@ -2391,7 +2391,7 @@ export interface FileRouteTypes {
     | '/album'
     | '/educational-process/gifted-pupils'
     | '/educational-work/ca-primrose'
-    | '/educational-work/career-guidance-work'
+    | '/educational-work/career-guidance'
     | '/educational-work/falcon-dzhura'
     | '/educational-work/national-and-patriotic-education'
     | '/educational-work/safe-educational-environment'
@@ -2523,10 +2523,10 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/presentations'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
-    | '/educational-work/career-guidance-work/announcements'
-    | '/educational-work/career-guidance-work/new-challenges-and-prospects'
-    | '/educational-work/career-guidance-work/student-career-guidance-card'
-    | '/educational-work/career-guidance-work/useful-information'
+    | '/educational-work/career-guidance/new-challenges-and-prospects'
+    | '/educational-work/career-guidance/news'
+    | '/educational-work/career-guidance/student-career-guidance-card'
+    | '/educational-work/career-guidance/useful-information'
     | '/educational-work/falcon-dzhura/guidelines'
     | '/educational-work/falcon-dzhura/patrols'
     | '/educational-work/falcon-dzhura/regulation'
@@ -2595,7 +2595,7 @@ export interface FileRouteTypes {
     | '/(main)/album/'
     | '/educational-process/gifted-pupils/'
     | '/educational-work/ca-primrose/'
-    | '/educational-work/career-guidance-work/'
+    | '/educational-work/career-guidance/'
     | '/educational-work/falcon-dzhura/'
     | '/educational-work/national-and-patriotic-education/'
     | '/educational-work/safe-educational-environment/'
@@ -3468,39 +3468,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EducationalWorkCaPrimroseStructureRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
-    '/educational-work/career-guidance-work/': {
-      id: '/educational-work/career-guidance-work/'
-      path: '/career-guidance-work'
-      fullPath: '/educational-work/career-guidance-work/'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceWorkIndexRouteImport
+    '/educational-work/career-guidance/': {
+      id: '/educational-work/career-guidance/'
+      path: '/career-guidance'
+      fullPath: '/educational-work/career-guidance/'
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceIndexRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
-    '/educational-work/career-guidance-work/announcements': {
-      id: '/educational-work/career-guidance-work/announcements'
-      path: '/career-guidance-work/announcements'
-      fullPath: '/educational-work/career-guidance-work/announcements'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceWorkAnnouncementsRouteImport
+    '/educational-work/career-guidance/new-challenges-and-prospects': {
+      id: '/educational-work/career-guidance/new-challenges-and-prospects'
+      path: '/career-guidance/new-challenges-and-prospects'
+      fullPath: '/educational-work/career-guidance/new-challenges-and-prospects'
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
-    '/educational-work/career-guidance-work/new-challenges-and-prospects': {
-      id: '/educational-work/career-guidance-work/new-challenges-and-prospects'
-      path: '/career-guidance-work/new-challenges-and-prospects'
-      fullPath: '/educational-work/career-guidance-work/new-challenges-and-prospects'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRouteImport
+    '/educational-work/career-guidance/news': {
+      id: '/educational-work/career-guidance/news'
+      path: '/career-guidance/news'
+      fullPath: '/educational-work/career-guidance/news'
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewsRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
-    '/educational-work/career-guidance-work/student-career-guidance-card': {
-      id: '/educational-work/career-guidance-work/student-career-guidance-card'
-      path: '/career-guidance-work/student-career-guidance-card'
-      fullPath: '/educational-work/career-guidance-work/student-career-guidance-card'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRouteImport
+    '/educational-work/career-guidance/student-career-guidance-card': {
+      id: '/educational-work/career-guidance/student-career-guidance-card'
+      path: '/career-guidance/student-career-guidance-card'
+      fullPath: '/educational-work/career-guidance/student-career-guidance-card'
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
-    '/educational-work/career-guidance-work/useful-information': {
-      id: '/educational-work/career-guidance-work/useful-information'
-      path: '/career-guidance-work/useful-information'
-      fullPath: '/educational-work/career-guidance-work/useful-information'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceWorkUsefulInformationRouteImport
+    '/educational-work/career-guidance/useful-information': {
+      id: '/educational-work/career-guidance/useful-information'
+      path: '/career-guidance/useful-information'
+      fullPath: '/educational-work/career-guidance/useful-information'
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceUsefulInformationRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
     '/educational-work/falcon-dzhura/': {
@@ -4207,10 +4207,10 @@ interface EducationalWorkRouteRouteChildren {
   EducationalWorkCaPrimrosePresentationsRoute: typeof EducationalWorkCaPrimrosePresentationsRoute
   EducationalWorkCaPrimroseRulesRoute: typeof EducationalWorkCaPrimroseRulesRoute
   EducationalWorkCaPrimroseStructureRoute: typeof EducationalWorkCaPrimroseStructureRoute
-  EducationalWorkCareerGuidanceWorkAnnouncementsRoute: typeof EducationalWorkCareerGuidanceWorkAnnouncementsRoute
-  EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute: typeof EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute
-  EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute: typeof EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute
-  EducationalWorkCareerGuidanceWorkUsefulInformationRoute: typeof EducationalWorkCareerGuidanceWorkUsefulInformationRoute
+  EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute: typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
+  EducationalWorkCareerGuidanceNewsRoute: typeof EducationalWorkCareerGuidanceNewsRoute
+  EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute: typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
+  EducationalWorkCareerGuidanceUsefulInformationRoute: typeof EducationalWorkCareerGuidanceUsefulInformationRoute
   EducationalWorkFalconDzhuraGuidelinesRoute: typeof EducationalWorkFalconDzhuraGuidelinesRoute
   EducationalWorkFalconDzhuraPatrolsRoute: typeof EducationalWorkFalconDzhuraPatrolsRoute
   EducationalWorkFalconDzhuraRegulationRoute: typeof EducationalWorkFalconDzhuraRegulationRoute
@@ -4223,7 +4223,7 @@ interface EducationalWorkRouteRouteChildren {
   EducationalWorkSafeEducationalEnvironmentInformationDigestRoute: typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute
   EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute: typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute
   EducationalWorkCaPrimroseIndexRoute: typeof EducationalWorkCaPrimroseIndexRoute
-  EducationalWorkCareerGuidanceWorkIndexRoute: typeof EducationalWorkCareerGuidanceWorkIndexRoute
+  EducationalWorkCareerGuidanceIndexRoute: typeof EducationalWorkCareerGuidanceIndexRoute
   EducationalWorkFalconDzhuraIndexRoute: typeof EducationalWorkFalconDzhuraIndexRoute
   EducationalWorkNationalAndPatrioticEducationIndexRoute: typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
   EducationalWorkSafeEducationalEnvironmentIndexRoute: typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
@@ -4256,14 +4256,14 @@ const EducationalWorkRouteRouteChildren: EducationalWorkRouteRouteChildren = {
   EducationalWorkCaPrimroseRulesRoute: EducationalWorkCaPrimroseRulesRoute,
   EducationalWorkCaPrimroseStructureRoute:
     EducationalWorkCaPrimroseStructureRoute,
-  EducationalWorkCareerGuidanceWorkAnnouncementsRoute:
-    EducationalWorkCareerGuidanceWorkAnnouncementsRoute,
-  EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute:
-    EducationalWorkCareerGuidanceWorkNewChallengesAndProspectsRoute,
-  EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute:
-    EducationalWorkCareerGuidanceWorkStudentCareerGuidanceCardRoute,
-  EducationalWorkCareerGuidanceWorkUsefulInformationRoute:
-    EducationalWorkCareerGuidanceWorkUsefulInformationRoute,
+  EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute:
+    EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute,
+  EducationalWorkCareerGuidanceNewsRoute:
+    EducationalWorkCareerGuidanceNewsRoute,
+  EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute:
+    EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute,
+  EducationalWorkCareerGuidanceUsefulInformationRoute:
+    EducationalWorkCareerGuidanceUsefulInformationRoute,
   EducationalWorkFalconDzhuraGuidelinesRoute:
     EducationalWorkFalconDzhuraGuidelinesRoute,
   EducationalWorkFalconDzhuraPatrolsRoute:
@@ -4286,8 +4286,8 @@ const EducationalWorkRouteRouteChildren: EducationalWorkRouteRouteChildren = {
   EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute:
     EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute,
   EducationalWorkCaPrimroseIndexRoute: EducationalWorkCaPrimroseIndexRoute,
-  EducationalWorkCareerGuidanceWorkIndexRoute:
-    EducationalWorkCareerGuidanceWorkIndexRoute,
+  EducationalWorkCareerGuidanceIndexRoute:
+    EducationalWorkCareerGuidanceIndexRoute,
   EducationalWorkFalconDzhuraIndexRoute: EducationalWorkFalconDzhuraIndexRoute,
   EducationalWorkNationalAndPatrioticEducationIndexRoute:
     EducationalWorkNationalAndPatrioticEducationIndexRoute,

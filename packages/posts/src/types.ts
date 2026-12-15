@@ -8,6 +8,7 @@ export type MetaPost = {
   title: string;
   pin?: boolean;
   date: { year: number; month: number; day: number };
+  tags?: string[];
   noThumbnail?: boolean;
 };
 
@@ -16,7 +17,10 @@ export type Post = Omit<MetaPost, "id"> & {
   mtimeMs: number;
 };
 
-export type AlbumPost = Omit<MetaPost, "id" | "pin" | "noThumbnail"> & {
+export type AlbumPost = Omit<
+  MetaPost,
+  "id" | "pin" | "noThumbnail" | "tags"
+> & {
   postIds: string[];
 };
 

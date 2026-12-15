@@ -12,7 +12,7 @@ export function PostInfo(props: Props) {
   return (
     <div
       ref={ref}
-      className="font-roboto-condensed z-1 -mx-(--main-offset) mb-6 border-y border-slate-500 bg-slate-100 px-4 py-2 text-lg"
+      className="font-roboto-condensed z-1 -mx-(--main-offset) mb-6 border-y border-slate-500 bg-slate-100 px-4 py-2 text-xl"
     >
       <div className="flex gap-2">
         <TypeOutline className="size-5 shrink-0 translate-y-1 text-blue-500" />

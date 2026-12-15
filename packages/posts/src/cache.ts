@@ -44,6 +44,7 @@ export class Cache {
 
     const title: string = data["title"];
     const pin: boolean | undefined = data["pin"];
+    const tags: string[] | undefined = data["tags"];
 
     const [year, month, day] = id.split("-").map(Number);
     const date = { year, month, day };
@@ -58,6 +59,7 @@ export class Cache {
         date,
         pin,
         content,
+        tags,
         noThumbnail,
         mtimeMs: itemStats.mtimeMs,
       },

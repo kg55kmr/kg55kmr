@@ -1,59 +1,73 @@
-import type { AlbumPost, AlbumPosts, Post, PostsList } from "posts";
+import type {
+  AlbumPost,
+  AlbumPosts,
+  MetaPost,
+  MetaPostContent,
+  Post,
+  PostsList,
+} from "posts";
 import { createServerFn } from "@tanstack/react-start";
 import z from "zod";
 import { setCacheHeader } from "./headers";
 import { getImageKitImages, getPostImageKitImages } from "./imagekit";
-import { getLocalPosts, getPostFromJSON } from "./posts";
 import * as redis from "./redis";
 import { getSheetContent } from "./sheets";
 import { requestPlaylist } from "./youtube";
 
-export const getPostsList = createServerFn().handler(async () => {
-  if (import.meta.env.DEV) return getLocalPosts("postsList");
-
-  const result = await redis.get<PostsList>({
-    key: "posts-list",
+export const getPostsList = createServerFn()
+  .validator(z.object({ type: z.string() }))
+  .handler(async ({ data }) => {
+    const result = await redis.get<MetaPostContent>({
+      key: "posts-list",
+      path: `$.${data.type}`,
+    });
+    setCacheHeader(5);
+    return result[0];
   });
-  setCacheHeader(5);
-  return result;
-});
+
+export const getPostsListByTag = createServerFn()
+  .validator(z.object({ type: z.string(), tag: z.string() }))
+  .handler(async ({ data }) => {
+    const result = await redis.get<MetaPost>({
+      key: "posts-list",
+      path: `$.${data.type}.items[?(@.tags[*]=="${data.tag}")]`,
+    });
+    setCacheHeader(5);
+    return result;
+  });
 
 export const getLatestPosts = createServerFn().handler(async () => {
-  if (import.meta.env.DEV) return getLocalPosts("latestPosts");
-
   const result = await redis.get<PostsList>({ key: "latest-posts" });
   setCacheHeader(5);
-  return result;
+  return result[0];
 });
 
 export const getAlbum = createServerFn().handler(async () => {
-  if (import.meta.env.DEV) return getLocalPosts("album");
-
   const result = await redis.get<AlbumPosts>({ key: "album" });
   setCacheHeader(5);
-  return result;
+  return result[0];
 });
 
 export const getAlbumPost = createServerFn()
   .validator(z.object({ id: z.string() }))
   .handler(async ({ data }) => {
-    const path = `$["${data.id}"]`;
-    if (import.meta.env.DEV) return getPostFromJSON<AlbumPost>("album", path);
-
-    const result = await redis.get<AlbumPost>({ key: "album", path });
+    const result = await redis.get<AlbumPost>({
+      key: "album",
+      path: `$["${data.id}"]`,
+    });
     setCacheHeader(5);
-    return result;
+    return result[0];
   });
 
 export const getPost = createServerFn()
   .validator(z.object({ type: z.string(), id: z.string() }))
   .handler(async ({ data }) => {
-    const path = `$.${data.type}["${data.id}"]`;
-    if (import.meta.env.DEV) return getPostFromJSON<Post>("posts", path);
-
-    const result = await redis.get<Post>({ key: "posts", path: path });
+    const result = await redis.get<Post>({
+      key: "posts",
+      path: `$.${data.type}["${data.id}"]`,
+    });
     setCacheHeader(5);
-    return result;
+    return result[0];
   });
 
 export const getImages = createServerFn()

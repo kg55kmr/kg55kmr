@@ -8,7 +8,7 @@ export async function write(
     postsList: unknown;
     latestPosts: unknown;
     album: unknown;
-    isUpToDate: boolean;
+    isUpToDate?: boolean;
   },
 ) {
   if (data.isUpToDate) return;

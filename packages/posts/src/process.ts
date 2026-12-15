@@ -34,9 +34,11 @@ export async function processPosts(root: string): Promise<Posts> {
       const { full, type, id, filePath } = await cache.get(path.dirname(item));
       const { title, date, content, pin, noThumbnail } = full;
 
-      const errors = checkTags(content);
+      const errors = checkHtmlTags(content);
       if (errors.length > 0)
-        throw new Error(`${filePath}: unknown tags: ${JSON.stringify(errors)}`);
+        throw new Error(
+          `${filePath}: unknown html tags: ${JSON.stringify(errors)}`,
+        );
 
       const meta: MetaPost = { id, title, date, pin, noThumbnail };
 
@@ -73,7 +75,7 @@ export async function processPosts(root: string): Promise<Posts> {
       ? postsList[type].pinItems
       : postsList[type].items;
 
-    postsListTarget.push(meta);
+    postsListTarget.push({ ...meta, tags: full.tags });
 
     if (albumPost) album[id] = albumPost;
   }
@@ -122,7 +124,7 @@ function findPostsWithImageKitRef(kind: string, id: string, content: string) {
   return carousels;
 }
 
-const allowedTags = new Set([
+const allowedHtmlTags = new Set([
   "Carousel",
   "Gallery",
   "Group",
@@ -138,7 +140,7 @@ const allowedTags = new Set([
 
 const reTag = /<\/?([^>\s]*)/g;
 
-function checkTags(content: string) {
+function checkHtmlTags(content: string) {
   const errors: string[] = [];
   let m;
 
@@ -147,7 +149,7 @@ function checkTags(content: string) {
       reTag.lastIndex++;
     }
 
-    if (!allowedTags.has(m[1])) errors.push(m[1]);
+    if (!allowedHtmlTags.has(m[1])) errors.push(m[1]);
   }
 
   return errors;

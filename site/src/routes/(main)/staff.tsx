@@ -39,11 +39,11 @@ function RouteComponent() {
             </h1>
             <div className="grid-cols-auto-fit-64 grid justify-items-center gap-5">
               {c.positions.map((e) => (
-                <div key={e.name} className="flex flex-col text-center">
-                  <img
-                    src={e.image}
-                    className="h-60 rounded-xl object-contain"
-                  />
+                <div
+                  key={e.name}
+                  className="flex flex-col items-center text-center"
+                >
+                  <img src={e.image} className="h-60 rounded-xl bg-amber-100" />
                   <div className="font-bold">{e.name}</div>
                   <div>{e.postPrint}</div>
                   {e.category && <div>{e.category}</div>}

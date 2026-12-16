@@ -18,7 +18,7 @@ export const Route = createFileRoute("/educational-work/career-guidance/news")({
 
     return {
       items: await getPostsListByTag({
-        data: { type: "news", tag: "career-guidance" },
+        data: { type: "news", tag: "decide" },
       }),
     };
   },

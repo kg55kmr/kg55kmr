@@ -14,7 +14,7 @@ export function LayoutRouteTitle() {
   return (
     <div
       ref={ref}
-      className="z-1 mb-2 flex w-full items-center justify-center overflow-x-clip border-y border-blue-500 bg-blue-50 py-2"
+      className="z-1 flex w-full items-center justify-center overflow-x-clip border-y border-blue-500 bg-blue-50 py-2"
     >
       <Wrapper hasParent={hasParent}>
         <h1 className="font-roboto-condensed overflow-x-clip text-center text-xl whitespace-pre">

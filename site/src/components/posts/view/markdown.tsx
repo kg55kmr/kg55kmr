@@ -1,6 +1,6 @@
 import Markdown, { type MarkdownToJSX } from "markdown-to-jsx";
 import { withSuspense } from "~/lib/with";
-import { Embed } from "../embed";
+import { Embed } from "../../embed";
 import {
   Carousel,
   FBVideo,
@@ -42,7 +42,7 @@ export function PostMarkdown(props: Props) {
           overrides: components,
         }}
         children={props.content}
-        className="content"
+        className="content font-roboto-condensed text-lg"
       />
     </PostContext>
   );

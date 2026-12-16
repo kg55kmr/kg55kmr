@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ViewPost } from "~/components/view-post";
+import { ViewPost } from "~/components/posts/view";
 import { cacheHeader } from "~/lib/headers";
 import { getPost } from "~/server/server-fn";
 

@@ -55,7 +55,7 @@ export const Route = createRootRouteWithContext<Context>()({
 
 function RootComponent() {
   return (
-    <html>
+    <html lang="uk">
       <head>
         <HeadContent />
       </head>

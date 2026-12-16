@@ -10,10 +10,10 @@ import {
 import { type PDFProps, Pdf } from "~/components/pdf";
 import { useImagesSize, usePostImages } from "~/hooks/use-queries";
 import { getPostFileUrl } from "~/lib/posts";
-import { ImageCarousel } from "../carousel";
-import { Gallery } from "../gallery";
-import { ExternalLink } from "../link";
-import { YouTube } from "../youtube";
+import { ImageCarousel } from "../../carousel";
+import { Gallery } from "../../gallery";
+import { ExternalLink } from "../../link";
+import { YouTube } from "../../youtube";
 import { PostContext, usePostFile } from "./context";
 
 export function Carousel(props: { id?: string }) {

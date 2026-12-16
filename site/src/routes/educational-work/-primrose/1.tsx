@@ -1,5 +1,5 @@
 import { definePost } from "~/components/posts";
-import { ViewPost } from "~/components/view-post";
+import { ViewPost } from "~/components/posts/view";
 import { usePost } from "~/hooks/use-queries";
 
 export default definePost({

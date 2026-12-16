@@ -2,7 +2,7 @@ import { createFileRoute, linkOptions } from "@tanstack/react-router";
 import { useState } from "react";
 import z from "zod";
 import { PostsBrowser } from "~/components/posts/browser";
-import { ViewPost } from "~/components/view-post";
+import { ViewPost } from "~/components/posts/view";
 import { getPost, getPostsListByTag } from "~/server/server-fn";
 
 export const Route = createFileRoute("/educational-work/career-guidance/news")({

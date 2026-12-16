@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Gallery } from "~/components/gallery";
-import { PostInfo } from "~/components/post-info";
+import { PostInfo } from "~/components/posts/view/post-info";
 import { usePostImages } from "~/hooks/use-queries";
 import { cacheHeader } from "~/lib/headers";
 import { toGalleryImage } from "~/lib/images";

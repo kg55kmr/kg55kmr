@@ -1,42 +1,75 @@
 import type { Post, PostType } from "posts";
-import type { ReactNode } from "react";
-import { LayoutArticle } from "~/components/layout-article";
+import type { ReactElement, ReactNode } from "react";
+import { Link } from "@tanstack/react-router";
+import { cn } from "cn";
+import { ArrowLeft, ArrowRight } from "lucide-react";
 import { formatPostDate, getPostThumbnailUrl } from "~/lib/posts";
 import { PostMarkdown } from "./markdown";
 import { PostInfo } from "./post-info";
 
-export function ViewPost(props: { type: PostType; id: string; post: Post }) {
-  const { post } = props;
+type ViewPostProps = {
+  type: PostType;
+  id: string;
+  post: Post;
+  neighborsByTag?: string;
+};
+
+export function ViewPost(props: ViewPostProps) {
+  const { post, neighborsByTag } = props;
+
+  let newer = post.newer;
+  let older = post.older;
+
+  if (neighborsByTag) {
+    const newLocal = post.neighborsByTag?.[neighborsByTag];
+    newer = newLocal?.newer;
+    older = newLocal?.older;
+  }
+
   return (
-    <LayoutArticle>
+    <>
       <PostInfo title={post.title} date={formatPostDate(post.date)} />
       {!post.noThumbnail && (
         <Thumbnail src={getPostThumbnailUrl(props.type, props.id)} />
       )}
       <PostMarkdown content={post.content} type={props.type} id={props.id} />
-      {/* <hr className="my-5 text-slate-300" />
-      <div className="flex justify-between">
-        <Link to="." resetScroll={false}>
-          <NavigationButton>Попередня новина</NavigationButton>
-        </Link>
-        <NavigationButton>
-          <Link to="." resetScroll={false}>
-            Наступна новина
-          </Link>
+      <hr className="my-5 text-slate-300" />
+      <div className="flex flex-col gap-2 sm:flex-row sm:justify-between">
+        <NavigationButton neighbor={newer} icon={<ArrowLeft />}>
+          Новіша публікація
         </NavigationButton>
-      </div> */}
-    </LayoutArticle>
+        <NavigationButton
+          neighbor={older}
+          icon={<ArrowRight />}
+          iconPosition="end"
+        >
+          Старіша публікація
+        </NavigationButton>
+      </div>
+    </>
   );
 }
 
-function NavigationButton(props: { children: ReactNode }) {
+function NavigationButton(props: {
+  neighbor?: string;
+  icon: ReactElement;
+  iconPosition?: "start" | "end";
+  children: ReactNode;
+}) {
   return (
-    <button
-      type="button"
-      className="cursor-pointer rounded-2xl border border-gray-300 p-3"
+    <Link
+      to="."
+      params={{ id: props.neighbor }}
+      resetScroll={false}
+      disabled={!props.neighbor}
+      className={cn(
+        "flex items-center justify-center gap-1 rounded-2xl border border-gray-300 p-3 aria-disabled:opacity-50",
+        props.iconPosition === "end" && "flex-row-reverse",
+      )}
     >
+      {props.icon}
       {props.children}
-    </button>
+    </Link>
   );
 }
 

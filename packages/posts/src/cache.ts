@@ -1,11 +1,11 @@
-import type { FullPosts, Post } from "./types";
+import type { CachePost, FullPosts } from "./types";
 import { existsSync, readFileSync } from "fs";
 import { readFile, stat } from "fs/promises";
 import path from "path";
 import matter from "gray-matter";
 
 type CacheItem = {
-  full: Post;
+  post: CachePost;
   type: string;
   id: string;
   filePath: string;
@@ -32,10 +32,10 @@ export class Cache {
     const id = path.basename(item.trim());
     const filePath = path.join(this.root, `${type}/${id}/index.md`);
     const itemStats = await stat(filePath);
-    const cachedItem = this.cache[type]?.[id] as Post | undefined;
+    const cachedItem = this.cache[type]?.[id] as CachePost | undefined;
 
     if (cachedItem?.mtimeMs === itemStats.mtimeMs)
-      return { full: cachedItem, type, id, filePath };
+      return { post: cachedItem, type, id, filePath };
 
     this.isUpToDate = false;
 
@@ -54,7 +54,7 @@ export class Cache {
       undefined;
 
     return {
-      full: {
+      post: {
         title,
         date,
         pin,

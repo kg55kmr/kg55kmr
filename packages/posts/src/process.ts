@@ -31,7 +31,12 @@ export async function processPosts(root: string): Promise<Posts> {
 
   const posts = await Promise.all(
     dirs.map(async (item) => {
-      const { full, type, id, filePath } = await cache.get(path.dirname(item));
+      const {
+        post: full,
+        type,
+        id,
+        filePath,
+      } = await cache.get(path.dirname(item));
       const { title, date, content, pin, noThumbnail } = full;
 
       const errors = checkHtmlTags(content);
@@ -64,10 +69,21 @@ export async function processPosts(root: string): Promise<Posts> {
   const fullPosts: FullPosts = {};
   const postsList: PostsList = {};
   const album: AlbumPosts = {};
+  const tags = new Map<string, Array<{ type: string; id: string }>>();
 
-  for (const { full, meta, albumPost, type, id } of posts) {
+  for (let i = 0; i < posts.length; i++) {
+    const { full, meta, albumPost, type, id } = posts[i];
+    const newer = i > 0 ? posts[i - 1].id : undefined;
+    const older = i < posts.length - 1 ? posts[i + 1].id : undefined;
+
+    full.tags?.forEach((tag) => {
+      const items = tags.get(tag) ?? [];
+      items.push({ type, id });
+      tags.set(tag, items);
+    });
+
     fullPosts[type] ??= {};
-    fullPosts[type][id] = full;
+    fullPosts[type][id] = { ...full, newer, older };
 
     postsList[type] ??= { items: [], pinItems: [] };
 
@@ -79,6 +95,20 @@ export async function processPosts(root: string): Promise<Posts> {
 
     if (albumPost) album[id] = albumPost;
   }
+
+  tags.forEach((posts, tag) => {
+    posts.forEach(({ type, id }, i) => {
+      const post = fullPosts[type][id];
+
+      post.neighborsByTag ??= {};
+      post.neighborsByTag[tag] ??= { newer: undefined, older: undefined };
+
+      const byTag = post.neighborsByTag[tag];
+
+      if (i > 0) byTag.newer = posts[i - 1].id;
+      if (i < posts.length - 1) byTag.older = posts[i + 1].id;
+    });
+  });
 
   const latestPosts: PostsList = {};
 

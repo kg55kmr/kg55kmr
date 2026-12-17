@@ -23,6 +23,9 @@ export const Route = createFileRoute("/(main)/posts/$type/")({
     postsList: await getPostsList({ data: { type: params.type } }),
   }),
   headers: cacheHeader(5),
+  staticData: {
+    hasParent: true,
+  },
 });
 
 function RouteComponent() {
@@ -39,7 +42,7 @@ function RouteComponent() {
       searchText={searchText}
       year={year}
       month={month}
-      viewPostLink={(id) =>
+      postLink={(id) =>
         linkOptions({ to: "/posts/$type/$id", params: { type, id } })
       }
       onSearch={(value) =>

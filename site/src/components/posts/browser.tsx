@@ -22,7 +22,7 @@ export type PostsBrowserProps = {
   year?: number;
   month?: number;
 
-  viewPostLink: (postId: string) => LinkOptions;
+  postLink: (id: string) => LinkOptions;
 
   onPageChange: (page: number) => void;
   onSearch?: (value: string) => void;
@@ -78,7 +78,7 @@ export function PostsBrowser(props: PostsBrowserProps) {
               key={post.id}
               type={props.type}
               post={post}
-              viewPostLink={props.viewPostLink}
+              postLink={props.postLink}
             />
           ))}
           {itemsPlaceholder.map((_, i) => (
@@ -114,10 +114,11 @@ type PostHighlight = Omit<MetaPost, "title"> & { title: ReactElement };
 type PostItemProps = {
   post: PostHighlight;
   type: PostType;
-} & Pick<PostsBrowserProps, "viewPostLink">;
+  postLink: (id: string) => LinkOptions;
+};
 
 function PostItem(props: PostItemProps) {
-  const { post, type, viewPostLink } = props;
+  const { post, type, postLink: viewPostLink } = props;
   return (
     <Link
       {...viewPostLink(post.id)}
@@ -148,7 +149,7 @@ function PostItem(props: PostItemProps) {
         <div className="relative flex flex-col gap-1">
           <div className="md:text-2xl">{post.title}</div>
           <div>
-            <div className="inline-block rounded-2xl bg-yellow-100 px-2 py-1 text-red-950">
+            <div className="inline-block rounded-2xl bg-yellow-100 px-2 py-1">
               {formatPostDate(post.date)}
             </div>
           </div>

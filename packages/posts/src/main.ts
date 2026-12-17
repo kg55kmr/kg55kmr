@@ -9,6 +9,7 @@ await uploadImages(root);
 
 const { posts, postsList, latestPosts, album } = await processPosts(root);
 
+// TODO: update posts via patch
 const redis = Redis.fromEnv();
 const pipeline = redis.pipeline();
 pipeline.json.set("posts", "$", posts);

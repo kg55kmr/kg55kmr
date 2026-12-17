@@ -42,7 +42,7 @@ export function PostMarkdown(props: Props) {
           overrides: components,
         }}
         children={props.content}
-        className="content font-roboto-condensed text-lg"
+        className="content font-roboto-condensed text-lg sm:text-xl"
       />
     </PostContext>
   );

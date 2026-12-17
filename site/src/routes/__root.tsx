@@ -42,6 +42,10 @@ export const Route = createRootRouteWithContext<Context>()({
         rel: "stylesheet",
       },
       {
+        href: "https://fonts.googleapis.com/css2?family=Montserrat+Alternates&display=swap",
+        rel: "stylesheet",
+      },
+      {
         href: "https://fonts.googleapis.com/css2?family=Open+Sans&display=swap",
         rel: "stylesheet",
       },

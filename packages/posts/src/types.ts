@@ -12,10 +12,15 @@ export type MetaPost = {
   noThumbnail?: boolean;
 };
 
-export type Post = Omit<MetaPost, "id"> & {
+export type CachePost = Omit<MetaPost, "id"> & {
   content: string;
   mtimeMs: number;
 };
+
+type Neighbors = { newer?: string; older?: string };
+
+export type Post = CachePost &
+  Neighbors & { neighborsByTag?: Record<string, Neighbors> };
 
 export type AlbumPost = Omit<
   MetaPost,

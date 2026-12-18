@@ -13,9 +13,6 @@ export const Route = createFileRoute("/educational-work/career-guidance/news/")(
         }),
       };
     },
-    staticData: {
-      title: "Новини",
-    },
   },
 );
 

@@ -30,7 +30,7 @@ declare module "@tanstack/react-router" {
   interface StaticDataRouteOption {
     title?: string | TitleFn;
     shortTitle?: string;
-    hasParent?: boolean;
+    backRoute?: FileRouteTypes["to"];
     dev?: true;
     section?: {
       id: FileRouteTypes["id"];

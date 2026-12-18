@@ -13,7 +13,7 @@ export const Route = createFileRoute(
   }),
   headers: cacheHeader(5),
   staticData: {
-    hasParent: true,
+    backRoute: "/educational-work/career-guidance/news",
   },
 });
 

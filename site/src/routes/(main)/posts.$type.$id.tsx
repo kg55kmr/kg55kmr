@@ -9,7 +9,7 @@ export const Route = createFileRoute("/(main)/posts/$type/$id")({
   loader: async ({ params }) => ({ post: await getPost({ data: params }) }),
   headers: cacheHeader(5),
   staticData: {
-    hasParent: true,
+    backRoute: "/posts/$type",
   },
 });
 

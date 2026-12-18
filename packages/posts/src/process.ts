@@ -64,7 +64,11 @@ export async function processPosts(root: string): Promise<Posts> {
     }),
   );
 
-  posts.sort((a, b) => b.id.localeCompare(a.id, undefined, { numeric: true }));
+  posts.sort((a, b) =>
+    `${b.type}${b.id}`.localeCompare(a.type + a.id, undefined, {
+      numeric: true,
+    }),
+  );
 
   const fullPosts: FullPosts = {};
   const postsList: PostsList = {};
@@ -73,8 +77,13 @@ export async function processPosts(root: string): Promise<Posts> {
 
   for (let i = 0; i < posts.length; i++) {
     const { full, meta, albumPost, type, id } = posts[i];
-    const newer = i > 0 ? posts[i - 1].id : undefined;
-    const older = i < posts.length - 1 ? posts[i + 1].id : undefined;
+    const newer =
+      i > 0 && posts[i - 1].type === type ? posts[i - 1].id : undefined;
+
+    const older =
+      i < posts.length - 1 && posts[i + 1].type === type
+        ? posts[i + 1].id
+        : undefined;
 
     full.tags?.forEach((tag) => {
       const items = tags.get(tag) ?? [];

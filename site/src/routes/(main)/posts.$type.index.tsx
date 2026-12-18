@@ -23,9 +23,6 @@ export const Route = createFileRoute("/(main)/posts/$type/")({
     postsList: await getPostsList({ data: { type: params.type } }),
   }),
   headers: cacheHeader(5),
-  staticData: {
-    hasParent: true,
-  },
 });
 
 function RouteComponent() {

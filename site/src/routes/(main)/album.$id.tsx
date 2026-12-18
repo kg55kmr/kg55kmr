@@ -14,7 +14,7 @@ export const Route = createFileRoute("/(main)/album/$id")({
   }),
   headers: cacheHeader(5),
   staticData: {
-    hasParent: true,
+    backRoute: "/album",
   },
 });
 

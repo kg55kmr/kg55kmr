@@ -23,7 +23,12 @@ function RouteComponent() {
 
   return (
     <LayoutArticle>
-      <ViewPost type="news" id={id} post={post} neighborsByTag="decide" />
+      <ViewPost
+        type="news"
+        id={id}
+        post={post}
+        neighborsByTag="career-guidance"
+      />
     </LayoutArticle>
   );
 }

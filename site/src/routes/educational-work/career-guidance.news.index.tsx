@@ -9,7 +9,7 @@ export const Route = createFileRoute("/educational-work/career-guidance/news/")(
     loader: async () => {
       return {
         items: await getPostsListByTag({
-          data: { type: "news", tag: "decide" },
+          data: { type: "news", tag: "career-guidance" },
         }),
       };
     },

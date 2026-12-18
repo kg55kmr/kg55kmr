@@ -43,7 +43,7 @@ function RouteComponent() {
                   key={e.name}
                   className="flex flex-col items-center text-center"
                 >
-                  <img src={e.image} className="h-60 rounded-xl bg-amber-100" />
+                  <img src={e.image} className="h-60 rounded-xl" />
                   <div className="font-bold">{e.name}</div>
                   <div>{e.postPrint}</div>
                   {e.category && <div>{e.category}</div>}

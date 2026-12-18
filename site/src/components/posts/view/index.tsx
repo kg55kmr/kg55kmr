@@ -33,8 +33,8 @@ export function ViewPost(props: ViewPostProps) {
         <Thumbnail src={getPostThumbnailUrl(props.type, props.id)} />
       )}
       <PostMarkdown content={post.content} type={props.type} id={props.id} />
-      <hr className="my-5 text-slate-300" />
-      <div className="flex flex-col gap-2 sm:flex-row sm:justify-between">
+      {/* <hr className="my-5 text-slate-300" /> */}
+      {/* <div className="flex flex-col gap-2 sm:flex-row sm:justify-between">
         <NavigationButton neighbor={newer} icon={<ArrowLeft />}>
           Новіша публікація
         </NavigationButton>
@@ -45,7 +45,7 @@ export function ViewPost(props: ViewPostProps) {
         >
           Старіша публікація
         </NavigationButton>
-      </div>
+      </div> */}
     </>
   );
 }

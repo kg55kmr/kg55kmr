@@ -125,7 +125,7 @@ import { Route as EducationalWorkCaPrimroseIndexRouteImport } from './routes/edu
 import { Route as EducationalWorkCaPrimroseCharterRouteImport } from './routes/educational-work/ca-primrose.charter'
 import { Route as EducationalWorkCaPrimroseConditionsForEffectivenessRouteImport } from './routes/educational-work/ca-primrose.conditions-for-effectiveness'
 import { Route as EducationalWorkCaPrimroseDirectionsRouteImport } from './routes/educational-work/ca-primrose.directions'
-import { Route as EducationalWorkCaPrimroseEventsRouteImport } from './routes/educational-work/ca-primrose.events'
+import { Route as EducationalWorkCaPrimroseNewsRouteImport } from './routes/educational-work/ca-primrose.news'
 import { Route as EducationalWorkCaPrimrosePresentationsRouteImport } from './routes/educational-work/ca-primrose.presentations'
 import { Route as EducationalWorkCaPrimroseRulesRouteImport } from './routes/educational-work/ca-primrose.rules'
 import { Route as EducationalWorkCaPrimroseStructureRouteImport } from './routes/educational-work/ca-primrose.structure'
@@ -210,6 +210,8 @@ import { Route as SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRout
 import { Route as SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRouteImport } from './routes/social-and-psychological-service/speech-therapist.tips-for-pupils'
 import { Route as mainPostsTypeIndexRouteImport } from './routes/(main)/posts.$type.index'
 import { Route as mainPostsTypeIdRouteImport } from './routes/(main)/posts.$type.$id'
+import { Route as EducationalWorkCaPrimroseNewsIndexRouteImport } from './routes/educational-work/ca-primrose.news.index'
+import { Route as EducationalWorkCaPrimroseNewsIdRouteImport } from './routes/educational-work/ca-primrose.news.$id'
 import { Route as EducationalWorkCareerGuidanceNewsIndexRouteImport } from './routes/educational-work/career-guidance.news.index'
 import { Route as EducationalWorkCareerGuidanceNewsIdRouteImport } from './routes/educational-work/career-guidance.news.$id'
 import { Route as ApiGithubShaRepoShaRouteImport } from './routes/api/github.sha.$repo.$sha'
@@ -856,10 +858,10 @@ const EducationalWorkCaPrimroseDirectionsRoute =
     path: '/ca-primrose/directions',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
-const EducationalWorkCaPrimroseEventsRoute =
-  EducationalWorkCaPrimroseEventsRouteImport.update({
-    id: '/ca-primrose/events',
-    path: '/ca-primrose/events',
+const EducationalWorkCaPrimroseNewsRoute =
+  EducationalWorkCaPrimroseNewsRouteImport.update({
+    id: '/ca-primrose/news',
+    path: '/ca-primrose/news',
     getParentRoute: () => EducationalWorkRouteRoute,
   } as any)
 const EducationalWorkCaPrimrosePresentationsRoute =
@@ -1406,6 +1408,18 @@ const mainPostsTypeIdRoute = mainPostsTypeIdRouteImport.update({
   path: '/$id',
   getParentRoute: () => mainPostsTypeRoute,
 } as any)
+const EducationalWorkCaPrimroseNewsIndexRoute =
+  EducationalWorkCaPrimroseNewsIndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => EducationalWorkCaPrimroseNewsRoute,
+  } as any)
+const EducationalWorkCaPrimroseNewsIdRoute =
+  EducationalWorkCaPrimroseNewsIdRouteImport.update({
+    id: '/$id',
+    path: '/$id',
+    getParentRoute: () => EducationalWorkCaPrimroseNewsRoute,
+  } as any)
 const EducationalWorkCareerGuidanceNewsIndexRoute =
   EducationalWorkCareerGuidanceNewsIndexRouteImport.update({
     id: '/',
@@ -1537,7 +1551,7 @@ export interface FileRoutesByFullPath {
   '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
   '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
-  '/educational-work/ca-primrose/events': typeof EducationalWorkCaPrimroseEventsRoute
+  '/educational-work/ca-primrose/news': typeof EducationalWorkCaPrimroseNewsRouteWithChildren
   '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
@@ -1624,8 +1638,10 @@ export interface FileRoutesByFullPath {
   '/social-and-psychological-service/social-pedagogue/': typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute
   '/social-and-psychological-service/speech-therapist/': typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute
   '/posts/$type/$id': typeof mainPostsTypeIdRoute
+  '/educational-work/ca-primrose/news/$id': typeof EducationalWorkCaPrimroseNewsIdRoute
   '/educational-work/career-guidance/news/$id': typeof EducationalWorkCareerGuidanceNewsIdRoute
   '/posts/$type/': typeof mainPostsTypeIndexRoute
+  '/educational-work/ca-primrose/news/': typeof EducationalWorkCaPrimroseNewsIndexRoute
   '/educational-work/career-guidance/news/': typeof EducationalWorkCareerGuidanceNewsIndexRoute
   '/api/github/sha/$repo/$sha': typeof ApiGithubShaRepoShaRoute
 }
@@ -1730,7 +1746,6 @@ export interface FileRoutesByTo {
   '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
   '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
-  '/educational-work/ca-primrose/events': typeof EducationalWorkCaPrimroseEventsRoute
   '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
@@ -1816,8 +1831,10 @@ export interface FileRoutesByTo {
   '/social-and-psychological-service/social-pedagogue': typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute
   '/social-and-psychological-service/speech-therapist': typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute
   '/posts/$type/$id': typeof mainPostsTypeIdRoute
+  '/educational-work/ca-primrose/news/$id': typeof EducationalWorkCaPrimroseNewsIdRoute
   '/educational-work/career-guidance/news/$id': typeof EducationalWorkCareerGuidanceNewsIdRoute
   '/posts/$type': typeof mainPostsTypeIndexRoute
+  '/educational-work/ca-primrose/news': typeof EducationalWorkCaPrimroseNewsIndexRoute
   '/educational-work/career-guidance/news': typeof EducationalWorkCareerGuidanceNewsIndexRoute
   '/api/github/sha/$repo/$sha': typeof ApiGithubShaRepoShaRoute
 }
@@ -1936,7 +1953,7 @@ export interface FileRoutesById {
   '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
   '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
-  '/educational-work/ca-primrose/events': typeof EducationalWorkCaPrimroseEventsRoute
+  '/educational-work/ca-primrose/news': typeof EducationalWorkCaPrimroseNewsRouteWithChildren
   '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
   '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
   '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
@@ -2023,8 +2040,10 @@ export interface FileRoutesById {
   '/social-and-psychological-service/social-pedagogue/': typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute
   '/social-and-psychological-service/speech-therapist/': typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute
   '/(main)/posts/$type/$id': typeof mainPostsTypeIdRoute
+  '/educational-work/ca-primrose/news/$id': typeof EducationalWorkCaPrimroseNewsIdRoute
   '/educational-work/career-guidance/news/$id': typeof EducationalWorkCareerGuidanceNewsIdRoute
   '/(main)/posts/$type/': typeof mainPostsTypeIndexRoute
+  '/educational-work/ca-primrose/news/': typeof EducationalWorkCaPrimroseNewsIndexRoute
   '/educational-work/career-guidance/news/': typeof EducationalWorkCareerGuidanceNewsIndexRoute
   '/api/github/sha/$repo/$sha': typeof ApiGithubShaRepoShaRoute
 }
@@ -2143,7 +2162,7 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/charter'
     | '/educational-work/ca-primrose/conditions-for-effectiveness'
     | '/educational-work/ca-primrose/directions'
-    | '/educational-work/ca-primrose/events'
+    | '/educational-work/ca-primrose/news'
     | '/educational-work/ca-primrose/presentations'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
@@ -2230,8 +2249,10 @@ export interface FileRouteTypes {
     | '/social-and-psychological-service/social-pedagogue/'
     | '/social-and-psychological-service/speech-therapist/'
     | '/posts/$type/$id'
+    | '/educational-work/ca-primrose/news/$id'
     | '/educational-work/career-guidance/news/$id'
     | '/posts/$type/'
+    | '/educational-work/ca-primrose/news/'
     | '/educational-work/career-guidance/news/'
     | '/api/github/sha/$repo/$sha'
   fileRoutesByTo: FileRoutesByTo
@@ -2336,7 +2357,6 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/charter'
     | '/educational-work/ca-primrose/conditions-for-effectiveness'
     | '/educational-work/ca-primrose/directions'
-    | '/educational-work/ca-primrose/events'
     | '/educational-work/ca-primrose/presentations'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
@@ -2422,8 +2442,10 @@ export interface FileRouteTypes {
     | '/social-and-psychological-service/social-pedagogue'
     | '/social-and-psychological-service/speech-therapist'
     | '/posts/$type/$id'
+    | '/educational-work/ca-primrose/news/$id'
     | '/educational-work/career-guidance/news/$id'
     | '/posts/$type'
+    | '/educational-work/ca-primrose/news'
     | '/educational-work/career-guidance/news'
     | '/api/github/sha/$repo/$sha'
   id:
@@ -2541,7 +2563,7 @@ export interface FileRouteTypes {
     | '/educational-work/ca-primrose/charter'
     | '/educational-work/ca-primrose/conditions-for-effectiveness'
     | '/educational-work/ca-primrose/directions'
-    | '/educational-work/ca-primrose/events'
+    | '/educational-work/ca-primrose/news'
     | '/educational-work/ca-primrose/presentations'
     | '/educational-work/ca-primrose/rules'
     | '/educational-work/ca-primrose/structure'
@@ -2628,8 +2650,10 @@ export interface FileRouteTypes {
     | '/social-and-psychological-service/social-pedagogue/'
     | '/social-and-psychological-service/speech-therapist/'
     | '/(main)/posts/$type/$id'
+    | '/educational-work/ca-primrose/news/$id'
     | '/educational-work/career-guidance/news/$id'
     | '/(main)/posts/$type/'
+    | '/educational-work/ca-primrose/news/'
     | '/educational-work/career-guidance/news/'
     | '/api/github/sha/$repo/$sha'
   fileRoutesById: FileRoutesById
@@ -3464,11 +3488,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EducationalWorkCaPrimroseDirectionsRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
-    '/educational-work/ca-primrose/events': {
-      id: '/educational-work/ca-primrose/events'
-      path: '/ca-primrose/events'
-      fullPath: '/educational-work/ca-primrose/events'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseEventsRouteImport
+    '/educational-work/ca-primrose/news': {
+      id: '/educational-work/ca-primrose/news'
+      path: '/ca-primrose/news'
+      fullPath: '/educational-work/ca-primrose/news'
+      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsRouteImport
       parentRoute: typeof EducationalWorkRouteRoute
     }
     '/educational-work/ca-primrose/presentations': {
@@ -4059,6 +4083,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof mainPostsTypeIdRouteImport
       parentRoute: typeof mainPostsTypeRoute
     }
+    '/educational-work/ca-primrose/news/': {
+      id: '/educational-work/ca-primrose/news/'
+      path: '/'
+      fullPath: '/educational-work/ca-primrose/news/'
+      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsIndexRouteImport
+      parentRoute: typeof EducationalWorkCaPrimroseNewsRoute
+    }
+    '/educational-work/ca-primrose/news/$id': {
+      id: '/educational-work/ca-primrose/news/$id'
+      path: '/$id'
+      fullPath: '/educational-work/ca-primrose/news/$id'
+      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsIdRouteImport
+      parentRoute: typeof EducationalWorkCaPrimroseNewsRoute
+    }
     '/educational-work/career-guidance/news/': {
       id: '/educational-work/career-guidance/news/'
       path: '/'
@@ -4226,6 +4264,23 @@ const EducationalProcessRouteRouteWithChildren =
     EducationalProcessRouteRouteChildren,
   )
 
+interface EducationalWorkCaPrimroseNewsRouteChildren {
+  EducationalWorkCaPrimroseNewsIdRoute: typeof EducationalWorkCaPrimroseNewsIdRoute
+  EducationalWorkCaPrimroseNewsIndexRoute: typeof EducationalWorkCaPrimroseNewsIndexRoute
+}
+
+const EducationalWorkCaPrimroseNewsRouteChildren: EducationalWorkCaPrimroseNewsRouteChildren =
+  {
+    EducationalWorkCaPrimroseNewsIdRoute: EducationalWorkCaPrimroseNewsIdRoute,
+    EducationalWorkCaPrimroseNewsIndexRoute:
+      EducationalWorkCaPrimroseNewsIndexRoute,
+  }
+
+const EducationalWorkCaPrimroseNewsRouteWithChildren =
+  EducationalWorkCaPrimroseNewsRoute._addFileChildren(
+    EducationalWorkCaPrimroseNewsRouteChildren,
+  )
+
 interface EducationalWorkCareerGuidanceNewsRouteChildren {
   EducationalWorkCareerGuidanceNewsIdRoute: typeof EducationalWorkCareerGuidanceNewsIdRoute
   EducationalWorkCareerGuidanceNewsIndexRoute: typeof EducationalWorkCareerGuidanceNewsIndexRoute
@@ -4259,7 +4314,7 @@ interface EducationalWorkRouteRouteChildren {
   EducationalWorkCaPrimroseCharterRoute: typeof EducationalWorkCaPrimroseCharterRoute
   EducationalWorkCaPrimroseConditionsForEffectivenessRoute: typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
   EducationalWorkCaPrimroseDirectionsRoute: typeof EducationalWorkCaPrimroseDirectionsRoute
-  EducationalWorkCaPrimroseEventsRoute: typeof EducationalWorkCaPrimroseEventsRoute
+  EducationalWorkCaPrimroseNewsRoute: typeof EducationalWorkCaPrimroseNewsRouteWithChildren
   EducationalWorkCaPrimrosePresentationsRoute: typeof EducationalWorkCaPrimrosePresentationsRoute
   EducationalWorkCaPrimroseRulesRoute: typeof EducationalWorkCaPrimroseRulesRoute
   EducationalWorkCaPrimroseStructureRoute: typeof EducationalWorkCaPrimroseStructureRoute
@@ -4306,7 +4361,8 @@ const EducationalWorkRouteRouteChildren: EducationalWorkRouteRouteChildren = {
     EducationalWorkCaPrimroseConditionsForEffectivenessRoute,
   EducationalWorkCaPrimroseDirectionsRoute:
     EducationalWorkCaPrimroseDirectionsRoute,
-  EducationalWorkCaPrimroseEventsRoute: EducationalWorkCaPrimroseEventsRoute,
+  EducationalWorkCaPrimroseNewsRoute:
+    EducationalWorkCaPrimroseNewsRouteWithChildren,
   EducationalWorkCaPrimrosePresentationsRoute:
     EducationalWorkCaPrimrosePresentationsRoute,
   EducationalWorkCaPrimroseRulesRoute: EducationalWorkCaPrimroseRulesRoute,

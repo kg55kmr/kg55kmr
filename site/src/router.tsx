@@ -32,6 +32,8 @@ declare module "@tanstack/react-router" {
     shortTitle?: string;
     backRoute?: FileRouteTypes["to"];
     dev?: true;
+    gray?: true;
+
     section?: {
       id: FileRouteTypes["id"];
       thumbnail: string;

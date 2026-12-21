@@ -152,7 +152,11 @@ function getRoute(opts: {
       break;
 
     default:
-      title = getTitle({ static: parentStaticData, data: opts.data });
+      title = getTitle({
+        static: parentStaticData,
+        useShortTitle: true,
+        data: opts.data,
+      });
   }
 
   return { title };

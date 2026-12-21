@@ -6,7 +6,7 @@ export const Route = createFileRoute(
 )({
   component: RouteComponent,
   staticData: {
-    title: "Напрямки діяльності",
+    title: "Напрями діяльності",
   },
 });
 

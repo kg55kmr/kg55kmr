@@ -151,6 +151,10 @@ export const educationalWork = [
         groupTitle: 'ДЮГО "Первоцвіт"',
         items: [
           { to: "/educational-work/ca-primrose", icon: Flower2 },
+          {
+            to: "/educational-work/ca-primrose/news",
+            icon: CalendarClock,
+          },
           { to: "/educational-work/ca-primrose/charter", icon: FileText },
           { to: "/educational-work/ca-primrose/structure", icon: Network },
           { to: "/educational-work/ca-primrose/rules", icon: Scale },
@@ -162,10 +166,6 @@ export const educationalWork = [
           {
             to: "/educational-work/ca-primrose/presentations",
             icon: Presentation,
-          },
-          {
-            to: "/educational-work/ca-primrose/events",
-            icon: CalendarClock,
           },
         ],
       },

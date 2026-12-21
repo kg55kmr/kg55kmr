@@ -205,6 +205,7 @@ declare module 'virtual:static-assets' {
     "images/працівники/рзаєва.jpg" |
     "images/працівники/рябоконь.jpg" |
     "images/працівники/скрипченко.jpg" |
+    "images/працівники/сологуб.jpg" |
     "images/працівники/старікова.jpg" |
     "images/працівники/стрембицька.jpg" |
     "images/працівники/таран.jpg" |

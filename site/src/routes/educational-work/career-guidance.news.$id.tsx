@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { LayoutArticle } from "~/components/layout-article";
+import { Article } from "~/components/layout";
 import { ViewPost } from "~/components/posts/view";
 import { cacheHeader } from "~/lib/headers";
 import { getPost } from "~/server/server-fn";
@@ -14,6 +14,7 @@ export const Route = createFileRoute(
   headers: cacheHeader(5),
   staticData: {
     backRoute: "/educational-work/career-guidance/news",
+    gray: true,
   },
 });
 
@@ -22,13 +23,13 @@ function RouteComponent() {
   const { id } = Route.useParams();
 
   return (
-    <LayoutArticle>
+    <Article>
       <ViewPost
         type="news"
         id={id}
         post={post}
         neighborsByTag="career-guidance"
       />
-    </LayoutArticle>
+    </Article>
   );
 }

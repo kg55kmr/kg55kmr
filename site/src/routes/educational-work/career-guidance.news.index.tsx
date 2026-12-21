@@ -6,13 +6,12 @@ import { getPostsListByTag } from "~/server/server-fn";
 export const Route = createFileRoute("/educational-work/career-guidance/news/")(
   {
     component: RouteComponent,
-    loader: async () => {
-      return {
-        items: await getPostsListByTag({
-          data: { type: "news", tag: "career-guidance" },
-        }),
-      };
-    },
+    loader: async () => ({
+      items: await getPostsListByTag({
+        data: { type: "news", tag: "career-guidance" },
+      }),
+    }),
+    staticData: { gray: true },
   },
 );
 

@@ -65,7 +65,7 @@ export function PostsBrowser(props: PostsBrowserProps) {
             value={props.searchText}
             onChange={(e) => onSearch(e.target.value)}
             style={{ scrollMarginTop: `calc(${offset}px + 1rem)` }}
-            className="input mb-5 pl-9 text-lg"
+            className="input mb-5 bg-white pl-9 text-lg"
           />
         </label>
       )}

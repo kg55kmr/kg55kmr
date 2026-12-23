@@ -20,6 +20,8 @@ export function ViewPost(props: ViewPostProps) {
   let newer = post.newer;
   let older = post.older;
 
+  if (post.pinNeighbors) ({ newer, older } = post.pinNeighbors);
+
   if (neighborsByTag) {
     const newLocal = post.neighborsByTag?.[neighborsByTag];
     newer = newLocal?.newer;

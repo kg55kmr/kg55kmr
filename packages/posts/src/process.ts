@@ -3,6 +3,7 @@ import type {
   AlbumPosts,
   FullPosts,
   MetaPost,
+  Neighbors,
   Post,
   Posts,
   PostsList,
@@ -96,11 +97,11 @@ export async function processPosts(root: string): Promise<Posts> {
 
     postsList[type] ??= { items: [], pinItems: [] };
 
-    const postsListTarget = meta.pin
+    const targetPostsList = meta.pin
       ? postsList[type].pinItems
       : postsList[type].items;
 
-    postsListTarget.push({ ...meta, tags: full.tags });
+    targetPostsList.push({ ...meta, tags: full.tags });
 
     if (albumPost) album[id] = albumPost;
   }
@@ -108,14 +109,14 @@ export async function processPosts(root: string): Promise<Posts> {
   tags.forEach((posts, tag) => {
     posts.forEach(({ type, id }, i) => {
       const post = fullPosts[type][id];
-
       post.neighborsByTag ??= {};
-      post.neighborsByTag[tag] ??= { newer: undefined, older: undefined };
 
-      const byTag = post.neighborsByTag[tag];
+      const neighbors: Neighbors = { newer: undefined, older: undefined };
 
-      if (i > 0) byTag.newer = posts[i - 1].id;
-      if (i < posts.length - 1) byTag.older = posts[i + 1].id;
+      if (i > 0) neighbors.newer = posts[i - 1].id;
+      if (i < posts.length - 1) neighbors.older = posts[i + 1].id;
+
+      post.neighborsByTag[tag] = neighbors;
     });
   });
 
@@ -126,6 +127,16 @@ export async function processPosts(root: string): Promise<Posts> {
       items: group.items.slice(0, 5),
       pinItems: group.pinItems,
     };
+
+    const pinItems = group.pinItems;
+    for (let i = 0; i < pinItems.length; i++) {
+      const neighbors: Neighbors = { newer: undefined, older: undefined };
+
+      if (i > 0) neighbors.newer = pinItems[i - 1].id;
+      if (i < pinItems.length - 1) neighbors.older = pinItems[i + 1].id;
+
+      fullPosts[type][pinItems[i].id].pinNeighbors = neighbors;
+    }
   }
 
   return {

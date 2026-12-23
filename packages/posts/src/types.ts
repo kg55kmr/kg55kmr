@@ -17,10 +17,13 @@ export type CachePost = Omit<MetaPost, "id"> & {
   mtimeMs: number;
 };
 
-type Neighbors = { newer?: string; older?: string };
+export type Neighbors = { newer?: string; older?: string };
 
 export type Post = CachePost &
-  Neighbors & { neighborsByTag?: Record<string, Neighbors> };
+  Neighbors & {
+    neighborsByTag?: Record<string, Neighbors>;
+    pinNeighbors?: Neighbors;
+  };
 
 export type AlbumPost = Omit<
   MetaPost,

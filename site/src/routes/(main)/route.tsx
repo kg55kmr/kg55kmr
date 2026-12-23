@@ -58,11 +58,7 @@ function Photos(props: { images: ImageKitImage[] }) {
           className="absolute inset-0 grid grid-cols-2 gap-2 overflow-hidden md:grid-cols-4"
         >
           {images.map((image) => (
-            <img
-              key={image.url}
-              src={image.previewUrl}
-              className="aspect-video h-full"
-            />
+            <img key={image.url} src={image.previewUrl} className="aspect-video h-full" />
           ))}
         </motion.div>
       </AnimatePresence>

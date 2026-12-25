@@ -10,11 +10,7 @@ export type YouTubeItem = {
   thumbnail: string;
 };
 
-export async function requestPlaylist(
-  id: string,
-  limit?: number,
-  pageToken?: string,
-) {
+export async function requestPlaylist(id: string, limit?: number, pageToken?: string) {
   if (limit === 0) return [];
   const page = pageToken ? `&pageToken=${pageToken}` : "";
   const base = `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=${id}&key=${serverEnv.GOOGLE_API_KEY}${page}`;
@@ -48,9 +44,7 @@ export async function requestPlaylist(
   }
 
   if (nextPageToken)
-    result = result.concat(
-      await requestPlaylist(id, limit ? limit - 1 : undefined, nextPageToken),
-    );
+    result = result.concat(await requestPlaylist(id, limit ? limit - 1 : undefined, nextPageToken));
 
   return result;
 }

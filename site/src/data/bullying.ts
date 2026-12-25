@@ -27,8 +27,7 @@ export const groups: Group[] = [
     title: "Порядки та алгоритми дій",
     documents: [
       {
-        title:
-          "Порядок дій щодо запобігання і протидії булінгу в закладі освіти",
+        title: "Порядок дій щодо запобігання і протидії булінгу в закладі освіти",
         url: "https://drive.google.com/file/d/1ygfzK4R5x81BSJpPguu9oWJ0oEkH0oj6/view",
       },
       {
@@ -46,8 +45,7 @@ export const groups: Group[] = [
     title: "Положення та плани",
     documents: [
       {
-        title:
-          "Положення про запобігання і протидію насильству та жорстокому поводженню з дітьми",
+        title: "Положення про запобігання і протидію насильству та жорстокому поводженню з дітьми",
         url: "https://drive.google.com/file/d/1s_yen3VjMJ10bid-07MygswJebe6kBbn/view",
       },
       {

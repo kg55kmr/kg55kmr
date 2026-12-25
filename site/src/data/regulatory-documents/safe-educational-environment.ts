@@ -11,8 +11,7 @@ export const safeEducationalEnvironment: RegulatoryDocuments = [
       },
       // TODO: додати номер і дату документа
       {
-        title:
-          "Закон України «Про запобігання та протидію домашньому насильству»",
+        title: "Закон України «Про запобігання та протидію домашньому насильству»",
         url: "https://zakon.rada.gov.ua/laws/show/2229-19",
       },
       // TODO: додати номер і дату документа

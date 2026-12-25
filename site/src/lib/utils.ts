@@ -1,8 +1,4 @@
-import type {
-  FilesInFolder,
-  StaticAssetDirectory,
-  StaticAssetPath,
-} from "virtual:static-assets";
+import type { FilesInFolder, StaticAssetDirectory, StaticAssetPath } from "virtual:static-assets";
 
 export function dirAsset<T extends StaticAssetDirectory>(dir: T) {
   function fileAsset(file: DirAsset<T>): string;

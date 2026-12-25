@@ -228,11 +228,7 @@ function RouteComponent() {
   return (
     <Tabs>
       {data.map((classData) => (
-        <Tabs.Tab
-          key={classData.class}
-          title={classData.class}
-          value={classData.class}
-        >
+        <Tabs.Tab key={classData.class} title={classData.class} value={classData.class}>
           <ul className="ml-4 list-disc">
             {classData.items
               .toSorted((a, b) => a.title.localeCompare(b.title))

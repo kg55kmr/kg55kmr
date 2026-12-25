@@ -9,7 +9,7 @@
   ],
   "scripts": {
     "build": "tsx --env-file=../../site/.env.local ./src/main",
-    "format": "prettier -w ../../../posts/**/*.md"
+    "format": "oxfmt ../../../posts/**/*.md"
   },
   "dependencies": {
     "@imagekit/nodejs": "^7.15.0",

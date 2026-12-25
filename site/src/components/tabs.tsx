@@ -52,10 +52,7 @@ function Desktop(props: TabsProps & { items: TabProps[] }) {
   const offset = useStickyOffset() + 5;
   const verticalStyle = {
     top: props.orientation === "vertical" ? `${offset}px` : undefined,
-    height:
-      props.orientation === "vertical"
-        ? `calc(100vh - ${offset}px)`
-        : undefined,
+    height: props.orientation === "vertical" ? `calc(100vh - ${offset}px)` : undefined,
   } satisfies CSSProperties;
   const listRef = useScrollIntoView({
     enabled: props.scrollIntoView,
@@ -69,8 +66,7 @@ function Desktop(props: TabsProps & { items: TabProps[] }) {
       value={props.value}
       onValueChange={(v) => props.onValueChange?.(v)}
       className={cn(
-        props.orientation === "vertical" &&
-          "grid grid-cols-[fit-content(25%)_1fr] gap-4",
+        props.orientation === "vertical" && "grid grid-cols-[fit-content(25%)_1fr] gap-4",
       )}
     >
       <TabsPrimitive.List
@@ -78,8 +74,7 @@ function Desktop(props: TabsProps & { items: TabProps[] }) {
         style={verticalStyle}
         className={cn(
           props.orientation === "horizontal" && "flex flex-wrap gap-x-1 py-2",
-          props.orientation === "vertical" &&
-            "sticky flex flex-col gap-1 overflow-y-auto",
+          props.orientation === "vertical" && "sticky flex flex-col gap-1 overflow-y-auto",
         )}
       >
         {props.items.map((item) => (
@@ -140,9 +135,7 @@ function useScrollIntoView(opts: { value?: string; enabled?: boolean }) {
     if (!listRef.current) return;
     if (!opts.enabled) return;
 
-    const activeTab = listRef.current.querySelector(
-      "[data-active]",
-    ) as HTMLElement;
+    const activeTab = listRef.current.querySelector("[data-active]") as HTMLElement;
 
     if (activeTab) {
       activeTab.scrollIntoView({

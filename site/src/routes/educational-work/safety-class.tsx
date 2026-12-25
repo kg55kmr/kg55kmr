@@ -31,9 +31,7 @@ function RouteComponent() {
   return (
     <Tabs
       value={id}
-      onValueChange={(id) =>
-        navigate({ search: { id }, resetScroll: false, replace: true })
-      }
+      onValueChange={(id) => navigate({ search: { id }, resetScroll: false, replace: true })}
     >
       {Object.entries(data).map(([k, v]) => (
         <Tabs.Tab key={k} title={v.title} value={k}>
@@ -53,9 +51,7 @@ function LifeSafety() {
 }
 
 function PreMedicalCare() {
-  return (
-    <ImageKitGallery path="educational-work/safety-class/pre-medical-care" />
-  );
+  return <ImageKitGallery path="educational-work/safety-class/pre-medical-care" />;
 }
 
 function MineSafety() {

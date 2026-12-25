@@ -21,7 +21,5 @@ export function Highlight(props: Props) {
 
   const parts = props.text.split(regex);
 
-  return parts.map((p, i) => (
-    <Fragment key={i}>{regex.test(p) ? <mark>{p}</mark> : p}</Fragment>
-  ));
+  return parts.map((p, i) => <Fragment key={i}>{regex.test(p) ? <mark>{p}</mark> : p}</Fragment>);
 }

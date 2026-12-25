@@ -1,12 +1,6 @@
 import { useMatches, useRouter } from "@tanstack/react-router";
 import { cn } from "cn";
-import {
-  type ReactElement,
-  type ReactNode,
-  useLayoutEffect,
-  useRef,
-  useState,
-} from "react";
+import { type ReactElement, type ReactNode, useLayoutEffect, useRef, useState } from "react";
 import { useRouteTitle, useSection } from "~/hooks/use-sections";
 import { useStickyOffset } from "~/hooks/use-sticky";
 import { LayoutFooter } from "./footer";

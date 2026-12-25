@@ -14,4 +14,3 @@ export const Route = createFileRoute(
 function RouteComponent() {
   return <RegulatoryDocuments items={safeEducationalEnvironment} />;
 }
-

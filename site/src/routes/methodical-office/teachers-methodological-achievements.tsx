@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Sheet } from "~/components/sheets";
 
-export const Route = createFileRoute(
-  "/methodical-office/teachers-methodological-achievements",
-)({
+export const Route = createFileRoute("/methodical-office/teachers-methodological-achievements")({
   component: RouteComponent,
   staticData: {
     title: "Методичні надбання вчителів",

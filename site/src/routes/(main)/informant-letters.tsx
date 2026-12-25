@@ -69,16 +69,10 @@ function Section(props: { title: string; id: type; year: number }) {
               <td>№{item.num}</td>
               <td>{item.date}</td>
               <td>
-                <ExternalLink href={item.letter.sharedLink}>
-                  посилання
-                </ExternalLink>
+                <ExternalLink href={item.letter.sharedLink}>посилання</ExternalLink>
               </td>
               <td>
-                {item.apps && (
-                  <ExternalLink href={item.apps.sharedLink}>
-                    посилання
-                  </ExternalLink>
-                )}
+                {item.apps && <ExternalLink href={item.apps.sharedLink}>посилання</ExternalLink>}
               </td>
             </tr>
           ))}
@@ -92,9 +86,7 @@ function useInformantLetters(id: type, selectedYear: number) {
   return useSuspenseQuery({
     queryKey: ["informant-letters", id, selectedYear],
     queryFn: () =>
-      fetch(
-        `https://informant-letters.kg55kmr.vercel.app/${id}/${selectedYear}.json`,
-      )
+      fetch(`https://informant-letters.kg55kmr.vercel.app/${id}/${selectedYear}.json`)
         .then((r) => r.json())
         .then(schema.parse),
   }).data;

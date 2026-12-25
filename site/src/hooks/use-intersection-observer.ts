@@ -10,10 +10,7 @@ export function useIntersectionObserver() {
 
   useEffect(() => {
     observer.current = new IntersectionObserver(
-      (entries) =>
-        entries.forEach((e) =>
-          elements.current.get(e.target)?.(e.isIntersecting),
-        ),
+      (entries) => entries.forEach((e) => elements.current.get(e.target)?.(e.isIntersecting)),
       { rootMargin: `${-offset}px 0px 0px 0px` },
     );
 

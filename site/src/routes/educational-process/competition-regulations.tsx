@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink } from "~/components/link";
 
-export const Route = createFileRoute(
-  "/educational-process/competition-regulations",
-)({
+export const Route = createFileRoute("/educational-process/competition-regulations")({
   component: RouteComponent,
   staticData: {
     title: "Положення конкурсів",
@@ -18,13 +16,7 @@ const art = {
         <circle cx="50" cy="30" r="7" />
         <ellipse cx="50" cy="30" rx="28" ry="11" />
         <ellipse cx="50" cy="30" rx="28" ry="11" transform="rotate(60 50 30)" />
-        <ellipse
-          cx="50"
-          cy="30"
-          rx="28"
-          ry="11"
-          transform="rotate(120 50 30)"
-        />
+        <ellipse cx="50" cy="30" rx="28" ry="11" transform="rotate(120 50 30)" />
       </>
     ),
   },

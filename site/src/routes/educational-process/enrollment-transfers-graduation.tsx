@@ -2,9 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Embed } from "~/components/embed";
 import { Tabs } from "~/components/tabs";
 
-export const Route = createFileRoute(
-  "/educational-process/enrollment-transfers-graduation",
-)({
+export const Route = createFileRoute("/educational-process/enrollment-transfers-graduation")({
   component: RouteComponent,
   staticData: {
     title: "Зарахування, переведення та випуск учнів",

@@ -41,21 +41,10 @@ function Classes(props: {
 }) {
   const isLast = props.years === yearsList[0];
   return (
-    <Tabs
-      value={props.activeTab}
-      onValueChange={(className) => props.onTabClick?.(className)}
-    >
+    <Tabs value={props.activeTab} onValueChange={(className) => props.onTabClick?.(className)}>
       {props.classes.map(({ name: className, subjects }) => (
-        <Tabs.Tab
-          key={className}
-          value={className}
-          title={formatClass(className, props.years)}
-        >
-          <Subjects
-            subjects={subjects}
-            years={props.years}
-            className={className}
-          />
+        <Tabs.Tab key={className} value={className} title={formatClass(className, props.years)}>
+          <Subjects subjects={subjects} years={props.years} className={className} />
         </Tabs.Tab>
       ))}
       {isLast && OtherTabs()}
@@ -68,16 +57,8 @@ function OtherTabs() {
     <Tabs.Tab key="contacts" value="contacts" title="Зворотній зв'язок">
       <Pdf src={asset("documents/emails.pdf")} />
     </Tabs.Tab>,
-    <Tabs.Tab
-      key="consultation"
-      value="consultation"
-      title="Графік онлайн/офлайн консультацій"
-    >
-      <Pdf
-        src={asset(
-          "documents/графік-онлайн-офлайн-консультацій-дистанційне-навчання.pdf",
-        )}
-      />
+    <Tabs.Tab key="consultation" value="consultation" title="Графік онлайн/офлайн консультацій">
+      <Pdf src={asset("documents/графік-онлайн-офлайн-консультацій-дистанційне-навчання.pdf")} />
     </Tabs.Tab>,
     <Tabs.Tab key="human" value="human" title="Освітня платформа Human">
       <Human />
@@ -87,19 +68,11 @@ function OtherTabs() {
       <PupilHelp />
     </Tabs.Tab>,
 
-    <Tabs.Tab
-      key="teacher-help"
-      value="teacher-help"
-      title="На допомогу вчителю"
-    >
+    <Tabs.Tab key="teacher-help" value="teacher-help" title="На допомогу вчителю">
       <TeacherHelp />
     </Tabs.Tab>,
 
-    <Tabs.Tab
-      key="parents-help"
-      value="parents-help"
-      title="На допомогу батькам"
-    >
+    <Tabs.Tab key="parents-help" value="parents-help" title="На допомогу батькам">
       <ParentsHelp />
     </Tabs.Tab>,
   ];
@@ -110,14 +83,13 @@ function Human() {
     <div className="content">
       <p>
         <b>
-          Криворізьку гімназію №55 приєднано до сучасної освітньої платформи
-          HUMAN. Освітня платформа HUMAN - система, яка забезпечує повноцінний
-          навчальний процес в умовах дистанційного навчання і включає навчальні
-          плани, мережу школи, розклад уроків, зберiгання тем та планів уроків,
-          роботу з медіаматерiалами, видачу і перевірку домашніх завдань,
-          календар здійснення контролю за якістю знань, моніторинг діяльності як
-          окремо взятого класу, так і учня й учителя, навчальний профіль учня, у
-          якому зберігаються усі досягнення дитини.
+          Криворізьку гімназію №55 приєднано до сучасної освітньої платформи HUMAN. Освітня
+          платформа HUMAN - система, яка забезпечує повноцінний навчальний процес в умовах
+          дистанційного навчання і включає навчальні плани, мережу школи, розклад уроків, зберiгання
+          тем та планів уроків, роботу з медіаматерiалами, видачу і перевірку домашніх завдань,
+          календар здійснення контролю за якістю знань, моніторинг діяльності як окремо взятого
+          класу, так і учня й учителя, навчальний профіль учня, у якому зберігаються усі досягнення
+          дитини.
         </b>
       </p>
       <ul>
@@ -137,33 +109,27 @@ function Human() {
           </ExternalLink>
         </li>
       </ul>
-      <img
-        src={asset("images/зверніть-увагу.jpg")}
-        className="w-60 p-3 md:float-right"
-      />
+      <img src={asset("images/зверніть-увагу.jpg")} className="w-60 p-3 md:float-right" />
       <p>
         <b>Шановні батьки та учні!</b>
       </p>
       <p>
-        Опрацювання навчального матеріалу під час карантину - це особиста
-        відповідальність учня, тому просимо контролювати виконання завдань
-        дітьми та дотримання ними таких правил:
+        Опрацювання навчального матеріалу під час карантину - це особиста відповідальність учня,
+        тому просимо контролювати виконання завдань дітьми та дотримання ними таких правил:
       </p>
       <p>Уроки будуть проводитися згідно розкладу.</p>
       <p>
-        Завдання на урок можна взяти на освітній платформі HUMAN або на
-        офіційному сайті школи у розділі «Дистанційне навчання».
+        Завдання на урок можна взяти на освітній платформі HUMAN або на офіційному сайті школи у
+        розділі «Дистанційне навчання».
       </p>
       <p>
-        Урок створюються та наповнюються відповідно до розкладу уроків учнів 1-9
-        класів КГ №55 КМР. Учень переглядає навчальні матеріали, виконує
-        завдання та виконанні роботи надсилає вчителю на освітній платформі
-        HUMAN або на електронну адресу.
+        Урок створюються та наповнюються відповідно до розкладу уроків учнів 1-9 класів КГ №55 КМР.
+        Учень переглядає навчальні матеріали, виконує завдання та виконанні роботи надсилає вчителю
+        на освітній платформі HUMAN або на електронну адресу.
       </p>
       <p>
-        Під час дистанційного навчання здійснюється оцінювання учнів (крім учнів
-        1-3 класів). Тому просимо відповідально та ретельно виконувати усі
-        завдання
+        Під час дистанційного навчання здійснюється оцінювання учнів (крім учнів 1-3 класів). Тому
+        просимо відповідально та ретельно виконувати усі завдання
       </p>
     </div>
   );
@@ -364,20 +330,11 @@ function Links(props: { src: LinkItem[] }) {
   );
 }
 
-function Subjects(props: {
-  years: string;
-  className: string;
-  subjects: Subject[];
-}) {
+function Subjects(props: { years: string; className: string; subjects: Subject[] }) {
   return (
     <StructuredContent TOCTitle="Предмети">
       {props.subjects.map(({ name, lessons }, i) => (
-        <StructuredContent.Section
-          key={name}
-          id={`subject-${i + 1}`}
-          title={name}
-          className="mb-4"
-        >
+        <StructuredContent.Section key={name} id={`subject-${i + 1}`} title={name} className="mb-4">
           <div className="mb-3 hidden border border-blue-300 bg-blue-100 p-2 font-bold lg:block">
             {name}
           </div>

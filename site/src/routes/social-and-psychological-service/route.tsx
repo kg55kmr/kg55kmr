@@ -8,9 +8,7 @@ export const Route = createFileRoute("/social-and-psychological-service")({
     title: "Соціально-психологічна служба",
     section: {
       id: "/social-and-psychological-service",
-      thumbnail: asset(
-        "images/розділи/соціально-психологічна-служба-мініатюра.jpg",
-      ),
+      thumbnail: asset("images/розділи/соціально-психологічна-служба-мініатюра.jpg"),
     },
   },
 });

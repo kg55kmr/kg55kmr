@@ -3,17 +3,15 @@ import { useState } from "react";
 import { PostsBrowser } from "~/components/posts/browser";
 import { getPostsListByTag } from "~/server/server-fn";
 
-export const Route = createFileRoute("/educational-work/career-guidance/news/")(
-  {
-    component: RouteComponent,
-    loader: async () => ({
-      items: await getPostsListByTag({
-        data: { type: "news", tag: "career-guidance" },
-      }),
+export const Route = createFileRoute("/educational-work/career-guidance/news/")({
+  component: RouteComponent,
+  loader: async () => ({
+    items: await getPostsListByTag({
+      data: { type: "news", tag: "career-guidance" },
     }),
-    staticData: { gray: true },
-  },
-);
+  }),
+  staticData: { gray: true },
+});
 
 function RouteComponent() {
   const [page, setPage] = useState(1);

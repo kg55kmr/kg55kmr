@@ -15,11 +15,7 @@ export function RegulatoryDocuments(props: { items: RegulatoryDocumentsType }) {
   return (
     <Tabs orientation="vertical" defaultValue={props.items[0].section}>
       {props.items.map((section) => (
-        <Tabs.Tab
-          key={section.section}
-          title={section.section}
-          value={section.section}
-        >
+        <Tabs.Tab key={section.section} title={section.section} value={section.section}>
           <Items section={section} />
         </Tabs.Tab>
       ))}

@@ -21,9 +21,7 @@ type ComponentsProps<T extends object> = {
   itemsComponent: FC<{ items: ChronologyEntry<T>[] }>;
 };
 
-export function Chronology<T extends object>(
-  props: Props<T> & ComponentsProps<T>,
-) {
+export function Chronology<T extends object>(props: Props<T> & ComponentsProps<T>) {
   const items = props.items.toReversed();
   return (
     <Tabs orientation="vertical" defaultValue={items[0].date}>
@@ -45,11 +43,7 @@ export type Responsible = { responsible?: string };
 export function MeetingsChronology(props: Props<Responsible>) {
   return (
     <div className="contents">
-      <Chronology
-        {...props}
-        titleComponent={MeetingsTitle}
-        itemsComponent={MeetingsItems}
-      />
+      <Chronology {...props} titleComponent={MeetingsTitle} itemsComponent={MeetingsItems} />
     </div>
   );
 }
@@ -82,9 +76,7 @@ function MeetingsItems(props: { items: ChronologyEntry<Responsible>[] }) {
       {props.items.map((v) => (
         <li key={v.text} className="mb-5">
           {v.text}
-          <div className="text-right font-bold sm:text-left">
-            {v.responsible}
-          </div>
+          <div className="text-right font-bold sm:text-left">{v.responsible}</div>
           {v.items && <MeetingsItems items={v.items} />}
         </li>
       ))}

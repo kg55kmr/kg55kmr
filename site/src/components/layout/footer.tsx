@@ -18,21 +18,14 @@ export function LayoutFooter() {
         <ul>
           {sections?.items.map((item) => (
             <li key={item.title}>
-              <Link
-                {...item}
-                resetScroll={false}
-                className="text-white hover:border-b-2"
-              >
+              <Link {...item} resetScroll={false} className="text-white hover:border-b-2">
                 {item.title}
               </Link>
             </li>
           ))}
         </ul>
       </div>
-      <img
-        src={asset("images/емблема.webp")}
-        className="w-40 place-self-center"
-      />
+      <img src={asset("images/емблема.webp")} className="w-40 place-self-center" />
     </div>
   );
 }

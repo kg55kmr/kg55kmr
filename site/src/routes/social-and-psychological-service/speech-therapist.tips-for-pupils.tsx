@@ -11,13 +11,10 @@ export const Route = createFileRoute(
   },
 });
 
-const images = import.meta.glob<string>(
-  "./-speech-therapist.tips-for-pupils/*.jpg",
-  {
-    eager: true,
-    import: "default",
-  },
-);
+const images = import.meta.glob<string>("./-speech-therapist.tips-for-pupils/*.jpg", {
+  eager: true,
+  import: "default",
+});
 
 function RouteComponent() {
   const items = useImagesSize(Object.values(images), false);

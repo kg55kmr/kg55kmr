@@ -22,17 +22,9 @@ export const postTypes = {
     to: "/posts/$type",
     params: { type: "camp" },
   },
-} satisfies Record<
-  PostType,
-  { title: string } & Pick<LinkOptions, "to" | "params">
->;
+} satisfies Record<PostType, { title: string } & Pick<LinkOptions, "to" | "params">>;
 
-export const postType: string[] = [
-  "news",
-  "announcements",
-  "useful",
-  "camp",
-] satisfies PostType[];
+export const postType: string[] = ["news", "announcements", "useful", "camp"] satisfies PostType[];
 
 export function getPostFileUrl(type: string, id: string, file: string) {
   if (isExternal(file)) return file;
@@ -52,11 +44,7 @@ function isExternal(url: string) {
   return url.startsWith("http");
 }
 
-export function formatPostDate(date: {
-  day: number;
-  month: number;
-  year: number;
-}) {
+export function formatPostDate(date: { day: number; month: number; year: number }) {
   return `${date.day.toString().padStart(2, "0")}.${date.month.toString().padStart(2, "0")}.${date.year}`;
 }
 

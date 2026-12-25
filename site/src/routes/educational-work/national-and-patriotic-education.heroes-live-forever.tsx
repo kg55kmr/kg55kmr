@@ -26,10 +26,7 @@ function RouteComponent() {
 
       <div className="grid gap-5 lg:grid-cols-2">
         <div>
-          <img
-            src={asset("images/герб-україни.webp")}
-            className="mx-auto h-32"
-          />
+          <img src={asset("images/герб-україни.webp")} className="mx-auto h-32" />
           <h1 className="italic">
             "Пам'ятаємо визволителів
             <br />
@@ -42,10 +39,7 @@ function RouteComponent() {
           "Герої живуть вічно"
         </h1>
         <div>
-          <img
-            src={asset("images/прапор-україни-2.jpg")}
-            className="mx-auto h-32"
-          />
+          <img src={asset("images/прапор-україни-2.jpg")} className="mx-auto h-32" />
           <h1 className="italic">
             "Закарбувалися в пам'яті
             <br />
@@ -55,9 +49,7 @@ function RouteComponent() {
         </div>
       </div>
 
-      <h1 className="text-orange-500">
-        Пам'ять про історію залишає слід в сучасності
-      </h1>
+      <h1 className="text-orange-500">Пам'ять про історію залишає слід в сучасності</h1>
       <YouTube videoId="BGUu3hvt94M" />
 
       <ExternalLink href="https://drive.google.com/drive/folders/1U1PbzJFMWLayGEmmZ9I5_gQpaYPfTRLd?usp=drive_link">

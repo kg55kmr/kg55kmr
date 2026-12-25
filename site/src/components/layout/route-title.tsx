@@ -26,7 +26,6 @@ export function LayoutRouteTitle() {
 }
 
 function Wrapper(props: { backRoute: LinkOptions; children: ReactElement }) {
-  if (props.backRoute.to)
-    return <Link {...props.backRoute}>{props.children}</Link>;
+  if (props.backRoute.to) return <Link {...props.backRoute}>{props.children}</Link>;
   return props.children;
 }

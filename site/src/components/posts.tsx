@@ -36,9 +36,7 @@ export function Posts(props: PostsProps) {
         const Icon = post.content ? MoveRight : LucideExternalLink;
         return (
           <DynamicLink key={post.title + id} post={post} id={id}>
-            <div className="font-roboto-condensed text-lg font-bold">
-              {post.title}
-            </div>
+            <div className="font-roboto-condensed text-lg font-bold">{post.title}</div>
             <div className="mb-5">{post.preview}</div>
             <div className="flex justify-between">
               <div className="font-bold text-blue-700">{text}</div>
@@ -62,9 +60,7 @@ function ViewPost({ post }: { post: Post }) {
         <Link to="." resetScroll={false} search={{ id: undefined }}>
           <ArrowLeft className="size-8" />
         </Link>
-        <h1 className="font-roboto-condensed flex-1 text-center text-3xl">
-          {post.title}
-        </h1>
+        <h1 className="font-roboto-condensed flex-1 text-center text-3xl">{post.title}</h1>
       </div>
       {post.content && (
         <div className="content">
@@ -81,12 +77,7 @@ function DynamicLink(props: PropsWithChildren<{ post: Post; id: number }>) {
 
   if (props.post.content)
     return (
-      <Link
-        to="."
-        search={{ id: props.id }}
-        resetScroll={false}
-        className={className}
-      >
+      <Link to="." search={{ id: props.id }} resetScroll={false} className={className}>
         {props.children}
       </Link>
     );

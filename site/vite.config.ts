@@ -16,9 +16,7 @@ export default defineConfig(({ mode }) => {
       port: 3000,
       host: true,
       fs: {
-        allow: isDev
-          ? [searchForWorkspaceRoot(process.cwd()), postsRoot]
-          : undefined,
+        allow: isDev ? [searchForWorkspaceRoot(process.cwd()), postsRoot] : undefined,
       },
     },
     resolve: {

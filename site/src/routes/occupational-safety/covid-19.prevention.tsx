@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { dirAsset } from "~/lib/utils";
 
-export const Route = createFileRoute(
-  "/occupational-safety/covid-19/prevention",
-)({
+export const Route = createFileRoute("/occupational-safety/covid-19/prevention")({
   component: RouteComponent,
   staticData: {
     title: "Профілактика коронавірусної інфекції",
@@ -27,11 +25,7 @@ function RouteComponent() {
   return (
     <div className="flex flex-wrap items-start justify-center gap-5">
       {data.map((src) => (
-        <img
-          key={src}
-          src={src}
-          className="w-160 border-8 border-gray-200 object-contain"
-        />
+        <img key={src} src={src} className="w-160 border-8 border-gray-200 object-contain" />
       ))}
     </div>
   );

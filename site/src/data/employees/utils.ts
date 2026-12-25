@@ -18,8 +18,7 @@ export function define<TName extends string, TPos extends Position>(
 
   const byName = R.pipe(items2, R.indexBy("name"));
 
-  const byPositionFn = (post: Position): Employee2<TName, TPos>[] =>
-    byPost[post] ?? [];
+  const byPositionFn = (post: Position): Employee2<TName, TPos>[] => byPost[post] ?? [];
   const teachers = staff.map((e) => {
     const positions = Array.isArray(e.position)
       ? e.position.flatMap(byPositionFn)

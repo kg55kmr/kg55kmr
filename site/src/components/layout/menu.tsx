@@ -45,11 +45,7 @@ export function LayoutMenu() {
       className="font-philosopher relative z-5 w-full bg-blue-950 text-white"
     >
       <MenuContext value={{ groupIndexMap }}>
-        <Responsive
-          when="lg"
-          render={<Desktop data={menu} />}
-          fallback={<Mobile data={menu} />}
-        />
+        <Responsive when="lg" render={<Desktop data={menu} />} fallback={<Mobile data={menu} />} />
       </MenuContext>
     </NavigationMenu.Root>
   );
@@ -60,10 +56,7 @@ function Desktop(props: { data: SectionItem[] }) {
     <>
       <NavigationMenu.List className="flex items-center justify-center">
         {props.data.map((item, i) => (
-          <SectionMenuItem
-            key={`${props.data}-${item.title}-${i}`}
-            item={item}
-          />
+          <SectionMenuItem key={`${props.data}-${item.title}-${i}`} item={item} />
         ))}
       </NavigationMenu.List>
       <NavigationMenu.Portal>
@@ -137,11 +130,7 @@ function SectionMenuItem(props: { item: SectionItem }) {
   );
 }
 
-function Groups(props: {
-  items: GroupItem[];
-  sectionItemTitle: string;
-  isMobile?: boolean;
-}) {
+function Groups(props: { items: GroupItem[]; sectionItemTitle: string; isMobile?: boolean }) {
   if (props.items.length === 1)
     return (
       <Group
@@ -173,16 +162,12 @@ function Group(props: {
   const groupTitle = props.isMobile
     ? (props.group.mobileGroupTitle ?? props.group.groupTitle)
     : props.group.groupTitle;
-  const groupClassName = ctx?.groupIndexMap.get(
-    props.sectionItemTitle + props.group.groupTitle,
-  );
+  const groupClassName = ctx?.groupIndexMap.get(props.sectionItemTitle + props.group.groupTitle);
   return (
     <>
       <div className={cn()}>
         {props.showGroupTitle && (
-          <div className={cn("font-philosopher mb-1 text-xl", groupClassName)}>
-            {groupTitle}
-          </div>
+          <div className={cn("font-philosopher mb-1 text-xl", groupClassName)}>{groupTitle}</div>
         )}
         <ul className="flex flex-col gap-1">
           {props.group.items.map((item, i) => (
@@ -256,10 +241,7 @@ function useGroupIndexMap(menu: Section) {
   let counter = 0;
   for (const sectionItem of menu) {
     for (const group of sectionItem.groups) {
-      map.set(
-        sectionItem.title + group.groupTitle,
-        iconColors[counter++ % iconColorsLength],
-      );
+      map.set(sectionItem.title + group.groupTitle, iconColors[counter++ % iconColorsLength]);
     }
   }
 

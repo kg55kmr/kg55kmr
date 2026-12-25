@@ -2,9 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Embed } from "~/components/embed";
 import { Tabs } from "~/components/tabs";
 
-export const Route = createFileRoute(
-  "/educational-work/national-and-patriotic-education/report",
-)({
+export const Route = createFileRoute("/educational-work/national-and-patriotic-education/report")({
   component: RouteComponent,
   staticData: {
     title: "Звіт з національно-патріотичного виховання",
@@ -34,11 +32,7 @@ function RouteComponent() {
   return (
     <Tabs orientation="vertical" defaultValue={"0"}>
       {items.map((v, i) => (
-        <Tabs.Tab
-          key={v.url}
-          title={`${v.year} (${v.quarter} квартал)`}
-          value={i.toString()}
-        >
+        <Tabs.Tab key={v.url} title={`${v.year} (${v.quarter} квартал)`} value={i.toString()}>
           <Embed src={v.url} />
         </Tabs.Tab>
       ))}

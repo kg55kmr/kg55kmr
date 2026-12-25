@@ -20,12 +20,7 @@ function RouteComponent() {
 
   return (
     <Article>
-      <ViewPost
-        type="news"
-        id={id}
-        post={post}
-        neighborsByTag="career-guidance"
-      />
+      <ViewPost type="news" id={id} post={post} neighborsByTag="career-guidance" />
     </Article>
   );
 }

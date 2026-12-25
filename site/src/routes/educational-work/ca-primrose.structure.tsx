@@ -1,14 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Snowdrop } from "./-components/snowdrop";
 
-export const Route = createFileRoute("/educational-work/ca-primrose/structure")(
-  {
-    component: RouteComponent,
-    staticData: {
-      title: "Структура та девіз",
-    },
+export const Route = createFileRoute("/educational-work/ca-primrose/structure")({
+  component: RouteComponent,
+  staticData: {
+    title: "Структура та девіз",
   },
-);
+});
 
 const levels = [
   "Загальні збори здобувачів освіти",

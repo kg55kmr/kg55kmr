@@ -7,6 +7,7 @@ export const civilProtection: RegulatoryDocumentSection = {
     // TODO: додати номер і дату документа
     {
       title: "ПОРЯДОК здійснення навчання населення діям у надзвичайних ситуаціях",
+      title: "ПОРЯДОК здійснення навчання населення діям у надзвичайних ситуаціях",
       url: "https://zakon.rada.gov.ua/laws/show/444-2013-п",
     },
     // TODO: додати номер і дату документа

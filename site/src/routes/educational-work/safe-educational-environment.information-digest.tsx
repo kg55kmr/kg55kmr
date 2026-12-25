@@ -12,16 +12,12 @@ export const Route = createFileRoute(
   },
 });
 
-const items = import.meta.glob<Post>(
-  "./-safe-educational-environment/*/*.tsx",
-  {
-    eager: true,
-    import: "default",
-  },
-);
+const items = import.meta.glob<Post>("./-safe-educational-environment/*/*.tsx", {
+  eager: true,
+  import: "default",
+});
 
 function RouteComponent() {
   const { id } = Route.useSearch();
   return <Posts items={items} postId={id} />;
 }
-

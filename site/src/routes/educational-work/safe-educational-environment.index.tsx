@@ -3,9 +3,7 @@ import { Phone, ShieldAlert, SquareText, User } from "lucide-react";
 import { ExternalLink } from "~/components/link";
 import { employees } from "~/data/employees";
 
-export const Route = createFileRoute(
-  "/educational-work/safe-educational-environment/",
-)({
+export const Route = createFileRoute("/educational-work/safe-educational-environment/")({
   component: RouteComponent,
   staticData: {
     title: "Загальна інформація",
@@ -111,14 +109,11 @@ function TelephoneNumbers() {
             key={v.number}
             className="flex flex-col justify-center rounded-xl border border-slate-300 p-2 text-center"
           >
-            <div className="font-roboto-condensed text-lg font-bold text-blue-700">
-              {v.number}
-            </div>
+            <div className="font-roboto-condensed text-lg font-bold text-blue-700">{v.number}</div>
             <div className="text-sm">{v.info}</div>
             {v.number2 && (
               <div className="text-sm">
-                (або{" "}
-                <span className="font-bold text-blue-700">{v.number2}</span>)
+                (або <span className="font-bold text-blue-700">{v.number2}</span>)
               </div>
             )}
           </div>
@@ -138,8 +133,7 @@ function ResponsiblePerson() {
         <div>
           <h1 className="text-lg font-bold">Відповідальна особа</h1>
           <div className="text-sm text-gray-500">
-            За оперативне реагування у випадку звернення щодо фактів булінгу
-            (цькування) у гімназії
+            За оперативне реагування у випадку звернення щодо фактів булінгу (цькування) у гімназії
           </div>
         </div>
       </div>
@@ -186,30 +180,25 @@ function BullyingInfo() {
 
       <div className="grid gap-x-20 gap-y-6 lg:grid-cols-2">
         <div className="flex flex-col gap-3">
-          <h2 className="font-roboto-condensed text-lg font-bold">
-            Що таке булінг
-          </h2>
+          <h2 className="font-roboto-condensed text-lg font-bold">Що таке булінг</h2>
           <p>
-            Булінг (цькування) — це діяння учасників освітнього процесу, які
-            полягають у психологічному, фізичному, економічному, сексуальному
-            насильстві, зокрема із застосуванням електронних комунікацій. Воно
-            вчиняється стосовно малолітньої чи неповнолітньої особи (або такою
-            особою стосовно інших учасників освітнього процесу), внаслідок чого
-            могла бути чи була заподіяна шкода психічному або фізичному здоров’ю
+            Булінг (цькування) — це діяння учасників освітнього процесу, які полягають у
+            психологічному, фізичному, економічному, сексуальному насильстві, зокрема із
+            застосуванням електронних комунікацій. Воно вчиняється стосовно малолітньої чи
+            неповнолітньої особи (або такою особою стосовно інших учасників освітнього процесу),
+            внаслідок чого могла бути чи була заподіяна шкода психічному або фізичному здоров’ю
             потерпілого.
           </p>
           <div className="font-bold">Ознаки булінгу:</div>
           <BulletList items={bullyingSigns} />
           <p>
-            Одноразовий конфлікт між рівними за статусом учасниками, як правило,
-            булінгом не вважається, але теж потребує уваги.
+            Одноразовий конфлікт між рівними за статусом учасниками, як правило, булінгом не
+            вважається, але теж потребує уваги.
           </p>
         </div>
 
         <div className="flex flex-col gap-3">
-          <h2 className="font-roboto-condensed text-lg font-bold">
-            Основні форми булінгу
-          </h2>
+          <h2 className="font-roboto-condensed text-lg font-bold">Основні форми булінгу</h2>
           {bullyingForms.map((v) => (
             <div key={v.title} className="border-l-4 border-blue-700 pl-3">
               <span className="font-bold">{v.title}</span>: {v.text}
@@ -227,9 +216,7 @@ function BullyingInfo() {
         </div>
 
         <div className="flex flex-col gap-3">
-          <h2 className="font-roboto-condensed text-lg font-bold">
-            До кого звернутися в гімназії
-          </h2>
+          <h2 className="font-roboto-condensed text-lg font-bold">До кого звернутися в гімназії</h2>
           <BulletList items={contacts} />
         </div>
       </div>
@@ -238,10 +225,7 @@ function BullyingInfo() {
         <h2 className="font-roboto-condensed text-lg font-bold">Як діяти</h2>
         <div className="grid gap-5 md:grid-cols-3">
           {actions.map((v) => (
-            <div
-              key={v.title}
-              className="rounded-xl border border-slate-300 p-4"
-            >
+            <div key={v.title} className="rounded-xl border border-slate-300 p-4">
               <div className="mb-1 font-bold">{v.title}</div>
               <div className="text-sm">{v.text}</div>
             </div>
@@ -251,30 +235,23 @@ function BullyingInfo() {
 
       <div className="grid gap-x-20 gap-y-6 lg:grid-cols-2">
         <div className="flex flex-col gap-3">
-          <h2 className="font-roboto-condensed text-lg font-bold">
-            Порядок реагування в закладі
-          </h2>
+          <h2 className="font-roboto-condensed text-lg font-bold">Порядок реагування в закладі</h2>
           <p>
-            Повідомлення про насильство чи ознаки булінгу (усно, письмово, за
-            телефоном, електронною поштою, через скриньку або анонімно)
-            реєструється в день надходження, а керівник закладу розглядає його
-            протягом однієї доби. Якщо виявлено ознаки насильства, керівник
-            невідкладно, не пізніше ніж через 3 години, письмово повідомляє
-            Національну поліцію та службу у справах дітей. Випадок розглядає
-            комісія закладу, постраждалим і кривдникам надається психологічна
-            підтримка. Чи є діяння булінгом юридично, визначає лише суд.
+            Повідомлення про насильство чи ознаки булінгу (усно, письмово, за телефоном, електронною
+            поштою, через скриньку або анонімно) реєструється в день надходження, а керівник закладу
+            розглядає його протягом однієї доби. Якщо виявлено ознаки насильства, керівник
+            невідкладно, не пізніше ніж через 3 години, письмово повідомляє Національну поліцію та
+            службу у справах дітей. Випадок розглядає комісія закладу, постраждалим і кривдникам
+            надається психологічна підтримка. Чи є діяння булінгом юридично, визначає лише суд.
           </p>
         </div>
 
         <div className="flex flex-col gap-3">
-          <h2 className="font-roboto-condensed text-lg font-bold">
-            Відповідальність
-          </h2>
+          <h2 className="font-roboto-condensed text-lg font-bold">Відповідальність</h2>
           <div className="rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm">
-            За булінг передбачена адміністративна відповідальність за статтею
-            173-4 Кодексу України про адміністративні правопорушення. За дітей
-            віком від 14 до 16 років відповідальність несуть батьки або особи,
-            які їх замінюють.
+            За булінг передбачена адміністративна відповідальність за статтею 173-4 Кодексу України
+            про адміністративні правопорушення. За дітей віком від 14 до 16 років відповідальність
+            несуть батьки або особи, які їх замінюють.
           </div>
         </div>
       </div>

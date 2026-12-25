@@ -1,7 +1,3 @@
 export function AdditionalServices() {
-  return (
-    <p className="font-roboto-condensed">
-      Платних освітніх послуг заклад не надає
-    </p>
-  );
+  return <p className="font-roboto-condensed">Платних освітніх послуг заклад не надає</p>;
 }

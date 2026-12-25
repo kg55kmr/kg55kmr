@@ -14,10 +14,7 @@ function RouteComponent() {
     <div className="grid-cols-auto-fit-80 grid gap-5">
       {graduates.map((graduate) => (
         <div key={graduate.name} className="flex flex-col text-center">
-          <img
-            src={photoAsset(graduate.image)}
-            className="mx-auto h-50 rounded-xl"
-          />
+          <img src={photoAsset(graduate.image)} className="mx-auto h-50 rounded-xl" />
           <div className="font-bold">{graduate.name}</div>
           <div>{graduate.info}</div>
         </div>

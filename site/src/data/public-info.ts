@@ -28,8 +28,7 @@ const items: ReportItemWithItems[] = [
         href: "https://drive.google.com/file/d/1czvQbGiPQDY56SBctUXD6cUtjfeVxL3p/preview",
       },
       {
-        title:
-          "Ліцензований обсяг та фактична кількість осіб, які навчаються в закладі освіти",
+        title: "Ліцензований обсяг та фактична кількість осіб, які навчаються в закладі освіти",
         component: LicensedCapacity,
       },
       {
@@ -117,8 +116,7 @@ const items: ReportItemWithItems[] = [
     href: "https://drive.google.com/file/d/1WnIaJIZLq3LxE0eJclyK1wITgn3rkBcE/preview",
   },
   {
-    title:
-      "Положення про академічну доброчесність учасників освітнього процесу",
+    title: "Положення про академічну доброчесність учасників освітнього процесу",
     shortTitle: "Положення про академічну доброчесність",
     href: "https://drive.google.com/file/d/1PKTLRnWzStFoJKcP9tiaU2RLCfhL8b1l/preview",
   },
@@ -128,14 +126,12 @@ const items: ReportItemWithItems[] = [
     href: "https://drive.google.com/file/d/1ZH22yA3RhauI10UuJRXA3kBTnWlFjSmz/preview",
   },
   {
-    title:
-      "Територія обслуговування, закріплена за закладом освіти його засновником",
+    title: "Територія обслуговування, закріплена за закладом освіти його засновником",
     shortTitle: "Територія обслуговування",
     component: Neighborhood,
   },
   {
-    title:
-      "Наявність вакантних посад, порядок і умови проведення конкурсу на їх заміщення",
+    title: "Наявність вакантних посад, порядок і умови проведення конкурсу на їх заміщення",
     shortTitle: "Наявність вакантних посад",
     component: Vacancies,
   },
@@ -360,8 +356,7 @@ const items: ReportItemWithItems[] = [
     href: "https://drive.google.com/file/d/1pxymNzHtjIa3U3C_HSv4ZNGdPDlKVjW6/preview",
   },
   {
-    title:
-      "Умови доступності закладу освіти для навчання осіб з особливими освітніми потребами",
+    title: "Умови доступності закладу освіти для навчання осіб з особливими освітніми потребами",
     shortTitle: "Умови доступності",
     component: СonditionsOfAvailability,
   },

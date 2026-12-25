@@ -11,7 +11,5 @@ export const Route = createFileRoute("/(main)/parent-committee")({
 });
 
 function RouteComponent() {
-  return (
-    <Archive items={data}>{(v) => <MeetingsChronology items={v} />}</Archive>
-  );
+  return <Archive items={data}>{(v) => <MeetingsChronology items={v} />}</Archive>;
 }

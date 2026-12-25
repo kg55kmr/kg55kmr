@@ -54,8 +54,7 @@ const data: LinksContent = [
     employee: "Заярнюк Світлана Анатоліївна",
     items: [
       {
-        title:
-          'Конспект уроку з читання на тему: "Гра-подорож «що означає бути добрим?»"',
+        title: 'Конспект уроку з читання на тему: "Гра-подорож «що означає бути добрим?»"',
         url: "https://docs.google.com/document/d/1JS221bzTbwJzS2XaOE3_m2e_8rMmX3zT/edit?usp=drive_link",
       },
       {
@@ -91,8 +90,7 @@ const data: LinksContent = [
         url: "https://docs.google.com/presentation/d/19dVYYpF9uZTom6_F8Wk1yeiHGhJZSobX/edit?usp=drive_link",
       },
       {
-        title:
-          "Конспект уроку з читання в 4 класі на тему: Мудрим ніхто не вродився, а навчився.",
+        title: "Конспект уроку з читання в 4 класі на тему: Мудрим ніхто не вродився, а навчився.",
         url: "https://docs.google.com/document/d/1Scvy7TTD8_2KcsvNXY_Mso2jr3hESCgO/edit?usp=drive_link",
       },
       {
@@ -100,8 +98,7 @@ const data: LinksContent = [
         url: "https://docs.google.com/presentation/d/1uCdhAaR2kUA5fV0NjbWhRn-T1fWJbpl2/edit?usp=drive_link",
       },
       {
-        title:
-          "Конспект уроку з читання в 2 класі на тему: «Тарас Шевченко – великий син України»",
+        title: "Конспект уроку з читання в 2 класі на тему: «Тарас Шевченко – великий син України»",
         url: "https://docs.google.com/document/d/1zZVH2hic2TxCBpeBhrcSDtQ_lneD6QIr/edit?usp=drive_link",
       },
       {
@@ -162,8 +159,7 @@ const data: LinksContent = [
         url: "https://docs.google.com/document/d/1K_0OS8X34MLzJBqLXBRMimJPptwiERMw/edit?usp=drive_link",
       },
       {
-        title:
-          'Конспект уроку з основ здоров\'я на тему: "Піклування про здоров’я в сім’ї."',
+        title: 'Конспект уроку з основ здоров\'я на тему: "Піклування про здоров’я в сім’ї."',
         url: "https://docs.google.com/document/d/1_t_PEwdOlhR4q-RyG0wo_4Ka7P7Kj3dR/edit?usp=drive_link",
       },
       {
@@ -172,8 +168,7 @@ const data: LinksContent = [
         url: "https://docs.google.com/document/d/1yGcgiqbfAT-kD0BlMkuBPavdw_nP-TZV/edit?usp=drive_link",
       },
       {
-        title:
-          'Конспект уроку з природознавства на тему: "Сонце – найпотужніше джерело енергії"',
+        title: 'Конспект уроку з природознавства на тему: "Сонце – найпотужніше джерело енергії"',
         url: "https://docs.google.com/document/d/1Wg6p0_EI2OFLbtknI5Opxpf-cYtxpWMS/edit?usp=drive_link",
       },
       {
@@ -210,8 +205,7 @@ const data: LinksContent = [
         url: "https://drive.google.com/drive/folders/1ysPBu5XFt9PHOt6bun6jfAbuxijeR7Vr?usp=drive_link",
       },
       {
-        title:
-          'Виховний захід на тему "Йде Святий Миколай, ти добром його стрічай"',
+        title: 'Виховний захід на тему "Йде Святий Миколай, ти добром його стрічай"',
         url: "https://drive.google.com/drive/folders/16DHd3ikSnIcVkc0F06lLFasdKrFcjVOT?usp=drive_link",
       },
       {

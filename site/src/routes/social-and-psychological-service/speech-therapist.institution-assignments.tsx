@@ -6,14 +6,11 @@ export const Route = createFileRoute(
 )({
   component: RouteComponent,
   staticData: {
-    title:
-      "Про закріплення закладів освіти району за логопедичними пунктами відділу освіти",
+    title: "Про закріплення закладів освіти району за логопедичними пунктами відділу освіти",
     shortTitle: "Закріплення закладів за логопедичними пунктами",
   },
 });
 
 function RouteComponent() {
-  return (
-    <Embed src="https://drive.google.com/file/d/1JT731TNc5_aTyfZr5gJHIityhVACgkB6/preview" />
-  );
+  return <Embed src="https://drive.google.com/file/d/1JT731TNc5_aTyfZr5gJHIityhVACgkB6/preview" />;
 }

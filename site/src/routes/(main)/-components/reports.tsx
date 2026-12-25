@@ -17,11 +17,7 @@ export function Reports(props: Props) {
   return (
     <Tabs orientation="vertical" {...rest}>
       {data.map((item) => (
-        <Tabs.Tab
-          key={item.title}
-          value={item.value ?? item.title}
-          title={item.title}
-        >
+        <Tabs.Tab key={item.title} value={item.value ?? item.title} title={item.title}>
           <Content {...item} />
         </Tabs.Tab>
       ))}
@@ -39,11 +35,7 @@ function Content(props: ContentProps) {
   return (
     <Accordion>
       {props.items.map((subItem) => (
-        <Accordion.Item
-          key={subItem.title}
-          title={subItem.title}
-          id={subItem.title}
-        >
+        <Accordion.Item key={subItem.title} title={subItem.title} id={subItem.title}>
           <Previews {...subItem} />
         </Accordion.Item>
       ))}

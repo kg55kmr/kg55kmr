@@ -1,11 +1,4 @@
-import type {
-  AlbumPost,
-  AlbumPosts,
-  MetaPost,
-  MetaPostContent,
-  Post,
-  PostsList,
-} from "posts";
+import type { AlbumPost, AlbumPosts, MetaPost, MetaPostContent, Post, PostsList } from "posts";
 import { createServerFn } from "@tanstack/react-start";
 import z from "zod";
 import { setCacheHeader } from "./headers";
@@ -78,9 +71,7 @@ export const getPostImages = createServerFn()
   .validator(z.union([z.string(), z.string().array()]))
   .handler(async ({ data }) => {
     if (Array.isArray(data)) {
-      const result = await Promise.all(
-        data.map((id) => getPostImageKitImages(id)),
-      );
+      const result = await Promise.all(data.map((id) => getPostImageKitImages(id)));
       return result.flatMap((v) => v);
     }
     return getPostImageKitImages(data);

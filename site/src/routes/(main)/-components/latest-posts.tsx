@@ -38,10 +38,7 @@ function PostItem(props: ItemProps) {
       )}
     >
       <div className="relative">
-        <img
-          src={props.preview}
-          className="aspect-4/3 w-full rounded-t-lg object-cover"
-        />
+        <img src={props.preview} className="aspect-4/3 w-full rounded-t-lg object-cover" />
         <div className="absolute top-0 left-0 hidden size-full bg-blue-300/50 group-hover:block" />
       </div>
 

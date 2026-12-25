@@ -22,15 +22,11 @@ export function buildLesson(
   params: Pick<Lesson, "title"> & Pick<LessonExt, "className" | "years">,
 ): LessonData {
   const title = params.title;
-  const date =
-    title.slice(0, 6) + getLessonDate(title, params.years).getFullYear();
+  const date = title.slice(0, 6) + getLessonDate(title, params.years).getFullYear();
   const groups = title.slice(6).match(reComponents)?.groups;
   if (!groups) throw new Error(`Regex failed: ${title}`);
 
-  const { className, group, theme } = groups as Record<
-    string,
-    string | undefined
-  >;
+  const { className, group, theme } = groups as Record<string, string | undefined>;
 
   if (!theme) throw new Error(`Theme is undefined: \${title}`);
 

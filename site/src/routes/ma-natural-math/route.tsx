@@ -15,11 +15,7 @@ export const Route = createFileRoute("/ma-natural-math")({
 
 function RouteComponent() {
   return (
-    <Layout
-      image={asset(
-        "images/розділи/мо-вчителів-природничо-математичного-циклу.jpg",
-      )}
-    >
+    <Layout image={asset("images/розділи/мо-вчителів-природничо-математичного-циклу.jpg")}>
       <Outlet />
     </Layout>
   );

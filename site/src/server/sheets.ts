@@ -52,14 +52,10 @@ export async function getSheetContent(opts: { id: string }): Promise<Sheet[]> {
 
         const col = row[colIndex];
         const value =
-          col.effectiveValue?.stringValue ??
-          col.effectiveValue?.numberValue?.toString() ??
-          "";
+          col.effectiveValue?.stringValue ?? col.effectiveValue?.numberValue?.toString() ?? "";
 
-        const horizontalAligment =
-          col.effectiveFormat?.horizontalAlignment ?? undefined;
-        const verticalAligment =
-          col.effectiveFormat?.verticalAlignment ?? undefined;
+        const horizontalAligment = col.effectiveFormat?.horizontalAlignment ?? undefined;
+        const verticalAligment = col.effectiveFormat?.verticalAlignment ?? undefined;
 
         const bold = col.effectiveFormat?.textFormat?.bold ? true : undefined;
         const bg = col.effectiveFormat?.backgroundColorStyle?.rgbColor;

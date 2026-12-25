@@ -10,8 +10,7 @@ export const occupationalSafety: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/322-08",
       },
       {
-        title:
-          'Закон України "Про безпеку та охорону здоров’я працівників на роботі"',
+        title: 'Закон України "Про безпеку та охорону здоров’я працівників на роботі"',
         url: "https://zakon.rada.gov.ua/laws/show/5007-20",
       },
       {
@@ -29,8 +28,7 @@ export const occupationalSafety: RegulatoryDocuments = [
     ],
   },
   {
-    section:
-      "Про організацію роботи з охорони праці та безпеки життєдіяльності",
+    section: "Про організацію роботи з охорони праці та безпеки життєдіяльності",
     items: [
       {
         title:
@@ -237,8 +235,7 @@ export const occupationalSafety: RegulatoryDocuments = [
     section: "Санітарні правила і норми",
     items: [
       {
-        title:
-          "Граничні норми підіймання і переміщення важких речей неповнолітніми",
+        title: "Граничні норми підіймання і переміщення важких речей неповнолітніми",
         url: "https://zakon.rada.gov.ua/laws/show/z0183-96",
       },
       {
@@ -270,8 +267,7 @@ export const occupationalSafety: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/1236-2020-%D0%BF",
       },
       {
-        title:
-          "Про організаційні заходи для запобігання поширенню короновірусу COVID-19",
+        title: "Про організаційні заходи для запобігання поширенню короновірусу COVID-19",
         url: "https://zakon.rada.gov.ua/rada/show/v0406729-20",
       },
     ],

@@ -49,11 +49,7 @@ function Medalists() {
   return (
     <Tabs defaultValue={medalists[0].title.toString()}>
       {medalists.map((year) => (
-        <Tabs.Tab
-          key={year.title}
-          title={year.title}
-          value={year.title.toString()}
-        >
+        <Tabs.Tab key={year.title} title={year.title} value={year.title.toString()}>
           {year.items.map((item) => (
             <Fragment key={item.title}>
               <h1 className="my-4 text-center font-bold">{item.title}</h1>

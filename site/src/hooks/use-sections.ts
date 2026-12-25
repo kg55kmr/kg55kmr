@@ -1,8 +1,4 @@
-import type {
-  FileRoutesByFullPath,
-  FileRoutesById,
-  FileRouteTypes,
-} from "~/routeTree.gen";
+import type { FileRoutesByFullPath, FileRoutesById, FileRouteTypes } from "~/routeTree.gen";
 import {
   type StaticDataRouteOption,
   useChildMatches,
@@ -32,8 +28,7 @@ export function useSections() {
       if (!section) throw new Error(`${id}: section is not defined`);
 
       const title = route.options.staticData?.title;
-      if (!(typeof title === "string"))
-        throw new Error(`${id}: title is not defined`);
+      if (!(typeof title === "string")) throw new Error(`${id}: title is not defined`);
 
       return {
         to: route.to,
@@ -76,9 +71,7 @@ export function useSectionMenu() {
     groups: s.groups.map((g) => {
       const items = g.items.filter((i) => {
         if (isLocalItem(i)) {
-          const dev =
-            routesByPath[i.to as FileRouteTypes["fullPaths"]].options.staticData
-              ?.dev;
+          const dev = routesByPath[i.to as FileRouteTypes["fullPaths"]].options.staticData?.dev;
 
           return import.meta.env.DEV || !dev;
         }
@@ -120,8 +113,7 @@ export function useRouteByPath() {
 
   return (item: NavigationItem) => {
     if (item.title) return { title: item.title };
-    if (typeof item === "string")
-      return getRoute({ routesByPath, data: { to: item } });
+    if (typeof item === "string") return getRoute({ routesByPath, data: { to: item } });
 
     if ("to" in item) return getRoute({ routesByPath, data: item });
 
@@ -129,10 +121,7 @@ export function useRouteByPath() {
   };
 }
 
-function getRoute(opts: {
-  routesByPath: FileRoutesByFullPath;
-  data: LocalItem;
-}) {
+function getRoute(opts: { routesByPath: FileRoutesByFullPath; data: LocalItem }) {
   const route = opts.routesByPath[opts.data.to as FileRouteTypes["fullPaths"]];
   const parentStaticData = route.parentRoute.options.staticData;
 
@@ -206,9 +195,7 @@ function getTitle(opts: {
   data: Omit<LocalItem, "to">;
 }) {
   const title =
-    opts.useShortTitle && opts.static?.shortTitle
-      ? opts.static?.shortTitle
-      : opts.static?.title;
+    opts.useShortTitle && opts.static?.shortTitle ? opts.static?.shortTitle : opts.static?.title;
 
   if (!title) return;
   return typeof title === "string" ? title : title(opts.data);

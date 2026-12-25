@@ -3,9 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink } from "~/components/link";
 import { dirAsset } from "~/lib/utils";
 
-export const Route = createFileRoute(
-  "/educational-process/educational-programs",
-)({
+export const Route = createFileRoute("/educational-process/educational-programs")({
   component: RouteComponent,
   staticData: { title: "Навчальні програми" },
 });
@@ -15,10 +13,7 @@ function RouteComponent() {
     <div className="font-philosopher flex flex-row flex-wrap justify-center gap-5">
       {programs.map((v) => (
         <div key={v.href} className="relative w-72 border border-black">
-          <img
-            src={imageAsset(v.image)}
-            className="aspect-video w-full object-cover"
-          />
+          <img src={imageAsset(v.image)} className="aspect-video w-full object-cover" />
           <div className="absolute top-1/2 left-0 w-full -translate-y-1/2 border-y border-black bg-white/75 py-4 text-center">
             <ExternalLink href={v.href}>{v.title}</ExternalLink>
           </div>

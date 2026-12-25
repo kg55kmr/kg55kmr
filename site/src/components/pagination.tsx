@@ -1,10 +1,5 @@
 import { cn } from "cn";
-import {
-  ChevronFirst,
-  ChevronLast,
-  ChevronLeft,
-  ChevronRight,
-} from "lucide-react";
+import { ChevronFirst, ChevronLast, ChevronLeft, ChevronRight } from "lucide-react";
 import { type KeyboardEvent } from "react";
 
 type PaginationProps = {

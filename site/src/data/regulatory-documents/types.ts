@@ -7,8 +7,6 @@ export type RegulatoryDocumentSection = {
 
 type Item = { title: string; url: string };
 
-export function isItem(
-  items: Item[] | RegulatoryDocumentSection[],
-): items is Item[] {
+export function isItem(items: Item[] | RegulatoryDocumentSection[]): items is Item[] {
   return "url" in items[0];
 }

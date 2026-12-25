@@ -8,9 +8,7 @@ export const Route = createFileRoute("/ma-social-humanitarian")({
     title: "МО вчителів суспільно-гуманітарного циклу",
     section: {
       id: "/ma-social-humanitarian",
-      thumbnail: asset(
-        "images/розділи/мо-вчителів-суспільно-гуманітарного-циклу-мініатюра.jpg",
-      ),
+      thumbnail: asset("images/розділи/мо-вчителів-суспільно-гуманітарного-циклу-мініатюра.jpg"),
       dev: true,
     },
   },
@@ -19,9 +17,7 @@ export const Route = createFileRoute("/ma-social-humanitarian")({
 function RouteComponent() {
   return (
     <Layout
-      background={asset(
-        "images/розділи/мо-вчителів-суспільно-гуманітарного-циклу.jpg",
-      )}
+      background={asset("images/розділи/мо-вчителів-суспільно-гуманітарного-циклу.jpg")}
       aspectRatio="3168 / 1344"
     >
       <Outlet />

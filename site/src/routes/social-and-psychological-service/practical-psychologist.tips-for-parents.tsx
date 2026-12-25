@@ -12,10 +12,10 @@ export const Route = createFileRoute(
   },
 });
 
-const items = import.meta.glob<Post>(
-  "./-practical-psychologist.tips-for-parents/*/*.tsx",
-  { eager: true, import: "default" },
-);
+const items = import.meta.glob<Post>("./-practical-psychologist.tips-for-parents/*/*.tsx", {
+  eager: true,
+  import: "default",
+});
 
 function RouteComponent() {
   return <Posts items={items} postId={Route.useSearch().id} />;

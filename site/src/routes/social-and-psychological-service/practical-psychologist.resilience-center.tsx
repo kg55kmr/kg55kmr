@@ -14,10 +14,7 @@ export const Route = createFileRoute(
 function RouteComponent() {
   return (
     <>
-      <img
-        src={asset("images/центр-життєстійкості.jpg")}
-        className="mx-auto w-300"
-      />
+      <img src={asset("images/центр-життєстійкості.jpg")} className="mx-auto w-300" />
       <div className="grid lg:grid-cols-2">
         <YouTube videoId="2vXokiWXCxg" />
         <YouTube videoId="TgzDop4pQ1g" />

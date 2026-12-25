@@ -9,8 +9,7 @@ export const speechTherapist: RegulatoryDocumentSection[] = [
         url: "https://zakon.rada.gov.ua/laws/show/2145-19",
       },
       {
-        title:
-          "Закон України «Про повну загальну середню освіту» від 16.01.2020 №463-IX",
+        title: "Закон України «Про повну загальну середню освіту» від 16.01.2020 №463-IX",
         url: "https://zakon.rada.gov.ua/laws/show/463-20",
       },
       {

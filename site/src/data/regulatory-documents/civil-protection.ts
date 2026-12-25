@@ -8,8 +8,7 @@ export const civilProtection: RegulatoryDocumentSection = {
       url: "https://zakon.rada.gov.ua/laws/show/5403-17",
     },
     {
-      title:
-        "ПОРЯДОК здійснення навчання населення діям у надзвичайних ситуаціях",
+      title: "ПОРЯДОК здійснення навчання населення діям у надзвичайних ситуаціях",
       url: "https://zakon.rada.gov.ua/laws/show/444-2013-п",
     },
     {

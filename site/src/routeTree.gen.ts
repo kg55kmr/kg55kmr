@@ -8,4232 +8,4144 @@
 // You should NOT make any changes in this file as it will be overwritten.
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
-import { Route as rootRouteImport } from './routes/__root'
-import { Route as mainRouteRouteImport } from './routes/(main)/route'
-import { Route as EducationalProcessRouteRouteImport } from './routes/educational-process/route'
-import { Route as EducationalWorkRouteRouteImport } from './routes/educational-work/route'
-import { Route as LibraryRouteRouteImport } from './routes/library/route'
-import { Route as MaNaturalMathRouteRouteImport } from './routes/ma-natural-math/route'
-import { Route as MaPrimaryRouteRouteImport } from './routes/ma-primary/route'
-import { Route as MaSocialHumanitarianRouteRouteImport } from './routes/ma-social-humanitarian/route'
-import { Route as MethodicalOfficeRouteRouteImport } from './routes/methodical-office/route'
-import { Route as OccupationalSafetyRouteRouteImport } from './routes/occupational-safety/route'
-import { Route as ParentForumRouteRouteImport } from './routes/parent-forum/route'
-import { Route as ProjectActivityRouteRouteImport } from './routes/project-activity/route'
-import { Route as SocialAndPsychologicalServiceRouteRouteImport } from './routes/social-and-psychological-service/route'
-import { Route as mainIndexRouteImport } from './routes/(main)/index'
-import { Route as mainAboutRouteImport } from './routes/(main)/about'
-import { Route as mainAlbumRouteImport } from './routes/(main)/album'
-import { Route as mainBudgetFundsRouteImport } from './routes/(main)/budget-funds'
-import { Route as mainDistanceLearningRouteImport } from './routes/(main)/distance-learning'
-import { Route as mainEnergyEfficiencyRouteImport } from './routes/(main)/energy-efficiency'
-import { Route as mainFeedbackRouteImport } from './routes/(main)/feedback'
-import { Route as mainGraduatesRouteImport } from './routes/(main)/graduates'
-import { Route as mainHistoryRouteImport } from './routes/(main)/history'
-import { Route as mainInformantLettersRouteImport } from './routes/(main)/informant-letters'
-import { Route as mainMeetingsWithDirectorRouteImport } from './routes/(main)/meetings-with-director'
-import { Route as mainMethodologicalOrganizationalMeetingsRouteImport } from './routes/(main)/methodological-organizational-meetings'
-import { Route as mainNeedsRouteImport } from './routes/(main)/needs'
-import { Route as mainNonBudgetFundsRouteImport } from './routes/(main)/non-budget-funds'
-import { Route as mainParentCommitteeRouteImport } from './routes/(main)/parent-committee'
-import { Route as mainPedagogicalCouncilsRouteImport } from './routes/(main)/pedagogical-councils'
-import { Route as mainPublicInfoRouteImport } from './routes/(main)/public-info'
-import { Route as mainRegulatoryDocumentsRouteImport } from './routes/(main)/regulatory-documents'
-import { Route as mainSitemapRouteImport } from './routes/(main)/sitemap'
-import { Route as mainStaffRouteImport } from './routes/(main)/staff'
-import { Route as mainTextbooksRouteImport } from './routes/(main)/textbooks'
-import { Route as EducationalProcessIndexRouteImport } from './routes/educational-process/index'
-import { Route as EducationalProcessClassDistributionRouteImport } from './routes/educational-process/class-distribution'
-import { Route as EducationalProcessClassPeriodRouteImport } from './routes/educational-process/class-period'
-import { Route as EducationalProcessCompetitionRegulationsRouteImport } from './routes/educational-process/competition-regulations'
-import { Route as EducationalProcessEducationalProgramsRouteImport } from './routes/educational-process/educational-programs'
-import { Route as EducationalProcessEnrollmentTransfersGraduationRouteImport } from './routes/educational-process/enrollment-transfers-graduation'
-import { Route as EducationalProcessEvaluationCriteriaRouteImport } from './routes/educational-process/evaluation-criteria'
-import { Route as EducationalProcessInstructionalMethodologicalRecommendationsRouteImport } from './routes/educational-process/instructional-methodological-recommendations'
-import { Route as EducationalProcessPupilsPerformanceMonitoringRouteImport } from './routes/educational-process/pupils-performance-monitoring'
-import { Route as EducationalProcessResultsOfTextbookSelectionRouteImport } from './routes/educational-process/results-of-textbook-selection'
-import { Route as EducationalProcessSitemapRouteImport } from './routes/educational-process/sitemap'
-import { Route as EducationalProcessSubjectWeeksRouteImport } from './routes/educational-process/subject-weeks'
-import { Route as EducationalProcessWorkPlanRouteImport } from './routes/educational-process/work-plan'
-import { Route as EducationalWorkIndexRouteImport } from './routes/educational-work/index'
-import { Route as EducationalWorkAnnualSummaryRouteImport } from './routes/educational-work/annual-summary'
-import { Route as EducationalWorkMaClassTeachersRouteImport } from './routes/educational-work/ma-class-teachers'
-import { Route as EducationalWorkMemorandumOfCooperationRouteImport } from './routes/educational-work/memorandum-of-cooperation'
-import { Route as EducationalWorkParentalResponsibilityRouteImport } from './routes/educational-work/parental-responsibility'
-import { Route as EducationalWorkPlanRouteImport } from './routes/educational-work/plan'
-import { Route as EducationalWorkRainbowRouteImport } from './routes/educational-work/rainbow'
-import { Route as EducationalWorkRegulatoryDocumentsRouteImport } from './routes/educational-work/regulatory-documents'
-import { Route as EducationalWorkSafetyClassRouteImport } from './routes/educational-work/safety-class'
-import { Route as EducationalWorkSitemapRouteImport } from './routes/educational-work/sitemap'
-import { Route as EducationalWorkYearOfStatehoodInKeyDatesRouteImport } from './routes/educational-work/year-of-statehood-in-key-dates'
-import { Route as LibraryIndexRouteImport } from './routes/library/index'
-import { Route as LibraryAnnualPlanRouteImport } from './routes/library/annual-plan'
-import { Route as LibraryPortfolioRouteImport } from './routes/library/portfolio'
-import { Route as MaNaturalMathIndexRouteImport } from './routes/ma-natural-math/index'
-import { Route as MaNaturalMathInternetSafetyRouteImport } from './routes/ma-natural-math/internet-safety'
-import { Route as MaNaturalMathMeetingMinutesRouteImport } from './routes/ma-natural-math/meeting-minutes'
-import { Route as MaNaturalMathMeetingTopicsRouteImport } from './routes/ma-natural-math/meeting-topics'
-import { Route as MaNaturalMathMembersRouteImport } from './routes/ma-natural-math/members'
-import { Route as MaNaturalMathWorkReportRouteImport } from './routes/ma-natural-math/work-report'
-import { Route as MaPrimaryIndexRouteImport } from './routes/ma-primary/index'
-import { Route as MaPrimaryCalendarPlanRouteImport } from './routes/ma-primary/calendar-plan'
-import { Route as MaPrimaryMeetingMinutesRouteImport } from './routes/ma-primary/meeting-minutes'
-import { Route as MaPrimaryMeetingTopicsRouteImport } from './routes/ma-primary/meeting-topics'
-import { Route as MaPrimaryMembersRouteImport } from './routes/ma-primary/members'
-import { Route as MaPrimaryWorkReportRouteImport } from './routes/ma-primary/work-report'
-import { Route as MaSocialHumanitarianIndexRouteImport } from './routes/ma-social-humanitarian/index'
-import { Route as MaSocialHumanitarianMeetingMinutesRouteImport } from './routes/ma-social-humanitarian/meeting-minutes'
-import { Route as MaSocialHumanitarianMembersRouteImport } from './routes/ma-social-humanitarian/members'
-import { Route as MaSocialHumanitarianWorkReportRouteImport } from './routes/ma-social-humanitarian/work-report'
-import { Route as MethodicalOfficeIndexRouteImport } from './routes/methodical-office/index'
-import { Route as MethodicalOfficeMethodicalWorkRouteImport } from './routes/methodical-office/methodical-work'
-import { Route as MethodicalOfficeOrganizationOfMethodicalWorkRouteImport } from './routes/methodical-office/organization-of-methodical-work'
-import { Route as MethodicalOfficeRecommendationsRouteImport } from './routes/methodical-office/recommendations'
-import { Route as MethodicalOfficeTeachersMethodologicalAchievementsRouteImport } from './routes/methodical-office/teachers-methodological-achievements'
-import { Route as OccupationalSafetyIndexRouteImport } from './routes/occupational-safety/index'
-import { Route as OccupationalSafetyDocumentationRouteImport } from './routes/occupational-safety/documentation'
-import { Route as OccupationalSafetyHealthAndHygieneStandardsRouteImport } from './routes/occupational-safety/health-and-hygiene-standards'
-import { Route as OccupationalSafetyHealthAndSafetyActionPlanRouteImport } from './routes/occupational-safety/health-and-safety-action-plan'
-import { Route as OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRouteImport } from './routes/occupational-safety/procedure-for-educational-staff-and-participants-accident'
-import { Route as OccupationalSafetyRegulatoryDocumentsRouteImport } from './routes/occupational-safety/regulatory-documents'
-import { Route as OccupationalSafetyRulesOfConductRouteImport } from './routes/occupational-safety/rules-of-conduct'
-import { Route as OccupationalSafetySafetyGuideRouteImport } from './routes/occupational-safety/safety-guide'
-import { Route as OccupationalSafetySanitaryRegulationsRouteImport } from './routes/occupational-safety/sanitary-regulations'
-import { Route as OccupationalSafetyShelterRouteImport } from './routes/occupational-safety/shelter'
-import { Route as OccupationalSafetySitemapRouteImport } from './routes/occupational-safety/sitemap'
-import { Route as ParentForumIndexRouteImport } from './routes/parent-forum/index'
-import { Route as ParentForum50EssentialTasksForSchoolPreparationRouteImport } from './routes/parent-forum/50-essential-tasks-for-school-preparation'
-import { Route as ParentForumAboutPersonalDataProtectionRouteImport } from './routes/parent-forum/about-personal-data-protection'
-import { Route as ParentForumAccessControlRouteImport } from './routes/parent-forum/access-control'
-import { Route as ParentForumAccessRulesRouteImport } from './routes/parent-forum/access-rules'
-import { Route as ParentForumDevelopmentalAgeNormsRouteImport } from './routes/parent-forum/developmental-age-norms'
-import { Route as ParentForumPreparing5YearOldsForSchoolRouteImport } from './routes/parent-forum/preparing-5-year-olds-for-school'
-import { Route as ParentForumSitemapRouteImport } from './routes/parent-forum/sitemap'
-import { Route as ParentForumTipsForParentsRouteImport } from './routes/parent-forum/tips-for-parents'
-import { Route as SocialAndPsychologicalServiceIndexRouteImport } from './routes/social-and-psychological-service/index'
-import { Route as SocialAndPsychologicalServiceSitemapRouteImport } from './routes/social-and-psychological-service/sitemap'
-import { Route as mainAchievementsPupilRouteImport } from './routes/(main)/achievements.pupil'
-import { Route as mainAchievementsSchoolRouteImport } from './routes/(main)/achievements.school'
-import { Route as mainAchievementsSchoolPrideRouteImport } from './routes/(main)/achievements.school-pride'
-import { Route as mainAchievementsTeacherRouteImport } from './routes/(main)/achievements.teacher'
-import { Route as mainAlbumIndexRouteImport } from './routes/(main)/album.index'
-import { Route as mainAlbumIdRouteImport } from './routes/(main)/album.$id'
-import { Route as mainPostsTypeRouteImport } from './routes/(main)/posts.$type'
-import { Route as EducationalProcessGiftedPupilsIndexRouteImport } from './routes/educational-process/gifted-pupils.index'
-import { Route as EducationalProcessGiftedPupilsScientificResearchWorkRouteImport } from './routes/educational-process/gifted-pupils.scientific-research-work'
-import { Route as EducationalWorkCaPrimroseIndexRouteImport } from './routes/educational-work/ca-primrose.index'
-import { Route as EducationalWorkCaPrimroseCharterRouteImport } from './routes/educational-work/ca-primrose.charter'
-import { Route as EducationalWorkCaPrimroseConditionsForEffectivenessRouteImport } from './routes/educational-work/ca-primrose.conditions-for-effectiveness'
-import { Route as EducationalWorkCaPrimroseDirectionsRouteImport } from './routes/educational-work/ca-primrose.directions'
-import { Route as EducationalWorkCaPrimroseNewsRouteImport } from './routes/educational-work/ca-primrose.news'
-import { Route as EducationalWorkCaPrimrosePresentationsRouteImport } from './routes/educational-work/ca-primrose.presentations'
-import { Route as EducationalWorkCaPrimroseRulesRouteImport } from './routes/educational-work/ca-primrose.rules'
-import { Route as EducationalWorkCaPrimroseStructureRouteImport } from './routes/educational-work/ca-primrose.structure'
-import { Route as EducationalWorkCareerGuidanceIndexRouteImport } from './routes/educational-work/career-guidance.index'
-import { Route as EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport } from './routes/educational-work/career-guidance.new-challenges-and-prospects'
-import { Route as EducationalWorkCareerGuidanceNewsRouteImport } from './routes/educational-work/career-guidance.news'
-import { Route as EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport } from './routes/educational-work/career-guidance.student-career-guidance-card'
-import { Route as EducationalWorkCareerGuidanceUsefulInformationRouteImport } from './routes/educational-work/career-guidance.useful-information'
-import { Route as EducationalWorkFalconDzhuraIndexRouteImport } from './routes/educational-work/falcon-dzhura.index'
-import { Route as EducationalWorkFalconDzhuraGuidelinesRouteImport } from './routes/educational-work/falcon-dzhura.guidelines'
-import { Route as EducationalWorkFalconDzhuraNewsRouteImport } from './routes/educational-work/falcon-dzhura.news'
-import { Route as EducationalWorkFalconDzhuraPatrolsRouteImport } from './routes/educational-work/falcon-dzhura.patrols'
-import { Route as EducationalWorkFalconDzhuraRegulationRouteImport } from './routes/educational-work/falcon-dzhura.regulation'
-import { Route as EducationalWorkFalconDzhuraTermsRouteImport } from './routes/educational-work/falcon-dzhura.terms'
-import { Route as EducationalWorkNationalAndPatrioticEducationIndexRouteImport } from './routes/educational-work/national-and-patriotic-education.index'
-import { Route as EducationalWorkNationalAndPatrioticEducationActionPlansRouteImport } from './routes/educational-work/national-and-patriotic-education.action-plans'
-import { Route as EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRouteImport } from './routes/educational-work/national-and-patriotic-education.heroes-live-forever'
-import { Route as EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRouteImport } from './routes/educational-work/national-and-patriotic-education.regulatory-documents'
-import { Route as EducationalWorkNationalAndPatrioticEducationReportRouteImport } from './routes/educational-work/national-and-patriotic-education.report'
-import { Route as EducationalWorkSafeEducationalEnvironmentIndexRouteImport } from './routes/educational-work/safe-educational-environment.index'
-import { Route as EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRouteImport } from './routes/educational-work/safe-educational-environment.bullying-prevention-and-response'
-import { Route as EducationalWorkSafeEducationalEnvironmentInformationDigestRouteImport } from './routes/educational-work/safe-educational-environment.information-digest'
-import { Route as EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRouteImport } from './routes/educational-work/safe-educational-environment.regulatory-documents'
-import { Route as MaPrimaryMethodologicalAchievementsCertificatesRouteImport } from './routes/ma-primary/methodological-achievements.certificates'
-import { Route as MaPrimaryMethodologicalAchievementsEducationalActivitiesRouteImport } from './routes/ma-primary/methodological-achievements.educational-activities'
-import { Route as MaPrimaryMethodologicalAchievementsPupilsWorkRouteImport } from './routes/ma-primary/methodological-achievements.pupils-work'
-import { Route as MethodicalOfficeMethodicalCouncilCommitteeMembersRouteImport } from './routes/methodical-office/methodical-council.committee-members'
-import { Route as MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRouteImport } from './routes/methodical-office/methodical-council.regulatory-documents'
-import { Route as MethodicalOfficeMethodicalCouncilWorkPlanRouteImport } from './routes/methodical-office/methodical-council.work-plan'
-import { Route as MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRouteImport } from './routes/methodical-office/teacher-certification.indicative-professional-development-plan'
-import { Route as MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRouteImport } from './routes/methodical-office/teacher-certification.lists-of-teachers-under-certification'
-import { Route as MethodicalOfficeTeacherCertificationLongTermPlanRouteImport } from './routes/methodical-office/teacher-certification.long-term-plan'
-import { Route as MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRouteImport } from './routes/methodical-office/teacher-certification.qualitative-composition-of-teaching-staff'
-import { Route as MethodicalOfficeTeacherCertificationRegulatoryDocumentsRouteImport } from './routes/methodical-office/teacher-certification.regulatory-documents'
-import { Route as OccupationalSafetyCivilProtectionAccessControlRouteImport } from './routes/occupational-safety/civil-protection.access-control'
-import { Route as OccupationalSafetyCivilProtectionAccessRulesRouteImport } from './routes/occupational-safety/civil-protection.access-rules'
-import { Route as OccupationalSafetyCivilProtectionEvacuationRouteImport } from './routes/occupational-safety/civil-protection.evacuation'
-import { Route as OccupationalSafetyCivilProtectionHostageTakingRouteImport } from './routes/occupational-safety/civil-protection.hostage-taking'
-import { Route as OccupationalSafetyCivilProtectionLearnToSurviveRouteImport } from './routes/occupational-safety/civil-protection.learn-to-survive'
-import { Route as OccupationalSafetyCivilProtectionMineSafetyRouteImport } from './routes/occupational-safety/civil-protection.mine-safety'
-import { Route as OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRouteImport } from './routes/occupational-safety/civil-protection.population-actions-during-evacuation'
-import { Route as OccupationalSafetyCivilProtectionRegulatoryDocumentsRouteImport } from './routes/occupational-safety/civil-protection.regulatory-documents'
-import { Route as OccupationalSafetyCivilProtectionSafetyAbcRouteImport } from './routes/occupational-safety/civil-protection.safety-abc'
-import { Route as OccupationalSafetyCivilProtectionSafetyGuideRouteImport } from './routes/occupational-safety/civil-protection.safety-guide'
-import { Route as OccupationalSafetyCivilProtectionSesuRouteImport } from './routes/occupational-safety/civil-protection.sesu'
-import { Route as OccupationalSafetyCovid19IndexRouteImport } from './routes/occupational-safety/covid-19.index'
-import { Route as OccupationalSafetyCovid19AlgorithmOfActionsRouteImport } from './routes/occupational-safety/covid-19.algorithm-of-actions'
-import { Route as OccupationalSafetyCovid19PreventionRouteImport } from './routes/occupational-safety/covid-19.prevention'
-import { Route as OccupationalSafetyCovid19ReminderForParentsRouteImport } from './routes/occupational-safety/covid-19.reminder-for-parents'
-import { Route as OccupationalSafetyCovid19ReminderForSchoolStaffRouteImport } from './routes/occupational-safety/covid-19.reminder-for-school-staff'
-import { Route as OccupationalSafetyMealsIndexRouteImport } from './routes/occupational-safety/meals.index'
-import { Route as OccupationalSafetyMealsRegulatoryDocumentsRouteImport } from './routes/occupational-safety/meals.regulatory-documents'
-import { Route as OccupationalSafetyMealsUsefulTipsRouteImport } from './routes/occupational-safety/meals.useful-tips'
-import { Route as OccupationalSafetyMedicalCareIndexRouteImport } from './routes/occupational-safety/medical-care.index'
-import { Route as OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRouteImport } from './routes/occupational-safety/medical-care.medical-examination-of-employees'
-import { Route as OccupationalSafetyMedicalCareTipsRouteImport } from './routes/occupational-safety/medical-care.tips'
-import { Route as OccupationalSafetyMedicalCareVaccinationsRouteImport } from './routes/occupational-safety/medical-care.vaccinations'
-import { Route as ParentForumAdmissionPolicyGrade1RouteImport } from './routes/parent-forum/admission-policy.grade-1'
-import { Route as ParentForumAdmissionPolicyGrade29RouteImport } from './routes/parent-forum/admission-policy.grade-2-9'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistIndexRouteImport } from './routes/social-and-psychological-service/practical-psychologist.index'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRouteImport } from './routes/social-and-psychological-service/practical-psychologist.annual-work-plan'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRouteImport } from './routes/social-and-psychological-service/practical-psychologist.hotline-numbers'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRouteImport } from './routes/social-and-psychological-service/practical-psychologist.regulatory-documents'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRouteImport } from './routes/social-and-psychological-service/practical-psychologist.resilience-center'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRouteImport } from './routes/social-and-psychological-service/practical-psychologist.tips-for-parents'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRouteImport } from './routes/social-and-psychological-service/practical-psychologist.tips-for-pupils'
-import { Route as SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRouteImport } from './routes/social-and-psychological-service/practical-psychologist.tips-for-teachers'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueIndexRouteImport } from './routes/social-and-psychological-service/social-pedagogue.index'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRouteImport } from './routes/social-and-psychological-service/social-pedagogue.annual-work-plan'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRouteImport } from './routes/social-and-psychological-service/social-pedagogue.hotline-numbers'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueInformationAscRouteImport } from './routes/social-and-psychological-service/social-pedagogue.information-asc'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRouteImport } from './routes/social-and-psychological-service/social-pedagogue.regulatory-documents'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueSafeInternetRouteImport } from './routes/social-and-psychological-service/social-pedagogue.safe-internet'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRouteImport } from './routes/social-and-psychological-service/social-pedagogue.tips-for-parents'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRouteImport } from './routes/social-and-psychological-service/social-pedagogue.tips-for-teachers'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRouteImport } from './routes/social-and-psychological-service/social-pedagogue.tips-for-teachers-on-working-with-families'
-import { Route as SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRouteImport } from './routes/social-and-psychological-service/social-pedagogue.work-in-the-neighborhood'
-import { Route as SocialAndPsychologicalServiceSpeechTherapistIndexRouteImport } from './routes/social-and-psychological-service/speech-therapist.index'
-import { Route as SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRouteImport } from './routes/social-and-psychological-service/speech-therapist.annual-work-plan'
-import { Route as SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRouteImport } from './routes/social-and-psychological-service/speech-therapist.institution-assignments'
-import { Route as SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRouteImport } from './routes/social-and-psychological-service/speech-therapist.regulatory-documents'
-import { Route as SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRouteImport } from './routes/social-and-psychological-service/speech-therapist.tips-for-parents'
-import { Route as SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRouteImport } from './routes/social-and-psychological-service/speech-therapist.tips-for-pupils'
-import { Route as mainPostsTypeIndexRouteImport } from './routes/(main)/posts.$type.index'
-import { Route as mainPostsTypeIdRouteImport } from './routes/(main)/posts.$type.$id'
-import { Route as EducationalWorkCaPrimroseNewsIndexRouteImport } from './routes/educational-work/ca-primrose.news.index'
-import { Route as EducationalWorkCaPrimroseNewsIdRouteImport } from './routes/educational-work/ca-primrose.news.$id'
-import { Route as EducationalWorkCareerGuidanceNewsIndexRouteImport } from './routes/educational-work/career-guidance.news.index'
-import { Route as EducationalWorkCareerGuidanceNewsIdRouteImport } from './routes/educational-work/career-guidance.news.$id'
-import { Route as EducationalWorkFalconDzhuraNewsIndexRouteImport } from './routes/educational-work/falcon-dzhura.news.index'
-import { Route as EducationalWorkFalconDzhuraNewsIdRouteImport } from './routes/educational-work/falcon-dzhura.news.$id'
-import { Route as ApiGithubShaRepoShaRouteImport } from './routes/api/github.sha.$repo.$sha'
+import { Route as rootRouteImport } from "./routes/__root";
+import { Route as mainRouteRouteImport } from "./routes/(main)/route";
+import { Route as EducationalProcessRouteRouteImport } from "./routes/educational-process/route";
+import { Route as EducationalWorkRouteRouteImport } from "./routes/educational-work/route";
+import { Route as LibraryRouteRouteImport } from "./routes/library/route";
+import { Route as MaNaturalMathRouteRouteImport } from "./routes/ma-natural-math/route";
+import { Route as MaPrimaryRouteRouteImport } from "./routes/ma-primary/route";
+import { Route as MaSocialHumanitarianRouteRouteImport } from "./routes/ma-social-humanitarian/route";
+import { Route as MethodicalOfficeRouteRouteImport } from "./routes/methodical-office/route";
+import { Route as OccupationalSafetyRouteRouteImport } from "./routes/occupational-safety/route";
+import { Route as ParentForumRouteRouteImport } from "./routes/parent-forum/route";
+import { Route as ProjectActivityRouteRouteImport } from "./routes/project-activity/route";
+import { Route as SocialAndPsychologicalServiceRouteRouteImport } from "./routes/social-and-psychological-service/route";
+import { Route as mainIndexRouteImport } from "./routes/(main)/index";
+import { Route as mainAboutRouteImport } from "./routes/(main)/about";
+import { Route as mainAlbumRouteImport } from "./routes/(main)/album";
+import { Route as mainBudgetFundsRouteImport } from "./routes/(main)/budget-funds";
+import { Route as mainDistanceLearningRouteImport } from "./routes/(main)/distance-learning";
+import { Route as mainEnergyEfficiencyRouteImport } from "./routes/(main)/energy-efficiency";
+import { Route as mainFeedbackRouteImport } from "./routes/(main)/feedback";
+import { Route as mainGraduatesRouteImport } from "./routes/(main)/graduates";
+import { Route as mainHistoryRouteImport } from "./routes/(main)/history";
+import { Route as mainInformantLettersRouteImport } from "./routes/(main)/informant-letters";
+import { Route as mainMeetingsWithDirectorRouteImport } from "./routes/(main)/meetings-with-director";
+import { Route as mainMethodologicalOrganizationalMeetingsRouteImport } from "./routes/(main)/methodological-organizational-meetings";
+import { Route as mainNeedsRouteImport } from "./routes/(main)/needs";
+import { Route as mainNonBudgetFundsRouteImport } from "./routes/(main)/non-budget-funds";
+import { Route as mainParentCommitteeRouteImport } from "./routes/(main)/parent-committee";
+import { Route as mainPedagogicalCouncilsRouteImport } from "./routes/(main)/pedagogical-councils";
+import { Route as mainPublicInfoRouteImport } from "./routes/(main)/public-info";
+import { Route as mainRegulatoryDocumentsRouteImport } from "./routes/(main)/regulatory-documents";
+import { Route as mainSitemapRouteImport } from "./routes/(main)/sitemap";
+import { Route as mainStaffRouteImport } from "./routes/(main)/staff";
+import { Route as mainTextbooksRouteImport } from "./routes/(main)/textbooks";
+import { Route as EducationalProcessIndexRouteImport } from "./routes/educational-process/index";
+import { Route as EducationalProcessClassDistributionRouteImport } from "./routes/educational-process/class-distribution";
+import { Route as EducationalProcessClassPeriodRouteImport } from "./routes/educational-process/class-period";
+import { Route as EducationalProcessCompetitionRegulationsRouteImport } from "./routes/educational-process/competition-regulations";
+import { Route as EducationalProcessEducationalProgramsRouteImport } from "./routes/educational-process/educational-programs";
+import { Route as EducationalProcessEnrollmentTransfersGraduationRouteImport } from "./routes/educational-process/enrollment-transfers-graduation";
+import { Route as EducationalProcessEvaluationCriteriaRouteImport } from "./routes/educational-process/evaluation-criteria";
+import { Route as EducationalProcessInstructionalMethodologicalRecommendationsRouteImport } from "./routes/educational-process/instructional-methodological-recommendations";
+import { Route as EducationalProcessPupilsPerformanceMonitoringRouteImport } from "./routes/educational-process/pupils-performance-monitoring";
+import { Route as EducationalProcessResultsOfTextbookSelectionRouteImport } from "./routes/educational-process/results-of-textbook-selection";
+import { Route as EducationalProcessSitemapRouteImport } from "./routes/educational-process/sitemap";
+import { Route as EducationalProcessSubjectWeeksRouteImport } from "./routes/educational-process/subject-weeks";
+import { Route as EducationalProcessWorkPlanRouteImport } from "./routes/educational-process/work-plan";
+import { Route as EducationalWorkIndexRouteImport } from "./routes/educational-work/index";
+import { Route as EducationalWorkAnnualSummaryRouteImport } from "./routes/educational-work/annual-summary";
+import { Route as EducationalWorkMaClassTeachersRouteImport } from "./routes/educational-work/ma-class-teachers";
+import { Route as EducationalWorkMemorandumOfCooperationRouteImport } from "./routes/educational-work/memorandum-of-cooperation";
+import { Route as EducationalWorkParentalResponsibilityRouteImport } from "./routes/educational-work/parental-responsibility";
+import { Route as EducationalWorkPlanRouteImport } from "./routes/educational-work/plan";
+import { Route as EducationalWorkRainbowRouteImport } from "./routes/educational-work/rainbow";
+import { Route as EducationalWorkRegulatoryDocumentsRouteImport } from "./routes/educational-work/regulatory-documents";
+import { Route as EducationalWorkSafetyClassRouteImport } from "./routes/educational-work/safety-class";
+import { Route as EducationalWorkSitemapRouteImport } from "./routes/educational-work/sitemap";
+import { Route as EducationalWorkYearOfStatehoodInKeyDatesRouteImport } from "./routes/educational-work/year-of-statehood-in-key-dates";
+import { Route as LibraryIndexRouteImport } from "./routes/library/index";
+import { Route as LibraryAnnualPlanRouteImport } from "./routes/library/annual-plan";
+import { Route as LibraryPortfolioRouteImport } from "./routes/library/portfolio";
+import { Route as MaNaturalMathIndexRouteImport } from "./routes/ma-natural-math/index";
+import { Route as MaNaturalMathInternetSafetyRouteImport } from "./routes/ma-natural-math/internet-safety";
+import { Route as MaNaturalMathMeetingMinutesRouteImport } from "./routes/ma-natural-math/meeting-minutes";
+import { Route as MaNaturalMathMeetingTopicsRouteImport } from "./routes/ma-natural-math/meeting-topics";
+import { Route as MaNaturalMathMembersRouteImport } from "./routes/ma-natural-math/members";
+import { Route as MaNaturalMathWorkReportRouteImport } from "./routes/ma-natural-math/work-report";
+import { Route as MaPrimaryIndexRouteImport } from "./routes/ma-primary/index";
+import { Route as MaPrimaryCalendarPlanRouteImport } from "./routes/ma-primary/calendar-plan";
+import { Route as MaPrimaryMeetingMinutesRouteImport } from "./routes/ma-primary/meeting-minutes";
+import { Route as MaPrimaryMeetingTopicsRouteImport } from "./routes/ma-primary/meeting-topics";
+import { Route as MaPrimaryMembersRouteImport } from "./routes/ma-primary/members";
+import { Route as MaPrimaryWorkReportRouteImport } from "./routes/ma-primary/work-report";
+import { Route as MaSocialHumanitarianIndexRouteImport } from "./routes/ma-social-humanitarian/index";
+import { Route as MaSocialHumanitarianMeetingMinutesRouteImport } from "./routes/ma-social-humanitarian/meeting-minutes";
+import { Route as MaSocialHumanitarianMembersRouteImport } from "./routes/ma-social-humanitarian/members";
+import { Route as MaSocialHumanitarianWorkReportRouteImport } from "./routes/ma-social-humanitarian/work-report";
+import { Route as MethodicalOfficeIndexRouteImport } from "./routes/methodical-office/index";
+import { Route as MethodicalOfficeMethodicalWorkRouteImport } from "./routes/methodical-office/methodical-work";
+import { Route as MethodicalOfficeOrganizationOfMethodicalWorkRouteImport } from "./routes/methodical-office/organization-of-methodical-work";
+import { Route as MethodicalOfficeRecommendationsRouteImport } from "./routes/methodical-office/recommendations";
+import { Route as MethodicalOfficeTeachersMethodologicalAchievementsRouteImport } from "./routes/methodical-office/teachers-methodological-achievements";
+import { Route as OccupationalSafetyIndexRouteImport } from "./routes/occupational-safety/index";
+import { Route as OccupationalSafetyDocumentationRouteImport } from "./routes/occupational-safety/documentation";
+import { Route as OccupationalSafetyHealthAndHygieneStandardsRouteImport } from "./routes/occupational-safety/health-and-hygiene-standards";
+import { Route as OccupationalSafetyHealthAndSafetyActionPlanRouteImport } from "./routes/occupational-safety/health-and-safety-action-plan";
+import { Route as OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRouteImport } from "./routes/occupational-safety/procedure-for-educational-staff-and-participants-accident";
+import { Route as OccupationalSafetyRegulatoryDocumentsRouteImport } from "./routes/occupational-safety/regulatory-documents";
+import { Route as OccupationalSafetyRulesOfConductRouteImport } from "./routes/occupational-safety/rules-of-conduct";
+import { Route as OccupationalSafetySafetyGuideRouteImport } from "./routes/occupational-safety/safety-guide";
+import { Route as OccupationalSafetySanitaryRegulationsRouteImport } from "./routes/occupational-safety/sanitary-regulations";
+import { Route as OccupationalSafetyShelterRouteImport } from "./routes/occupational-safety/shelter";
+import { Route as OccupationalSafetySitemapRouteImport } from "./routes/occupational-safety/sitemap";
+import { Route as ParentForumIndexRouteImport } from "./routes/parent-forum/index";
+import { Route as ParentForum50EssentialTasksForSchoolPreparationRouteImport } from "./routes/parent-forum/50-essential-tasks-for-school-preparation";
+import { Route as ParentForumAboutPersonalDataProtectionRouteImport } from "./routes/parent-forum/about-personal-data-protection";
+import { Route as ParentForumAccessControlRouteImport } from "./routes/parent-forum/access-control";
+import { Route as ParentForumAccessRulesRouteImport } from "./routes/parent-forum/access-rules";
+import { Route as ParentForumDevelopmentalAgeNormsRouteImport } from "./routes/parent-forum/developmental-age-norms";
+import { Route as ParentForumPreparing5YearOldsForSchoolRouteImport } from "./routes/parent-forum/preparing-5-year-olds-for-school";
+import { Route as ParentForumSitemapRouteImport } from "./routes/parent-forum/sitemap";
+import { Route as ParentForumTipsForParentsRouteImport } from "./routes/parent-forum/tips-for-parents";
+import { Route as SocialAndPsychologicalServiceIndexRouteImport } from "./routes/social-and-psychological-service/index";
+import { Route as SocialAndPsychologicalServiceSitemapRouteImport } from "./routes/social-and-psychological-service/sitemap";
+import { Route as mainAchievementsPupilRouteImport } from "./routes/(main)/achievements.pupil";
+import { Route as mainAchievementsSchoolRouteImport } from "./routes/(main)/achievements.school";
+import { Route as mainAchievementsSchoolPrideRouteImport } from "./routes/(main)/achievements.school-pride";
+import { Route as mainAchievementsTeacherRouteImport } from "./routes/(main)/achievements.teacher";
+import { Route as mainAlbumIndexRouteImport } from "./routes/(main)/album.index";
+import { Route as mainAlbumIdRouteImport } from "./routes/(main)/album.$id";
+import { Route as mainPostsTypeRouteImport } from "./routes/(main)/posts.$type";
+import { Route as EducationalProcessGiftedPupilsIndexRouteImport } from "./routes/educational-process/gifted-pupils.index";
+import { Route as EducationalProcessGiftedPupilsScientificResearchWorkRouteImport } from "./routes/educational-process/gifted-pupils.scientific-research-work";
+import { Route as EducationalWorkCaPrimroseIndexRouteImport } from "./routes/educational-work/ca-primrose.index";
+import { Route as EducationalWorkCaPrimroseCharterRouteImport } from "./routes/educational-work/ca-primrose.charter";
+import { Route as EducationalWorkCaPrimroseConditionsForEffectivenessRouteImport } from "./routes/educational-work/ca-primrose.conditions-for-effectiveness";
+import { Route as EducationalWorkCaPrimroseDirectionsRouteImport } from "./routes/educational-work/ca-primrose.directions";
+import { Route as EducationalWorkCaPrimroseNewsRouteImport } from "./routes/educational-work/ca-primrose.news";
+import { Route as EducationalWorkCaPrimrosePresentationsRouteImport } from "./routes/educational-work/ca-primrose.presentations";
+import { Route as EducationalWorkCaPrimroseRulesRouteImport } from "./routes/educational-work/ca-primrose.rules";
+import { Route as EducationalWorkCaPrimroseStructureRouteImport } from "./routes/educational-work/ca-primrose.structure";
+import { Route as EducationalWorkCareerGuidanceIndexRouteImport } from "./routes/educational-work/career-guidance.index";
+import { Route as EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport } from "./routes/educational-work/career-guidance.new-challenges-and-prospects";
+import { Route as EducationalWorkCareerGuidanceNewsRouteImport } from "./routes/educational-work/career-guidance.news";
+import { Route as EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport } from "./routes/educational-work/career-guidance.student-career-guidance-card";
+import { Route as EducationalWorkCareerGuidanceUsefulInformationRouteImport } from "./routes/educational-work/career-guidance.useful-information";
+import { Route as EducationalWorkFalconDzhuraIndexRouteImport } from "./routes/educational-work/falcon-dzhura.index";
+import { Route as EducationalWorkFalconDzhuraGuidelinesRouteImport } from "./routes/educational-work/falcon-dzhura.guidelines";
+import { Route as EducationalWorkFalconDzhuraNewsRouteImport } from "./routes/educational-work/falcon-dzhura.news";
+import { Route as EducationalWorkFalconDzhuraPatrolsRouteImport } from "./routes/educational-work/falcon-dzhura.patrols";
+import { Route as EducationalWorkFalconDzhuraRegulationRouteImport } from "./routes/educational-work/falcon-dzhura.regulation";
+import { Route as EducationalWorkFalconDzhuraTermsRouteImport } from "./routes/educational-work/falcon-dzhura.terms";
+import { Route as EducationalWorkNationalAndPatrioticEducationIndexRouteImport } from "./routes/educational-work/national-and-patriotic-education.index";
+import { Route as EducationalWorkNationalAndPatrioticEducationActionPlansRouteImport } from "./routes/educational-work/national-and-patriotic-education.action-plans";
+import { Route as EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRouteImport } from "./routes/educational-work/national-and-patriotic-education.heroes-live-forever";
+import { Route as EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRouteImport } from "./routes/educational-work/national-and-patriotic-education.regulatory-documents";
+import { Route as EducationalWorkNationalAndPatrioticEducationReportRouteImport } from "./routes/educational-work/national-and-patriotic-education.report";
+import { Route as EducationalWorkSafeEducationalEnvironmentIndexRouteImport } from "./routes/educational-work/safe-educational-environment.index";
+import { Route as EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRouteImport } from "./routes/educational-work/safe-educational-environment.bullying-prevention-and-response";
+import { Route as EducationalWorkSafeEducationalEnvironmentInformationDigestRouteImport } from "./routes/educational-work/safe-educational-environment.information-digest";
+import { Route as EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRouteImport } from "./routes/educational-work/safe-educational-environment.regulatory-documents";
+import { Route as MaPrimaryMethodologicalAchievementsCertificatesRouteImport } from "./routes/ma-primary/methodological-achievements.certificates";
+import { Route as MaPrimaryMethodologicalAchievementsEducationalActivitiesRouteImport } from "./routes/ma-primary/methodological-achievements.educational-activities";
+import { Route as MaPrimaryMethodologicalAchievementsPupilsWorkRouteImport } from "./routes/ma-primary/methodological-achievements.pupils-work";
+import { Route as MethodicalOfficeMethodicalCouncilCommitteeMembersRouteImport } from "./routes/methodical-office/methodical-council.committee-members";
+import { Route as MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRouteImport } from "./routes/methodical-office/methodical-council.regulatory-documents";
+import { Route as MethodicalOfficeMethodicalCouncilWorkPlanRouteImport } from "./routes/methodical-office/methodical-council.work-plan";
+import { Route as MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRouteImport } from "./routes/methodical-office/teacher-certification.indicative-professional-development-plan";
+import { Route as MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRouteImport } from "./routes/methodical-office/teacher-certification.lists-of-teachers-under-certification";
+import { Route as MethodicalOfficeTeacherCertificationLongTermPlanRouteImport } from "./routes/methodical-office/teacher-certification.long-term-plan";
+import { Route as MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRouteImport } from "./routes/methodical-office/teacher-certification.qualitative-composition-of-teaching-staff";
+import { Route as MethodicalOfficeTeacherCertificationRegulatoryDocumentsRouteImport } from "./routes/methodical-office/teacher-certification.regulatory-documents";
+import { Route as OccupationalSafetyCivilProtectionAccessControlRouteImport } from "./routes/occupational-safety/civil-protection.access-control";
+import { Route as OccupationalSafetyCivilProtectionAccessRulesRouteImport } from "./routes/occupational-safety/civil-protection.access-rules";
+import { Route as OccupationalSafetyCivilProtectionEvacuationRouteImport } from "./routes/occupational-safety/civil-protection.evacuation";
+import { Route as OccupationalSafetyCivilProtectionHostageTakingRouteImport } from "./routes/occupational-safety/civil-protection.hostage-taking";
+import { Route as OccupationalSafetyCivilProtectionLearnToSurviveRouteImport } from "./routes/occupational-safety/civil-protection.learn-to-survive";
+import { Route as OccupationalSafetyCivilProtectionMineSafetyRouteImport } from "./routes/occupational-safety/civil-protection.mine-safety";
+import { Route as OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRouteImport } from "./routes/occupational-safety/civil-protection.population-actions-during-evacuation";
+import { Route as OccupationalSafetyCivilProtectionRegulatoryDocumentsRouteImport } from "./routes/occupational-safety/civil-protection.regulatory-documents";
+import { Route as OccupationalSafetyCivilProtectionSafetyAbcRouteImport } from "./routes/occupational-safety/civil-protection.safety-abc";
+import { Route as OccupationalSafetyCivilProtectionSafetyGuideRouteImport } from "./routes/occupational-safety/civil-protection.safety-guide";
+import { Route as OccupationalSafetyCivilProtectionSesuRouteImport } from "./routes/occupational-safety/civil-protection.sesu";
+import { Route as OccupationalSafetyCovid19IndexRouteImport } from "./routes/occupational-safety/covid-19.index";
+import { Route as OccupationalSafetyCovid19AlgorithmOfActionsRouteImport } from "./routes/occupational-safety/covid-19.algorithm-of-actions";
+import { Route as OccupationalSafetyCovid19PreventionRouteImport } from "./routes/occupational-safety/covid-19.prevention";
+import { Route as OccupationalSafetyCovid19ReminderForParentsRouteImport } from "./routes/occupational-safety/covid-19.reminder-for-parents";
+import { Route as OccupationalSafetyCovid19ReminderForSchoolStaffRouteImport } from "./routes/occupational-safety/covid-19.reminder-for-school-staff";
+import { Route as OccupationalSafetyMealsIndexRouteImport } from "./routes/occupational-safety/meals.index";
+import { Route as OccupationalSafetyMealsRegulatoryDocumentsRouteImport } from "./routes/occupational-safety/meals.regulatory-documents";
+import { Route as OccupationalSafetyMealsUsefulTipsRouteImport } from "./routes/occupational-safety/meals.useful-tips";
+import { Route as OccupationalSafetyMedicalCareIndexRouteImport } from "./routes/occupational-safety/medical-care.index";
+import { Route as OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRouteImport } from "./routes/occupational-safety/medical-care.medical-examination-of-employees";
+import { Route as OccupationalSafetyMedicalCareTipsRouteImport } from "./routes/occupational-safety/medical-care.tips";
+import { Route as OccupationalSafetyMedicalCareVaccinationsRouteImport } from "./routes/occupational-safety/medical-care.vaccinations";
+import { Route as ParentForumAdmissionPolicyGrade1RouteImport } from "./routes/parent-forum/admission-policy.grade-1";
+import { Route as ParentForumAdmissionPolicyGrade29RouteImport } from "./routes/parent-forum/admission-policy.grade-2-9";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistIndexRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.index";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.annual-work-plan";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.hotline-numbers";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.regulatory-documents";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.resilience-center";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.tips-for-parents";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.tips-for-pupils";
+import { Route as SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRouteImport } from "./routes/social-and-psychological-service/practical-psychologist.tips-for-teachers";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueIndexRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.index";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.annual-work-plan";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.hotline-numbers";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueInformationAscRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.information-asc";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.regulatory-documents";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueSafeInternetRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.safe-internet";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.tips-for-parents";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.tips-for-teachers";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.tips-for-teachers-on-working-with-families";
+import { Route as SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRouteImport } from "./routes/social-and-psychological-service/social-pedagogue.work-in-the-neighborhood";
+import { Route as SocialAndPsychologicalServiceSpeechTherapistIndexRouteImport } from "./routes/social-and-psychological-service/speech-therapist.index";
+import { Route as SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRouteImport } from "./routes/social-and-psychological-service/speech-therapist.annual-work-plan";
+import { Route as SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRouteImport } from "./routes/social-and-psychological-service/speech-therapist.institution-assignments";
+import { Route as SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRouteImport } from "./routes/social-and-psychological-service/speech-therapist.regulatory-documents";
+import { Route as SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRouteImport } from "./routes/social-and-psychological-service/speech-therapist.tips-for-parents";
+import { Route as SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRouteImport } from "./routes/social-and-psychological-service/speech-therapist.tips-for-pupils";
+import { Route as mainPostsTypeIndexRouteImport } from "./routes/(main)/posts.$type.index";
+import { Route as mainPostsTypeIdRouteImport } from "./routes/(main)/posts.$type.$id";
+import { Route as EducationalWorkCaPrimroseNewsIndexRouteImport } from "./routes/educational-work/ca-primrose.news.index";
+import { Route as EducationalWorkCaPrimroseNewsIdRouteImport } from "./routes/educational-work/ca-primrose.news.$id";
+import { Route as EducationalWorkCareerGuidanceNewsIndexRouteImport } from "./routes/educational-work/career-guidance.news.index";
+import { Route as EducationalWorkCareerGuidanceNewsIdRouteImport } from "./routes/educational-work/career-guidance.news.$id";
+import { Route as EducationalWorkFalconDzhuraNewsIndexRouteImport } from "./routes/educational-work/falcon-dzhura.news.index";
+import { Route as EducationalWorkFalconDzhuraNewsIdRouteImport } from "./routes/educational-work/falcon-dzhura.news.$id";
+import { Route as ApiGithubShaRepoShaRouteImport } from "./routes/api/github.sha.$repo.$sha";
 
 const mainRouteRoute = mainRouteRouteImport.update({
-  id: '/(main)',
+  id: "/(main)",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const EducationalProcessRouteRoute = EducationalProcessRouteRouteImport.update({
-  id: '/educational-process',
-  path: '/educational-process',
+  id: "/educational-process",
+  path: "/educational-process",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const EducationalWorkRouteRoute = EducationalWorkRouteRouteImport.update({
-  id: '/educational-work',
-  path: '/educational-work',
+  id: "/educational-work",
+  path: "/educational-work",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const LibraryRouteRoute = LibraryRouteRouteImport.update({
-  id: '/library',
-  path: '/library',
+  id: "/library",
+  path: "/library",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const MaNaturalMathRouteRoute = MaNaturalMathRouteRouteImport.update({
-  id: '/ma-natural-math',
-  path: '/ma-natural-math',
+  id: "/ma-natural-math",
+  path: "/ma-natural-math",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const MaPrimaryRouteRoute = MaPrimaryRouteRouteImport.update({
-  id: '/ma-primary',
-  path: '/ma-primary',
+  id: "/ma-primary",
+  path: "/ma-primary",
   getParentRoute: () => rootRouteImport,
-} as any)
-const MaSocialHumanitarianRouteRoute =
-  MaSocialHumanitarianRouteRouteImport.update({
-    id: '/ma-social-humanitarian',
-    path: '/ma-social-humanitarian',
-    getParentRoute: () => rootRouteImport,
-  } as any)
+} as any);
+const MaSocialHumanitarianRouteRoute = MaSocialHumanitarianRouteRouteImport.update({
+  id: "/ma-social-humanitarian",
+  path: "/ma-social-humanitarian",
+  getParentRoute: () => rootRouteImport,
+} as any);
 const MethodicalOfficeRouteRoute = MethodicalOfficeRouteRouteImport.update({
-  id: '/methodical-office',
-  path: '/methodical-office',
+  id: "/methodical-office",
+  path: "/methodical-office",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const OccupationalSafetyRouteRoute = OccupationalSafetyRouteRouteImport.update({
-  id: '/occupational-safety',
-  path: '/occupational-safety',
+  id: "/occupational-safety",
+  path: "/occupational-safety",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const ParentForumRouteRoute = ParentForumRouteRouteImport.update({
-  id: '/parent-forum',
-  path: '/parent-forum',
+  id: "/parent-forum",
+  path: "/parent-forum",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const ProjectActivityRouteRoute = ProjectActivityRouteRouteImport.update({
-  id: '/project-activity',
-  path: '/project-activity',
+  id: "/project-activity",
+  path: "/project-activity",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 const SocialAndPsychologicalServiceRouteRoute =
   SocialAndPsychologicalServiceRouteRouteImport.update({
-    id: '/social-and-psychological-service',
-    path: '/social-and-psychological-service',
+    id: "/social-and-psychological-service",
+    path: "/social-and-psychological-service",
     getParentRoute: () => rootRouteImport,
-  } as any)
+  } as any);
 const mainIndexRoute = mainIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainAboutRoute = mainAboutRouteImport.update({
-  id: '/about',
-  path: '/about',
+  id: "/about",
+  path: "/about",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainAlbumRoute = mainAlbumRouteImport.update({
-  id: '/album',
-  path: '/album',
+  id: "/album",
+  path: "/album",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainBudgetFundsRoute = mainBudgetFundsRouteImport.update({
-  id: '/budget-funds',
-  path: '/budget-funds',
+  id: "/budget-funds",
+  path: "/budget-funds",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainDistanceLearningRoute = mainDistanceLearningRouteImport.update({
-  id: '/distance-learning',
-  path: '/distance-learning',
+  id: "/distance-learning",
+  path: "/distance-learning",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainEnergyEfficiencyRoute = mainEnergyEfficiencyRouteImport.update({
-  id: '/energy-efficiency',
-  path: '/energy-efficiency',
+  id: "/energy-efficiency",
+  path: "/energy-efficiency",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainFeedbackRoute = mainFeedbackRouteImport.update({
-  id: '/feedback',
-  path: '/feedback',
+  id: "/feedback",
+  path: "/feedback",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainGraduatesRoute = mainGraduatesRouteImport.update({
-  id: '/graduates',
-  path: '/graduates',
+  id: "/graduates",
+  path: "/graduates",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainHistoryRoute = mainHistoryRouteImport.update({
-  id: '/history',
-  path: '/history',
+  id: "/history",
+  path: "/history",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainInformantLettersRoute = mainInformantLettersRouteImport.update({
-  id: '/informant-letters',
-  path: '/informant-letters',
+  id: "/informant-letters",
+  path: "/informant-letters",
   getParentRoute: () => mainRouteRoute,
-} as any)
-const mainMeetingsWithDirectorRoute =
-  mainMeetingsWithDirectorRouteImport.update({
-    id: '/meetings-with-director',
-    path: '/meetings-with-director',
-    getParentRoute: () => mainRouteRoute,
-  } as any)
+} as any);
+const mainMeetingsWithDirectorRoute = mainMeetingsWithDirectorRouteImport.update({
+  id: "/meetings-with-director",
+  path: "/meetings-with-director",
+  getParentRoute: () => mainRouteRoute,
+} as any);
 const mainMethodologicalOrganizationalMeetingsRoute =
   mainMethodologicalOrganizationalMeetingsRouteImport.update({
-    id: '/methodological-organizational-meetings',
-    path: '/methodological-organizational-meetings',
+    id: "/methodological-organizational-meetings",
+    path: "/methodological-organizational-meetings",
     getParentRoute: () => mainRouteRoute,
-  } as any)
+  } as any);
 const mainNeedsRoute = mainNeedsRouteImport.update({
-  id: '/needs',
-  path: '/needs',
+  id: "/needs",
+  path: "/needs",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainNonBudgetFundsRoute = mainNonBudgetFundsRouteImport.update({
-  id: '/non-budget-funds',
-  path: '/non-budget-funds',
+  id: "/non-budget-funds",
+  path: "/non-budget-funds",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainParentCommitteeRoute = mainParentCommitteeRouteImport.update({
-  id: '/parent-committee',
-  path: '/parent-committee',
+  id: "/parent-committee",
+  path: "/parent-committee",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainPedagogicalCouncilsRoute = mainPedagogicalCouncilsRouteImport.update({
-  id: '/pedagogical-councils',
-  path: '/pedagogical-councils',
+  id: "/pedagogical-councils",
+  path: "/pedagogical-councils",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainPublicInfoRoute = mainPublicInfoRouteImport.update({
-  id: '/public-info',
-  path: '/public-info',
+  id: "/public-info",
+  path: "/public-info",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainRegulatoryDocumentsRoute = mainRegulatoryDocumentsRouteImport.update({
-  id: '/regulatory-documents',
-  path: '/regulatory-documents',
+  id: "/regulatory-documents",
+  path: "/regulatory-documents",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainSitemapRoute = mainSitemapRouteImport.update({
-  id: '/sitemap',
-  path: '/sitemap',
+  id: "/sitemap",
+  path: "/sitemap",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainStaffRoute = mainStaffRouteImport.update({
-  id: '/staff',
-  path: '/staff',
+  id: "/staff",
+  path: "/staff",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainTextbooksRoute = mainTextbooksRouteImport.update({
-  id: '/textbooks',
-  path: '/textbooks',
+  id: "/textbooks",
+  path: "/textbooks",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const EducationalProcessIndexRoute = EducationalProcessIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => EducationalProcessRouteRoute,
-} as any)
+} as any);
 const EducationalProcessClassDistributionRoute =
   EducationalProcessClassDistributionRouteImport.update({
-    id: '/class-distribution',
-    path: '/class-distribution',
+    id: "/class-distribution",
+    path: "/class-distribution",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
-const EducationalProcessClassPeriodRoute =
-  EducationalProcessClassPeriodRouteImport.update({
-    id: '/class-period',
-    path: '/class-period',
-    getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
+const EducationalProcessClassPeriodRoute = EducationalProcessClassPeriodRouteImport.update({
+  id: "/class-period",
+  path: "/class-period",
+  getParentRoute: () => EducationalProcessRouteRoute,
+} as any);
 const EducationalProcessCompetitionRegulationsRoute =
   EducationalProcessCompetitionRegulationsRouteImport.update({
-    id: '/competition-regulations',
-    path: '/competition-regulations',
+    id: "/competition-regulations",
+    path: "/competition-regulations",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
 const EducationalProcessEducationalProgramsRoute =
   EducationalProcessEducationalProgramsRouteImport.update({
-    id: '/educational-programs',
-    path: '/educational-programs',
+    id: "/educational-programs",
+    path: "/educational-programs",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
 const EducationalProcessEnrollmentTransfersGraduationRoute =
   EducationalProcessEnrollmentTransfersGraduationRouteImport.update({
-    id: '/enrollment-transfers-graduation',
-    path: '/enrollment-transfers-graduation',
+    id: "/enrollment-transfers-graduation",
+    path: "/enrollment-transfers-graduation",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
 const EducationalProcessEvaluationCriteriaRoute =
   EducationalProcessEvaluationCriteriaRouteImport.update({
-    id: '/evaluation-criteria',
-    path: '/evaluation-criteria',
+    id: "/evaluation-criteria",
+    path: "/evaluation-criteria",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
 const EducationalProcessInstructionalMethodologicalRecommendationsRoute =
-  EducationalProcessInstructionalMethodologicalRecommendationsRouteImport.update(
-    {
-      id: '/instructional-methodological-recommendations',
-      path: '/instructional-methodological-recommendations',
-      getParentRoute: () => EducationalProcessRouteRoute,
-    } as any,
-  )
+  EducationalProcessInstructionalMethodologicalRecommendationsRouteImport.update({
+    id: "/instructional-methodological-recommendations",
+    path: "/instructional-methodological-recommendations",
+    getParentRoute: () => EducationalProcessRouteRoute,
+  } as any);
 const EducationalProcessPupilsPerformanceMonitoringRoute =
   EducationalProcessPupilsPerformanceMonitoringRouteImport.update({
-    id: '/pupils-performance-monitoring',
-    path: '/pupils-performance-monitoring',
+    id: "/pupils-performance-monitoring",
+    path: "/pupils-performance-monitoring",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
 const EducationalProcessResultsOfTextbookSelectionRoute =
   EducationalProcessResultsOfTextbookSelectionRouteImport.update({
-    id: '/results-of-textbook-selection',
-    path: '/results-of-textbook-selection',
+    id: "/results-of-textbook-selection",
+    path: "/results-of-textbook-selection",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
-const EducationalProcessSitemapRoute =
-  EducationalProcessSitemapRouteImport.update({
-    id: '/sitemap',
-    path: '/sitemap',
-    getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
-const EducationalProcessSubjectWeeksRoute =
-  EducationalProcessSubjectWeeksRouteImport.update({
-    id: '/subject-weeks',
-    path: '/subject-weeks',
-    getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
-const EducationalProcessWorkPlanRoute =
-  EducationalProcessWorkPlanRouteImport.update({
-    id: '/work-plan',
-    path: '/work-plan',
-    getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
+const EducationalProcessSitemapRoute = EducationalProcessSitemapRouteImport.update({
+  id: "/sitemap",
+  path: "/sitemap",
+  getParentRoute: () => EducationalProcessRouteRoute,
+} as any);
+const EducationalProcessSubjectWeeksRoute = EducationalProcessSubjectWeeksRouteImport.update({
+  id: "/subject-weeks",
+  path: "/subject-weeks",
+  getParentRoute: () => EducationalProcessRouteRoute,
+} as any);
+const EducationalProcessWorkPlanRoute = EducationalProcessWorkPlanRouteImport.update({
+  id: "/work-plan",
+  path: "/work-plan",
+  getParentRoute: () => EducationalProcessRouteRoute,
+} as any);
 const EducationalWorkIndexRoute = EducationalWorkIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => EducationalWorkRouteRoute,
-} as any)
-const EducationalWorkAnnualSummaryRoute =
-  EducationalWorkAnnualSummaryRouteImport.update({
-    id: '/annual-summary',
-    path: '/annual-summary',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkMaClassTeachersRoute =
-  EducationalWorkMaClassTeachersRouteImport.update({
-    id: '/ma-class-teachers',
-    path: '/ma-class-teachers',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+} as any);
+const EducationalWorkAnnualSummaryRoute = EducationalWorkAnnualSummaryRouteImport.update({
+  id: "/annual-summary",
+  path: "/annual-summary",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
+const EducationalWorkMaClassTeachersRoute = EducationalWorkMaClassTeachersRouteImport.update({
+  id: "/ma-class-teachers",
+  path: "/ma-class-teachers",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkMemorandumOfCooperationRoute =
   EducationalWorkMemorandumOfCooperationRouteImport.update({
-    id: '/memorandum-of-cooperation',
-    path: '/memorandum-of-cooperation',
+    id: "/memorandum-of-cooperation",
+    path: "/memorandum-of-cooperation",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkParentalResponsibilityRoute =
   EducationalWorkParentalResponsibilityRouteImport.update({
-    id: '/parental-responsibility',
-    path: '/parental-responsibility',
+    id: "/parental-responsibility",
+    path: "/parental-responsibility",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkPlanRoute = EducationalWorkPlanRouteImport.update({
-  id: '/plan',
-  path: '/plan',
+  id: "/plan",
+  path: "/plan",
   getParentRoute: () => EducationalWorkRouteRoute,
-} as any)
+} as any);
 const EducationalWorkRainbowRoute = EducationalWorkRainbowRouteImport.update({
-  id: '/rainbow',
-  path: '/rainbow',
+  id: "/rainbow",
+  path: "/rainbow",
   getParentRoute: () => EducationalWorkRouteRoute,
-} as any)
+} as any);
 const EducationalWorkRegulatoryDocumentsRoute =
   EducationalWorkRegulatoryDocumentsRouteImport.update({
-    id: '/regulatory-documents',
-    path: '/regulatory-documents',
+    id: "/regulatory-documents",
+    path: "/regulatory-documents",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkSafetyClassRoute =
-  EducationalWorkSafetyClassRouteImport.update({
-    id: '/safety-class',
-    path: '/safety-class',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkSitemapRoute = EducationalWorkSitemapRouteImport.update({
-  id: '/sitemap',
-  path: '/sitemap',
+  } as any);
+const EducationalWorkSafetyClassRoute = EducationalWorkSafetyClassRouteImport.update({
+  id: "/safety-class",
+  path: "/safety-class",
   getParentRoute: () => EducationalWorkRouteRoute,
-} as any)
+} as any);
+const EducationalWorkSitemapRoute = EducationalWorkSitemapRouteImport.update({
+  id: "/sitemap",
+  path: "/sitemap",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkYearOfStatehoodInKeyDatesRoute =
   EducationalWorkYearOfStatehoodInKeyDatesRouteImport.update({
-    id: '/year-of-statehood-in-key-dates',
-    path: '/year-of-statehood-in-key-dates',
+    id: "/year-of-statehood-in-key-dates",
+    path: "/year-of-statehood-in-key-dates",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const LibraryIndexRoute = LibraryIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => LibraryRouteRoute,
-} as any)
+} as any);
 const LibraryAnnualPlanRoute = LibraryAnnualPlanRouteImport.update({
-  id: '/annual-plan',
-  path: '/annual-plan',
+  id: "/annual-plan",
+  path: "/annual-plan",
   getParentRoute: () => LibraryRouteRoute,
-} as any)
+} as any);
 const LibraryPortfolioRoute = LibraryPortfolioRouteImport.update({
-  id: '/portfolio',
-  path: '/portfolio',
+  id: "/portfolio",
+  path: "/portfolio",
   getParentRoute: () => LibraryRouteRoute,
-} as any)
+} as any);
 const MaNaturalMathIndexRoute = MaNaturalMathIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => MaNaturalMathRouteRoute,
-} as any)
-const MaNaturalMathInternetSafetyRoute =
-  MaNaturalMathInternetSafetyRouteImport.update({
-    id: '/internet-safety',
-    path: '/internet-safety',
-    getParentRoute: () => MaNaturalMathRouteRoute,
-  } as any)
-const MaNaturalMathMeetingMinutesRoute =
-  MaNaturalMathMeetingMinutesRouteImport.update({
-    id: '/meeting-minutes',
-    path: '/meeting-minutes',
-    getParentRoute: () => MaNaturalMathRouteRoute,
-  } as any)
-const MaNaturalMathMeetingTopicsRoute =
-  MaNaturalMathMeetingTopicsRouteImport.update({
-    id: '/meeting-topics',
-    path: '/meeting-topics',
-    getParentRoute: () => MaNaturalMathRouteRoute,
-  } as any)
+} as any);
+const MaNaturalMathInternetSafetyRoute = MaNaturalMathInternetSafetyRouteImport.update({
+  id: "/internet-safety",
+  path: "/internet-safety",
+  getParentRoute: () => MaNaturalMathRouteRoute,
+} as any);
+const MaNaturalMathMeetingMinutesRoute = MaNaturalMathMeetingMinutesRouteImport.update({
+  id: "/meeting-minutes",
+  path: "/meeting-minutes",
+  getParentRoute: () => MaNaturalMathRouteRoute,
+} as any);
+const MaNaturalMathMeetingTopicsRoute = MaNaturalMathMeetingTopicsRouteImport.update({
+  id: "/meeting-topics",
+  path: "/meeting-topics",
+  getParentRoute: () => MaNaturalMathRouteRoute,
+} as any);
 const MaNaturalMathMembersRoute = MaNaturalMathMembersRouteImport.update({
-  id: '/members',
-  path: '/members',
+  id: "/members",
+  path: "/members",
   getParentRoute: () => MaNaturalMathRouteRoute,
-} as any)
+} as any);
 const MaNaturalMathWorkReportRoute = MaNaturalMathWorkReportRouteImport.update({
-  id: '/work-report',
-  path: '/work-report',
+  id: "/work-report",
+  path: "/work-report",
   getParentRoute: () => MaNaturalMathRouteRoute,
-} as any)
+} as any);
 const MaPrimaryIndexRoute = MaPrimaryIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => MaPrimaryRouteRoute,
-} as any)
+} as any);
 const MaPrimaryCalendarPlanRoute = MaPrimaryCalendarPlanRouteImport.update({
-  id: '/calendar-plan',
-  path: '/calendar-plan',
+  id: "/calendar-plan",
+  path: "/calendar-plan",
   getParentRoute: () => MaPrimaryRouteRoute,
-} as any)
+} as any);
 const MaPrimaryMeetingMinutesRoute = MaPrimaryMeetingMinutesRouteImport.update({
-  id: '/meeting-minutes',
-  path: '/meeting-minutes',
+  id: "/meeting-minutes",
+  path: "/meeting-minutes",
   getParentRoute: () => MaPrimaryRouteRoute,
-} as any)
+} as any);
 const MaPrimaryMeetingTopicsRoute = MaPrimaryMeetingTopicsRouteImport.update({
-  id: '/meeting-topics',
-  path: '/meeting-topics',
+  id: "/meeting-topics",
+  path: "/meeting-topics",
   getParentRoute: () => MaPrimaryRouteRoute,
-} as any)
+} as any);
 const MaPrimaryMembersRoute = MaPrimaryMembersRouteImport.update({
-  id: '/members',
-  path: '/members',
+  id: "/members",
+  path: "/members",
   getParentRoute: () => MaPrimaryRouteRoute,
-} as any)
+} as any);
 const MaPrimaryWorkReportRoute = MaPrimaryWorkReportRouteImport.update({
-  id: '/work-report',
-  path: '/work-report',
+  id: "/work-report",
+  path: "/work-report",
   getParentRoute: () => MaPrimaryRouteRoute,
-} as any)
-const MaSocialHumanitarianIndexRoute =
-  MaSocialHumanitarianIndexRouteImport.update({
-    id: '/',
-    path: '/',
-    getParentRoute: () => MaSocialHumanitarianRouteRoute,
-  } as any)
+} as any);
+const MaSocialHumanitarianIndexRoute = MaSocialHumanitarianIndexRouteImport.update({
+  id: "/",
+  path: "/",
+  getParentRoute: () => MaSocialHumanitarianRouteRoute,
+} as any);
 const MaSocialHumanitarianMeetingMinutesRoute =
   MaSocialHumanitarianMeetingMinutesRouteImport.update({
-    id: '/meeting-minutes',
-    path: '/meeting-minutes',
+    id: "/meeting-minutes",
+    path: "/meeting-minutes",
     getParentRoute: () => MaSocialHumanitarianRouteRoute,
-  } as any)
-const MaSocialHumanitarianMembersRoute =
-  MaSocialHumanitarianMembersRouteImport.update({
-    id: '/members',
-    path: '/members',
-    getParentRoute: () => MaSocialHumanitarianRouteRoute,
-  } as any)
-const MaSocialHumanitarianWorkReportRoute =
-  MaSocialHumanitarianWorkReportRouteImport.update({
-    id: '/work-report',
-    path: '/work-report',
-    getParentRoute: () => MaSocialHumanitarianRouteRoute,
-  } as any)
+  } as any);
+const MaSocialHumanitarianMembersRoute = MaSocialHumanitarianMembersRouteImport.update({
+  id: "/members",
+  path: "/members",
+  getParentRoute: () => MaSocialHumanitarianRouteRoute,
+} as any);
+const MaSocialHumanitarianWorkReportRoute = MaSocialHumanitarianWorkReportRouteImport.update({
+  id: "/work-report",
+  path: "/work-report",
+  getParentRoute: () => MaSocialHumanitarianRouteRoute,
+} as any);
 const MethodicalOfficeIndexRoute = MethodicalOfficeIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => MethodicalOfficeRouteRoute,
-} as any)
-const MethodicalOfficeMethodicalWorkRoute =
-  MethodicalOfficeMethodicalWorkRouteImport.update({
-    id: '/methodical-work',
-    path: '/methodical-work',
-    getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+} as any);
+const MethodicalOfficeMethodicalWorkRoute = MethodicalOfficeMethodicalWorkRouteImport.update({
+  id: "/methodical-work",
+  path: "/methodical-work",
+  getParentRoute: () => MethodicalOfficeRouteRoute,
+} as any);
 const MethodicalOfficeOrganizationOfMethodicalWorkRoute =
   MethodicalOfficeOrganizationOfMethodicalWorkRouteImport.update({
-    id: '/organization-of-methodical-work',
-    path: '/organization-of-methodical-work',
+    id: "/organization-of-methodical-work",
+    path: "/organization-of-methodical-work",
     getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
-const MethodicalOfficeRecommendationsRoute =
-  MethodicalOfficeRecommendationsRouteImport.update({
-    id: '/recommendations',
-    path: '/recommendations',
-    getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+  } as any);
+const MethodicalOfficeRecommendationsRoute = MethodicalOfficeRecommendationsRouteImport.update({
+  id: "/recommendations",
+  path: "/recommendations",
+  getParentRoute: () => MethodicalOfficeRouteRoute,
+} as any);
 const MethodicalOfficeTeachersMethodologicalAchievementsRoute =
   MethodicalOfficeTeachersMethodologicalAchievementsRouteImport.update({
-    id: '/teachers-methodological-achievements',
-    path: '/teachers-methodological-achievements',
+    id: "/teachers-methodological-achievements",
+    path: "/teachers-methodological-achievements",
     getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyIndexRoute = OccupationalSafetyIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => OccupationalSafetyRouteRoute,
-} as any)
-const OccupationalSafetyDocumentationRoute =
-  OccupationalSafetyDocumentationRouteImport.update({
-    id: '/documentation',
-    path: '/documentation',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+} as any);
+const OccupationalSafetyDocumentationRoute = OccupationalSafetyDocumentationRouteImport.update({
+  id: "/documentation",
+  path: "/documentation",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
 const OccupationalSafetyHealthAndHygieneStandardsRoute =
   OccupationalSafetyHealthAndHygieneStandardsRouteImport.update({
-    id: '/health-and-hygiene-standards',
-    path: '/health-and-hygiene-standards',
+    id: "/health-and-hygiene-standards",
+    path: "/health-and-hygiene-standards",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyHealthAndSafetyActionPlanRoute =
   OccupationalSafetyHealthAndSafetyActionPlanRouteImport.update({
-    id: '/health-and-safety-action-plan',
-    path: '/health-and-safety-action-plan',
+    id: "/health-and-safety-action-plan",
+    path: "/health-and-safety-action-plan",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute =
-  OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRouteImport.update(
-    {
-      id: '/procedure-for-educational-staff-and-participants-accident',
-      path: '/procedure-for-educational-staff-and-participants-accident',
-      getParentRoute: () => OccupationalSafetyRouteRoute,
-    } as any,
-  )
+  OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRouteImport.update({
+    id: "/procedure-for-educational-staff-and-participants-accident",
+    path: "/procedure-for-educational-staff-and-participants-accident",
+    getParentRoute: () => OccupationalSafetyRouteRoute,
+  } as any);
 const OccupationalSafetyRegulatoryDocumentsRoute =
   OccupationalSafetyRegulatoryDocumentsRouteImport.update({
-    id: '/regulatory-documents',
-    path: '/regulatory-documents',
+    id: "/regulatory-documents",
+    path: "/regulatory-documents",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetyRulesOfConductRoute =
-  OccupationalSafetyRulesOfConductRouteImport.update({
-    id: '/rules-of-conduct',
-    path: '/rules-of-conduct',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetySafetyGuideRoute =
-  OccupationalSafetySafetyGuideRouteImport.update({
-    id: '/safety-guide',
-    path: '/safety-guide',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
+const OccupationalSafetyRulesOfConductRoute = OccupationalSafetyRulesOfConductRouteImport.update({
+  id: "/rules-of-conduct",
+  path: "/rules-of-conduct",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
+const OccupationalSafetySafetyGuideRoute = OccupationalSafetySafetyGuideRouteImport.update({
+  id: "/safety-guide",
+  path: "/safety-guide",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
 const OccupationalSafetySanitaryRegulationsRoute =
   OccupationalSafetySanitaryRegulationsRouteImport.update({
-    id: '/sanitary-regulations',
-    path: '/sanitary-regulations',
+    id: "/sanitary-regulations",
+    path: "/sanitary-regulations",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetyShelterRoute =
-  OccupationalSafetyShelterRouteImport.update({
-    id: '/shelter',
-    path: '/shelter',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetySitemapRoute =
-  OccupationalSafetySitemapRouteImport.update({
-    id: '/sitemap',
-    path: '/sitemap',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
+const OccupationalSafetyShelterRoute = OccupationalSafetyShelterRouteImport.update({
+  id: "/shelter",
+  path: "/shelter",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
+const OccupationalSafetySitemapRoute = OccupationalSafetySitemapRouteImport.update({
+  id: "/sitemap",
+  path: "/sitemap",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
 const ParentForumIndexRoute = ParentForumIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => ParentForumRouteRoute,
-} as any)
+} as any);
 const ParentForum50EssentialTasksForSchoolPreparationRoute =
   ParentForum50EssentialTasksForSchoolPreparationRouteImport.update({
-    id: '/50-essential-tasks-for-school-preparation',
-    path: '/50-essential-tasks-for-school-preparation',
+    id: "/50-essential-tasks-for-school-preparation",
+    path: "/50-essential-tasks-for-school-preparation",
     getParentRoute: () => ParentForumRouteRoute,
-  } as any)
+  } as any);
 const ParentForumAboutPersonalDataProtectionRoute =
   ParentForumAboutPersonalDataProtectionRouteImport.update({
-    id: '/about-personal-data-protection',
-    path: '/about-personal-data-protection',
+    id: "/about-personal-data-protection",
+    path: "/about-personal-data-protection",
     getParentRoute: () => ParentForumRouteRoute,
-  } as any)
-const ParentForumAccessControlRoute =
-  ParentForumAccessControlRouteImport.update({
-    id: '/access-control',
-    path: '/access-control',
-    getParentRoute: () => ParentForumRouteRoute,
-  } as any)
-const ParentForumAccessRulesRoute = ParentForumAccessRulesRouteImport.update({
-  id: '/access-rules',
-  path: '/access-rules',
+  } as any);
+const ParentForumAccessControlRoute = ParentForumAccessControlRouteImport.update({
+  id: "/access-control",
+  path: "/access-control",
   getParentRoute: () => ParentForumRouteRoute,
-} as any)
-const ParentForumDevelopmentalAgeNormsRoute =
-  ParentForumDevelopmentalAgeNormsRouteImport.update({
-    id: '/developmental-age-norms',
-    path: '/developmental-age-norms',
-    getParentRoute: () => ParentForumRouteRoute,
-  } as any)
+} as any);
+const ParentForumAccessRulesRoute = ParentForumAccessRulesRouteImport.update({
+  id: "/access-rules",
+  path: "/access-rules",
+  getParentRoute: () => ParentForumRouteRoute,
+} as any);
+const ParentForumDevelopmentalAgeNormsRoute = ParentForumDevelopmentalAgeNormsRouteImport.update({
+  id: "/developmental-age-norms",
+  path: "/developmental-age-norms",
+  getParentRoute: () => ParentForumRouteRoute,
+} as any);
 const ParentForumPreparing5YearOldsForSchoolRoute =
   ParentForumPreparing5YearOldsForSchoolRouteImport.update({
-    id: '/preparing-5-year-olds-for-school',
-    path: '/preparing-5-year-olds-for-school',
+    id: "/preparing-5-year-olds-for-school",
+    path: "/preparing-5-year-olds-for-school",
     getParentRoute: () => ParentForumRouteRoute,
-  } as any)
+  } as any);
 const ParentForumSitemapRoute = ParentForumSitemapRouteImport.update({
-  id: '/sitemap',
-  path: '/sitemap',
+  id: "/sitemap",
+  path: "/sitemap",
   getParentRoute: () => ParentForumRouteRoute,
-} as any)
-const ParentForumTipsForParentsRoute =
-  ParentForumTipsForParentsRouteImport.update({
-    id: '/tips-for-parents',
-    path: '/tips-for-parents',
-    getParentRoute: () => ParentForumRouteRoute,
-  } as any)
+} as any);
+const ParentForumTipsForParentsRoute = ParentForumTipsForParentsRouteImport.update({
+  id: "/tips-for-parents",
+  path: "/tips-for-parents",
+  getParentRoute: () => ParentForumRouteRoute,
+} as any);
 const SocialAndPsychologicalServiceIndexRoute =
   SocialAndPsychologicalServiceIndexRouteImport.update({
-    id: '/',
-    path: '/',
+    id: "/",
+    path: "/",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSitemapRoute =
   SocialAndPsychologicalServiceSitemapRouteImport.update({
-    id: '/sitemap',
-    path: '/sitemap',
+    id: "/sitemap",
+    path: "/sitemap",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const mainAchievementsPupilRoute = mainAchievementsPupilRouteImport.update({
-  id: '/achievements/pupil',
-  path: '/achievements/pupil',
+  id: "/achievements/pupil",
+  path: "/achievements/pupil",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainAchievementsSchoolRoute = mainAchievementsSchoolRouteImport.update({
-  id: '/achievements/school',
-  path: '/achievements/school',
+  id: "/achievements/school",
+  path: "/achievements/school",
   getParentRoute: () => mainRouteRoute,
-} as any)
-const mainAchievementsSchoolPrideRoute =
-  mainAchievementsSchoolPrideRouteImport.update({
-    id: '/achievements/school-pride',
-    path: '/achievements/school-pride',
-    getParentRoute: () => mainRouteRoute,
-  } as any)
+} as any);
+const mainAchievementsSchoolPrideRoute = mainAchievementsSchoolPrideRouteImport.update({
+  id: "/achievements/school-pride",
+  path: "/achievements/school-pride",
+  getParentRoute: () => mainRouteRoute,
+} as any);
 const mainAchievementsTeacherRoute = mainAchievementsTeacherRouteImport.update({
-  id: '/achievements/teacher',
-  path: '/achievements/teacher',
+  id: "/achievements/teacher",
+  path: "/achievements/teacher",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const mainAlbumIndexRoute = mainAlbumIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => mainAlbumRoute,
-} as any)
+} as any);
 const mainAlbumIdRoute = mainAlbumIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
+  id: "/$id",
+  path: "/$id",
   getParentRoute: () => mainAlbumRoute,
-} as any)
+} as any);
 const mainPostsTypeRoute = mainPostsTypeRouteImport.update({
-  id: '/posts/$type',
-  path: '/posts/$type',
+  id: "/posts/$type",
+  path: "/posts/$type",
   getParentRoute: () => mainRouteRoute,
-} as any)
+} as any);
 const EducationalProcessGiftedPupilsIndexRoute =
   EducationalProcessGiftedPupilsIndexRouteImport.update({
-    id: '/gifted-pupils/',
-    path: '/gifted-pupils/',
+    id: "/gifted-pupils/",
+    path: "/gifted-pupils/",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
+  } as any);
 const EducationalProcessGiftedPupilsScientificResearchWorkRoute =
   EducationalProcessGiftedPupilsScientificResearchWorkRouteImport.update({
-    id: '/gifted-pupils/scientific-research-work',
-    path: '/gifted-pupils/scientific-research-work',
+    id: "/gifted-pupils/scientific-research-work",
+    path: "/gifted-pupils/scientific-research-work",
     getParentRoute: () => EducationalProcessRouteRoute,
-  } as any)
-const EducationalWorkCaPrimroseIndexRoute =
-  EducationalWorkCaPrimroseIndexRouteImport.update({
-    id: '/ca-primrose/',
-    path: '/ca-primrose/',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkCaPrimroseCharterRoute =
-  EducationalWorkCaPrimroseCharterRouteImport.update({
-    id: '/ca-primrose/charter',
-    path: '/ca-primrose/charter',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
+const EducationalWorkCaPrimroseIndexRoute = EducationalWorkCaPrimroseIndexRouteImport.update({
+  id: "/ca-primrose/",
+  path: "/ca-primrose/",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
+const EducationalWorkCaPrimroseCharterRoute = EducationalWorkCaPrimroseCharterRouteImport.update({
+  id: "/ca-primrose/charter",
+  path: "/ca-primrose/charter",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkCaPrimroseConditionsForEffectivenessRoute =
   EducationalWorkCaPrimroseConditionsForEffectivenessRouteImport.update({
-    id: '/ca-primrose/conditions-for-effectiveness',
-    path: '/ca-primrose/conditions-for-effectiveness',
+    id: "/ca-primrose/conditions-for-effectiveness",
+    path: "/ca-primrose/conditions-for-effectiveness",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkCaPrimroseDirectionsRoute =
   EducationalWorkCaPrimroseDirectionsRouteImport.update({
-    id: '/ca-primrose/directions',
-    path: '/ca-primrose/directions',
+    id: "/ca-primrose/directions",
+    path: "/ca-primrose/directions",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkCaPrimroseNewsRoute =
-  EducationalWorkCaPrimroseNewsRouteImport.update({
-    id: '/ca-primrose/news',
-    path: '/ca-primrose/news',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
+const EducationalWorkCaPrimroseNewsRoute = EducationalWorkCaPrimroseNewsRouteImport.update({
+  id: "/ca-primrose/news",
+  path: "/ca-primrose/news",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkCaPrimrosePresentationsRoute =
   EducationalWorkCaPrimrosePresentationsRouteImport.update({
-    id: '/ca-primrose/presentations',
-    path: '/ca-primrose/presentations',
+    id: "/ca-primrose/presentations",
+    path: "/ca-primrose/presentations",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkCaPrimroseRulesRoute =
-  EducationalWorkCaPrimroseRulesRouteImport.update({
-    id: '/ca-primrose/rules',
-    path: '/ca-primrose/rules',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
+const EducationalWorkCaPrimroseRulesRoute = EducationalWorkCaPrimroseRulesRouteImport.update({
+  id: "/ca-primrose/rules",
+  path: "/ca-primrose/rules",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkCaPrimroseStructureRoute =
   EducationalWorkCaPrimroseStructureRouteImport.update({
-    id: '/ca-primrose/structure',
-    path: '/ca-primrose/structure',
+    id: "/ca-primrose/structure",
+    path: "/ca-primrose/structure",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkCareerGuidanceIndexRoute =
   EducationalWorkCareerGuidanceIndexRouteImport.update({
-    id: '/career-guidance/',
-    path: '/career-guidance/',
+    id: "/career-guidance/",
+    path: "/career-guidance/",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute =
   EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport.update({
-    id: '/career-guidance/new-challenges-and-prospects',
-    path: '/career-guidance/new-challenges-and-prospects',
+    id: "/career-guidance/new-challenges-and-prospects",
+    path: "/career-guidance/new-challenges-and-prospects",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkCareerGuidanceNewsRoute =
-  EducationalWorkCareerGuidanceNewsRouteImport.update({
-    id: '/career-guidance/news',
-    path: '/career-guidance/news',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
+const EducationalWorkCareerGuidanceNewsRoute = EducationalWorkCareerGuidanceNewsRouteImport.update({
+  id: "/career-guidance/news",
+  path: "/career-guidance/news",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute =
   EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport.update({
-    id: '/career-guidance/student-career-guidance-card',
-    path: '/career-guidance/student-career-guidance-card',
+    id: "/career-guidance/student-career-guidance-card",
+    path: "/career-guidance/student-career-guidance-card",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkCareerGuidanceUsefulInformationRoute =
   EducationalWorkCareerGuidanceUsefulInformationRouteImport.update({
-    id: '/career-guidance/useful-information',
-    path: '/career-guidance/useful-information',
+    id: "/career-guidance/useful-information",
+    path: "/career-guidance/useful-information",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkFalconDzhuraIndexRoute =
-  EducationalWorkFalconDzhuraIndexRouteImport.update({
-    id: '/falcon-dzhura/',
-    path: '/falcon-dzhura/',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
+const EducationalWorkFalconDzhuraIndexRoute = EducationalWorkFalconDzhuraIndexRouteImport.update({
+  id: "/falcon-dzhura/",
+  path: "/falcon-dzhura/",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkFalconDzhuraGuidelinesRoute =
   EducationalWorkFalconDzhuraGuidelinesRouteImport.update({
-    id: '/falcon-dzhura/guidelines',
-    path: '/falcon-dzhura/guidelines',
+    id: "/falcon-dzhura/guidelines",
+    path: "/falcon-dzhura/guidelines",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkFalconDzhuraNewsRoute =
-  EducationalWorkFalconDzhuraNewsRouteImport.update({
-    id: '/falcon-dzhura/news',
-    path: '/falcon-dzhura/news',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
+const EducationalWorkFalconDzhuraNewsRoute = EducationalWorkFalconDzhuraNewsRouteImport.update({
+  id: "/falcon-dzhura/news",
+  path: "/falcon-dzhura/news",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkFalconDzhuraPatrolsRoute =
   EducationalWorkFalconDzhuraPatrolsRouteImport.update({
-    id: '/falcon-dzhura/patrols',
-    path: '/falcon-dzhura/patrols',
+    id: "/falcon-dzhura/patrols",
+    path: "/falcon-dzhura/patrols",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkFalconDzhuraRegulationRoute =
   EducationalWorkFalconDzhuraRegulationRouteImport.update({
-    id: '/falcon-dzhura/regulation',
-    path: '/falcon-dzhura/regulation',
+    id: "/falcon-dzhura/regulation",
+    path: "/falcon-dzhura/regulation",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
-const EducationalWorkFalconDzhuraTermsRoute =
-  EducationalWorkFalconDzhuraTermsRouteImport.update({
-    id: '/falcon-dzhura/terms',
-    path: '/falcon-dzhura/terms',
-    getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
+const EducationalWorkFalconDzhuraTermsRoute = EducationalWorkFalconDzhuraTermsRouteImport.update({
+  id: "/falcon-dzhura/terms",
+  path: "/falcon-dzhura/terms",
+  getParentRoute: () => EducationalWorkRouteRoute,
+} as any);
 const EducationalWorkNationalAndPatrioticEducationIndexRoute =
   EducationalWorkNationalAndPatrioticEducationIndexRouteImport.update({
-    id: '/national-and-patriotic-education/',
-    path: '/national-and-patriotic-education/',
+    id: "/national-and-patriotic-education/",
+    path: "/national-and-patriotic-education/",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkNationalAndPatrioticEducationActionPlansRoute =
   EducationalWorkNationalAndPatrioticEducationActionPlansRouteImport.update({
-    id: '/national-and-patriotic-education/action-plans',
-    path: '/national-and-patriotic-education/action-plans',
+    id: "/national-and-patriotic-education/action-plans",
+    path: "/national-and-patriotic-education/action-plans",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute =
-  EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRouteImport.update(
-    {
-      id: '/national-and-patriotic-education/heroes-live-forever',
-      path: '/national-and-patriotic-education/heroes-live-forever',
-      getParentRoute: () => EducationalWorkRouteRoute,
-    } as any,
-  )
+  EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRouteImport.update({
+    id: "/national-and-patriotic-education/heroes-live-forever",
+    path: "/national-and-patriotic-education/heroes-live-forever",
+    getParentRoute: () => EducationalWorkRouteRoute,
+  } as any);
 const EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute =
-  EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRouteImport.update(
-    {
-      id: '/national-and-patriotic-education/regulatory-documents',
-      path: '/national-and-patriotic-education/regulatory-documents',
-      getParentRoute: () => EducationalWorkRouteRoute,
-    } as any,
-  )
+  EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRouteImport.update({
+    id: "/national-and-patriotic-education/regulatory-documents",
+    path: "/national-and-patriotic-education/regulatory-documents",
+    getParentRoute: () => EducationalWorkRouteRoute,
+  } as any);
 const EducationalWorkNationalAndPatrioticEducationReportRoute =
   EducationalWorkNationalAndPatrioticEducationReportRouteImport.update({
-    id: '/national-and-patriotic-education/report',
-    path: '/national-and-patriotic-education/report',
+    id: "/national-and-patriotic-education/report",
+    path: "/national-and-patriotic-education/report",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkSafeEducationalEnvironmentIndexRoute =
   EducationalWorkSafeEducationalEnvironmentIndexRouteImport.update({
-    id: '/safe-educational-environment/',
-    path: '/safe-educational-environment/',
+    id: "/safe-educational-environment/",
+    path: "/safe-educational-environment/",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute =
-  EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRouteImport.update(
-    {
-      id: '/safe-educational-environment/bullying-prevention-and-response',
-      path: '/safe-educational-environment/bullying-prevention-and-response',
-      getParentRoute: () => EducationalWorkRouteRoute,
-    } as any,
-  )
+  EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRouteImport.update({
+    id: "/safe-educational-environment/bullying-prevention-and-response",
+    path: "/safe-educational-environment/bullying-prevention-and-response",
+    getParentRoute: () => EducationalWorkRouteRoute,
+  } as any);
 const EducationalWorkSafeEducationalEnvironmentInformationDigestRoute =
   EducationalWorkSafeEducationalEnvironmentInformationDigestRouteImport.update({
-    id: '/safe-educational-environment/information-digest',
-    path: '/safe-educational-environment/information-digest',
+    id: "/safe-educational-environment/information-digest",
+    path: "/safe-educational-environment/information-digest",
     getParentRoute: () => EducationalWorkRouteRoute,
-  } as any)
+  } as any);
 const EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute =
-  EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRouteImport.update(
-    {
-      id: '/safe-educational-environment/regulatory-documents',
-      path: '/safe-educational-environment/regulatory-documents',
-      getParentRoute: () => EducationalWorkRouteRoute,
-    } as any,
-  )
+  EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRouteImport.update({
+    id: "/safe-educational-environment/regulatory-documents",
+    path: "/safe-educational-environment/regulatory-documents",
+    getParentRoute: () => EducationalWorkRouteRoute,
+  } as any);
 const MaPrimaryMethodologicalAchievementsCertificatesRoute =
   MaPrimaryMethodologicalAchievementsCertificatesRouteImport.update({
-    id: '/methodological-achievements/certificates',
-    path: '/methodological-achievements/certificates',
+    id: "/methodological-achievements/certificates",
+    path: "/methodological-achievements/certificates",
     getParentRoute: () => MaPrimaryRouteRoute,
-  } as any)
+  } as any);
 const MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute =
   MaPrimaryMethodologicalAchievementsEducationalActivitiesRouteImport.update({
-    id: '/methodological-achievements/educational-activities',
-    path: '/methodological-achievements/educational-activities',
+    id: "/methodological-achievements/educational-activities",
+    path: "/methodological-achievements/educational-activities",
     getParentRoute: () => MaPrimaryRouteRoute,
-  } as any)
+  } as any);
 const MaPrimaryMethodologicalAchievementsPupilsWorkRoute =
   MaPrimaryMethodologicalAchievementsPupilsWorkRouteImport.update({
-    id: '/methodological-achievements/pupils-work',
-    path: '/methodological-achievements/pupils-work',
+    id: "/methodological-achievements/pupils-work",
+    path: "/methodological-achievements/pupils-work",
     getParentRoute: () => MaPrimaryRouteRoute,
-  } as any)
+  } as any);
 const MethodicalOfficeMethodicalCouncilCommitteeMembersRoute =
   MethodicalOfficeMethodicalCouncilCommitteeMembersRouteImport.update({
-    id: '/methodical-council/committee-members',
-    path: '/methodical-council/committee-members',
+    id: "/methodical-council/committee-members",
+    path: "/methodical-council/committee-members",
     getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+  } as any);
 const MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute =
   MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRouteImport.update({
-    id: '/methodical-council/regulatory-documents',
-    path: '/methodical-council/regulatory-documents',
+    id: "/methodical-council/regulatory-documents",
+    path: "/methodical-council/regulatory-documents",
     getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+  } as any);
 const MethodicalOfficeMethodicalCouncilWorkPlanRoute =
   MethodicalOfficeMethodicalCouncilWorkPlanRouteImport.update({
-    id: '/methodical-council/work-plan',
-    path: '/methodical-council/work-plan',
+    id: "/methodical-council/work-plan",
+    path: "/methodical-council/work-plan",
     getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+  } as any);
 const MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute =
-  MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRouteImport.update(
-    {
-      id: '/teacher-certification/indicative-professional-development-plan',
-      path: '/teacher-certification/indicative-professional-development-plan',
-      getParentRoute: () => MethodicalOfficeRouteRoute,
-    } as any,
-  )
+  MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRouteImport.update({
+    id: "/teacher-certification/indicative-professional-development-plan",
+    path: "/teacher-certification/indicative-professional-development-plan",
+    getParentRoute: () => MethodicalOfficeRouteRoute,
+  } as any);
 const MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute =
-  MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRouteImport.update(
-    {
-      id: '/teacher-certification/lists-of-teachers-under-certification',
-      path: '/teacher-certification/lists-of-teachers-under-certification',
-      getParentRoute: () => MethodicalOfficeRouteRoute,
-    } as any,
-  )
+  MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRouteImport.update({
+    id: "/teacher-certification/lists-of-teachers-under-certification",
+    path: "/teacher-certification/lists-of-teachers-under-certification",
+    getParentRoute: () => MethodicalOfficeRouteRoute,
+  } as any);
 const MethodicalOfficeTeacherCertificationLongTermPlanRoute =
   MethodicalOfficeTeacherCertificationLongTermPlanRouteImport.update({
-    id: '/teacher-certification/long-term-plan',
-    path: '/teacher-certification/long-term-plan',
+    id: "/teacher-certification/long-term-plan",
+    path: "/teacher-certification/long-term-plan",
     getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+  } as any);
 const MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute =
-  MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRouteImport.update(
-    {
-      id: '/teacher-certification/qualitative-composition-of-teaching-staff',
-      path: '/teacher-certification/qualitative-composition-of-teaching-staff',
-      getParentRoute: () => MethodicalOfficeRouteRoute,
-    } as any,
-  )
+  MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRouteImport.update({
+    id: "/teacher-certification/qualitative-composition-of-teaching-staff",
+    path: "/teacher-certification/qualitative-composition-of-teaching-staff",
+    getParentRoute: () => MethodicalOfficeRouteRoute,
+  } as any);
 const MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute =
   MethodicalOfficeTeacherCertificationRegulatoryDocumentsRouteImport.update({
-    id: '/teacher-certification/regulatory-documents',
-    path: '/teacher-certification/regulatory-documents',
+    id: "/teacher-certification/regulatory-documents",
+    path: "/teacher-certification/regulatory-documents",
     getParentRoute: () => MethodicalOfficeRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionAccessControlRoute =
   OccupationalSafetyCivilProtectionAccessControlRouteImport.update({
-    id: '/civil-protection/access-control',
-    path: '/civil-protection/access-control',
+    id: "/civil-protection/access-control",
+    path: "/civil-protection/access-control",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionAccessRulesRoute =
   OccupationalSafetyCivilProtectionAccessRulesRouteImport.update({
-    id: '/civil-protection/access-rules',
-    path: '/civil-protection/access-rules',
+    id: "/civil-protection/access-rules",
+    path: "/civil-protection/access-rules",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionEvacuationRoute =
   OccupationalSafetyCivilProtectionEvacuationRouteImport.update({
-    id: '/civil-protection/evacuation',
-    path: '/civil-protection/evacuation',
+    id: "/civil-protection/evacuation",
+    path: "/civil-protection/evacuation",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionHostageTakingRoute =
   OccupationalSafetyCivilProtectionHostageTakingRouteImport.update({
-    id: '/civil-protection/hostage-taking',
-    path: '/civil-protection/hostage-taking',
+    id: "/civil-protection/hostage-taking",
+    path: "/civil-protection/hostage-taking",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionLearnToSurviveRoute =
   OccupationalSafetyCivilProtectionLearnToSurviveRouteImport.update({
-    id: '/civil-protection/learn-to-survive',
-    path: '/civil-protection/learn-to-survive',
+    id: "/civil-protection/learn-to-survive",
+    path: "/civil-protection/learn-to-survive",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionMineSafetyRoute =
   OccupationalSafetyCivilProtectionMineSafetyRouteImport.update({
-    id: '/civil-protection/mine-safety',
-    path: '/civil-protection/mine-safety',
+    id: "/civil-protection/mine-safety",
+    path: "/civil-protection/mine-safety",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute =
-  OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRouteImport.update(
-    {
-      id: '/civil-protection/population-actions-during-evacuation',
-      path: '/civil-protection/population-actions-during-evacuation',
-      getParentRoute: () => OccupationalSafetyRouteRoute,
-    } as any,
-  )
+  OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRouteImport.update({
+    id: "/civil-protection/population-actions-during-evacuation",
+    path: "/civil-protection/population-actions-during-evacuation",
+    getParentRoute: () => OccupationalSafetyRouteRoute,
+  } as any);
 const OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute =
   OccupationalSafetyCivilProtectionRegulatoryDocumentsRouteImport.update({
-    id: '/civil-protection/regulatory-documents',
-    path: '/civil-protection/regulatory-documents',
+    id: "/civil-protection/regulatory-documents",
+    path: "/civil-protection/regulatory-documents",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionSafetyAbcRoute =
   OccupationalSafetyCivilProtectionSafetyAbcRouteImport.update({
-    id: '/civil-protection/safety-abc',
-    path: '/civil-protection/safety-abc',
+    id: "/civil-protection/safety-abc",
+    path: "/civil-protection/safety-abc",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionSafetyGuideRoute =
   OccupationalSafetyCivilProtectionSafetyGuideRouteImport.update({
-    id: '/civil-protection/safety-guide',
-    path: '/civil-protection/safety-guide',
+    id: "/civil-protection/safety-guide",
+    path: "/civil-protection/safety-guide",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCivilProtectionSesuRoute =
   OccupationalSafetyCivilProtectionSesuRouteImport.update({
-    id: '/civil-protection/sesu',
-    path: '/civil-protection/sesu',
+    id: "/civil-protection/sesu",
+    path: "/civil-protection/sesu",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetyCovid19IndexRoute =
-  OccupationalSafetyCovid19IndexRouteImport.update({
-    id: '/covid-19/',
-    path: '/covid-19/',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
+const OccupationalSafetyCovid19IndexRoute = OccupationalSafetyCovid19IndexRouteImport.update({
+  id: "/covid-19/",
+  path: "/covid-19/",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
 const OccupationalSafetyCovid19AlgorithmOfActionsRoute =
   OccupationalSafetyCovid19AlgorithmOfActionsRouteImport.update({
-    id: '/covid-19/algorithm-of-actions',
-    path: '/covid-19/algorithm-of-actions',
+    id: "/covid-19/algorithm-of-actions",
+    path: "/covid-19/algorithm-of-actions",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCovid19PreventionRoute =
   OccupationalSafetyCovid19PreventionRouteImport.update({
-    id: '/covid-19/prevention',
-    path: '/covid-19/prevention',
+    id: "/covid-19/prevention",
+    path: "/covid-19/prevention",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCovid19ReminderForParentsRoute =
   OccupationalSafetyCovid19ReminderForParentsRouteImport.update({
-    id: '/covid-19/reminder-for-parents',
-    path: '/covid-19/reminder-for-parents',
+    id: "/covid-19/reminder-for-parents",
+    path: "/covid-19/reminder-for-parents",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyCovid19ReminderForSchoolStaffRoute =
   OccupationalSafetyCovid19ReminderForSchoolStaffRouteImport.update({
-    id: '/covid-19/reminder-for-school-staff',
-    path: '/covid-19/reminder-for-school-staff',
+    id: "/covid-19/reminder-for-school-staff",
+    path: "/covid-19/reminder-for-school-staff",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetyMealsIndexRoute =
-  OccupationalSafetyMealsIndexRouteImport.update({
-    id: '/meals/',
-    path: '/meals/',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
+const OccupationalSafetyMealsIndexRoute = OccupationalSafetyMealsIndexRouteImport.update({
+  id: "/meals/",
+  path: "/meals/",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
 const OccupationalSafetyMealsRegulatoryDocumentsRoute =
   OccupationalSafetyMealsRegulatoryDocumentsRouteImport.update({
-    id: '/meals/regulatory-documents',
-    path: '/meals/regulatory-documents',
+    id: "/meals/regulatory-documents",
+    path: "/meals/regulatory-documents",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetyMealsUsefulTipsRoute =
-  OccupationalSafetyMealsUsefulTipsRouteImport.update({
-    id: '/meals/useful-tips',
-    path: '/meals/useful-tips',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
+const OccupationalSafetyMealsUsefulTipsRoute = OccupationalSafetyMealsUsefulTipsRouteImport.update({
+  id: "/meals/useful-tips",
+  path: "/meals/useful-tips",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
 const OccupationalSafetyMedicalCareIndexRoute =
   OccupationalSafetyMedicalCareIndexRouteImport.update({
-    id: '/medical-care/',
-    path: '/medical-care/',
+    id: "/medical-care/",
+    path: "/medical-care/",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
 const OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute =
   OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRouteImport.update({
-    id: '/medical-care/medical-examination-of-employees',
-    path: '/medical-care/medical-examination-of-employees',
+    id: "/medical-care/medical-examination-of-employees",
+    path: "/medical-care/medical-examination-of-employees",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const OccupationalSafetyMedicalCareTipsRoute =
-  OccupationalSafetyMedicalCareTipsRouteImport.update({
-    id: '/medical-care/tips',
-    path: '/medical-care/tips',
-    getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
+  } as any);
+const OccupationalSafetyMedicalCareTipsRoute = OccupationalSafetyMedicalCareTipsRouteImport.update({
+  id: "/medical-care/tips",
+  path: "/medical-care/tips",
+  getParentRoute: () => OccupationalSafetyRouteRoute,
+} as any);
 const OccupationalSafetyMedicalCareVaccinationsRoute =
   OccupationalSafetyMedicalCareVaccinationsRouteImport.update({
-    id: '/medical-care/vaccinations',
-    path: '/medical-care/vaccinations',
+    id: "/medical-care/vaccinations",
+    path: "/medical-care/vaccinations",
     getParentRoute: () => OccupationalSafetyRouteRoute,
-  } as any)
-const ParentForumAdmissionPolicyGrade1Route =
-  ParentForumAdmissionPolicyGrade1RouteImport.update({
-    id: '/admission-policy/grade-1',
-    path: '/admission-policy/grade-1',
-    getParentRoute: () => ParentForumRouteRoute,
-  } as any)
-const ParentForumAdmissionPolicyGrade29Route =
-  ParentForumAdmissionPolicyGrade29RouteImport.update({
-    id: '/admission-policy/grade-2-9',
-    path: '/admission-policy/grade-2-9',
-    getParentRoute: () => ParentForumRouteRoute,
-  } as any)
+  } as any);
+const ParentForumAdmissionPolicyGrade1Route = ParentForumAdmissionPolicyGrade1RouteImport.update({
+  id: "/admission-policy/grade-1",
+  path: "/admission-policy/grade-1",
+  getParentRoute: () => ParentForumRouteRoute,
+} as any);
+const ParentForumAdmissionPolicyGrade29Route = ParentForumAdmissionPolicyGrade29RouteImport.update({
+  id: "/admission-policy/grade-2-9",
+  path: "/admission-policy/grade-2-9",
+  getParentRoute: () => ParentForumRouteRoute,
+} as any);
 const SocialAndPsychologicalServicePracticalPsychologistIndexRoute =
   SocialAndPsychologicalServicePracticalPsychologistIndexRouteImport.update({
-    id: '/practical-psychologist/',
-    path: '/practical-psychologist/',
+    id: "/practical-psychologist/",
+    path: "/practical-psychologist/",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute =
-  SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRouteImport.update(
-    {
-      id: '/practical-psychologist/annual-work-plan',
-      path: '/practical-psychologist/annual-work-plan',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRouteImport.update({
+    id: "/practical-psychologist/annual-work-plan",
+    path: "/practical-psychologist/annual-work-plan",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute =
-  SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRouteImport.update(
-    {
-      id: '/practical-psychologist/hotline-numbers',
-      path: '/practical-psychologist/hotline-numbers',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRouteImport.update({
+    id: "/practical-psychologist/hotline-numbers",
+    path: "/practical-psychologist/hotline-numbers",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute =
-  SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRouteImport.update(
-    {
-      id: '/practical-psychologist/regulatory-documents',
-      path: '/practical-psychologist/regulatory-documents',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRouteImport.update({
+    id: "/practical-psychologist/regulatory-documents",
+    path: "/practical-psychologist/regulatory-documents",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute =
-  SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRouteImport.update(
-    {
-      id: '/practical-psychologist/resilience-center',
-      path: '/practical-psychologist/resilience-center',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRouteImport.update({
+    id: "/practical-psychologist/resilience-center",
+    path: "/practical-psychologist/resilience-center",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute =
-  SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRouteImport.update(
-    {
-      id: '/practical-psychologist/tips-for-parents',
-      path: '/practical-psychologist/tips-for-parents',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRouteImport.update({
+    id: "/practical-psychologist/tips-for-parents",
+    path: "/practical-psychologist/tips-for-parents",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute =
-  SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRouteImport.update(
-    {
-      id: '/practical-psychologist/tips-for-pupils',
-      path: '/practical-psychologist/tips-for-pupils',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRouteImport.update({
+    id: "/practical-psychologist/tips-for-pupils",
+    path: "/practical-psychologist/tips-for-pupils",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute =
-  SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRouteImport.update(
-    {
-      id: '/practical-psychologist/tips-for-teachers',
-      path: '/practical-psychologist/tips-for-teachers',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRouteImport.update({
+    id: "/practical-psychologist/tips-for-teachers",
+    path: "/practical-psychologist/tips-for-teachers",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueIndexRoute =
   SocialAndPsychologicalServiceSocialPedagogueIndexRouteImport.update({
-    id: '/social-pedagogue/',
-    path: '/social-pedagogue/',
+    id: "/social-pedagogue/",
+    path: "/social-pedagogue/",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute =
   SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRouteImport.update({
-    id: '/social-pedagogue/annual-work-plan',
-    path: '/social-pedagogue/annual-work-plan',
+    id: "/social-pedagogue/annual-work-plan",
+    path: "/social-pedagogue/annual-work-plan",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute =
   SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRouteImport.update({
-    id: '/social-pedagogue/hotline-numbers',
-    path: '/social-pedagogue/hotline-numbers',
+    id: "/social-pedagogue/hotline-numbers",
+    path: "/social-pedagogue/hotline-numbers",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute =
   SocialAndPsychologicalServiceSocialPedagogueInformationAscRouteImport.update({
-    id: '/social-pedagogue/information-asc',
-    path: '/social-pedagogue/information-asc',
+    id: "/social-pedagogue/information-asc",
+    path: "/social-pedagogue/information-asc",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute =
-  SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRouteImport.update(
-    {
-      id: '/social-pedagogue/regulatory-documents',
-      path: '/social-pedagogue/regulatory-documents',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRouteImport.update({
+    id: "/social-pedagogue/regulatory-documents",
+    path: "/social-pedagogue/regulatory-documents",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute =
   SocialAndPsychologicalServiceSocialPedagogueSafeInternetRouteImport.update({
-    id: '/social-pedagogue/safe-internet',
-    path: '/social-pedagogue/safe-internet',
+    id: "/social-pedagogue/safe-internet",
+    path: "/social-pedagogue/safe-internet",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute =
   SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRouteImport.update({
-    id: '/social-pedagogue/tips-for-parents',
-    path: '/social-pedagogue/tips-for-parents',
+    id: "/social-pedagogue/tips-for-parents",
+    path: "/social-pedagogue/tips-for-parents",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute =
-  SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRouteImport.update(
-    {
-      id: '/social-pedagogue/tips-for-teachers',
-      path: '/social-pedagogue/tips-for-teachers',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRouteImport.update({
+    id: "/social-pedagogue/tips-for-teachers",
+    path: "/social-pedagogue/tips-for-teachers",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute =
   SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRouteImport.update(
     {
-      id: '/social-pedagogue/tips-for-teachers-on-working-with-families',
-      path: '/social-pedagogue/tips-for-teachers-on-working-with-families',
+      id: "/social-pedagogue/tips-for-teachers-on-working-with-families",
+      path: "/social-pedagogue/tips-for-teachers-on-working-with-families",
       getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
     } as any,
-  )
+  );
 const SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute =
-  SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRouteImport.update(
-    {
-      id: '/social-pedagogue/work-in-the-neighborhood',
-      path: '/social-pedagogue/work-in-the-neighborhood',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRouteImport.update({
+    id: "/social-pedagogue/work-in-the-neighborhood",
+    path: "/social-pedagogue/work-in-the-neighborhood",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServiceSpeechTherapistIndexRoute =
   SocialAndPsychologicalServiceSpeechTherapistIndexRouteImport.update({
-    id: '/speech-therapist/',
-    path: '/speech-therapist/',
+    id: "/speech-therapist/",
+    path: "/speech-therapist/",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute =
   SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRouteImport.update({
-    id: '/speech-therapist/annual-work-plan',
-    path: '/speech-therapist/annual-work-plan',
+    id: "/speech-therapist/annual-work-plan",
+    path: "/speech-therapist/annual-work-plan",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute =
-  SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRouteImport.update(
-    {
-      id: '/speech-therapist/institution-assignments',
-      path: '/speech-therapist/institution-assignments',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRouteImport.update({
+    id: "/speech-therapist/institution-assignments",
+    path: "/speech-therapist/institution-assignments",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute =
-  SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRouteImport.update(
-    {
-      id: '/speech-therapist/regulatory-documents',
-      path: '/speech-therapist/regulatory-documents',
-      getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-    } as any,
-  )
+  SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRouteImport.update({
+    id: "/speech-therapist/regulatory-documents",
+    path: "/speech-therapist/regulatory-documents",
+    getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
+  } as any);
 const SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute =
   SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRouteImport.update({
-    id: '/speech-therapist/tips-for-parents',
-    path: '/speech-therapist/tips-for-parents',
+    id: "/speech-therapist/tips-for-parents",
+    path: "/speech-therapist/tips-for-parents",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute =
   SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRouteImport.update({
-    id: '/speech-therapist/tips-for-pupils',
-    path: '/speech-therapist/tips-for-pupils',
+    id: "/speech-therapist/tips-for-pupils",
+    path: "/speech-therapist/tips-for-pupils",
     getParentRoute: () => SocialAndPsychologicalServiceRouteRoute,
-  } as any)
+  } as any);
 const mainPostsTypeIndexRoute = mainPostsTypeIndexRouteImport.update({
-  id: '/',
-  path: '/',
+  id: "/",
+  path: "/",
   getParentRoute: () => mainPostsTypeRoute,
-} as any)
+} as any);
 const mainPostsTypeIdRoute = mainPostsTypeIdRouteImport.update({
-  id: '/$id',
-  path: '/$id',
+  id: "/$id",
+  path: "/$id",
   getParentRoute: () => mainPostsTypeRoute,
-} as any)
+} as any);
 const EducationalWorkCaPrimroseNewsIndexRoute =
   EducationalWorkCaPrimroseNewsIndexRouteImport.update({
-    id: '/',
-    path: '/',
+    id: "/",
+    path: "/",
     getParentRoute: () => EducationalWorkCaPrimroseNewsRoute,
-  } as any)
-const EducationalWorkCaPrimroseNewsIdRoute =
-  EducationalWorkCaPrimroseNewsIdRouteImport.update({
-    id: '/$id',
-    path: '/$id',
-    getParentRoute: () => EducationalWorkCaPrimroseNewsRoute,
-  } as any)
+  } as any);
+const EducationalWorkCaPrimroseNewsIdRoute = EducationalWorkCaPrimroseNewsIdRouteImport.update({
+  id: "/$id",
+  path: "/$id",
+  getParentRoute: () => EducationalWorkCaPrimroseNewsRoute,
+} as any);
 const EducationalWorkCareerGuidanceNewsIndexRoute =
   EducationalWorkCareerGuidanceNewsIndexRouteImport.update({
-    id: '/',
-    path: '/',
+    id: "/",
+    path: "/",
     getParentRoute: () => EducationalWorkCareerGuidanceNewsRoute,
-  } as any)
+  } as any);
 const EducationalWorkCareerGuidanceNewsIdRoute =
   EducationalWorkCareerGuidanceNewsIdRouteImport.update({
-    id: '/$id',
-    path: '/$id',
+    id: "/$id",
+    path: "/$id",
     getParentRoute: () => EducationalWorkCareerGuidanceNewsRoute,
-  } as any)
+  } as any);
 const EducationalWorkFalconDzhuraNewsIndexRoute =
   EducationalWorkFalconDzhuraNewsIndexRouteImport.update({
-    id: '/',
-    path: '/',
+    id: "/",
+    path: "/",
     getParentRoute: () => EducationalWorkFalconDzhuraNewsRoute,
-  } as any)
-const EducationalWorkFalconDzhuraNewsIdRoute =
-  EducationalWorkFalconDzhuraNewsIdRouteImport.update({
-    id: '/$id',
-    path: '/$id',
-    getParentRoute: () => EducationalWorkFalconDzhuraNewsRoute,
-  } as any)
+  } as any);
+const EducationalWorkFalconDzhuraNewsIdRoute = EducationalWorkFalconDzhuraNewsIdRouteImport.update({
+  id: "/$id",
+  path: "/$id",
+  getParentRoute: () => EducationalWorkFalconDzhuraNewsRoute,
+} as any);
 const ApiGithubShaRepoShaRoute = ApiGithubShaRepoShaRouteImport.update({
-  id: '/api/github/sha/$repo/$sha',
-  path: '/api/github/sha/$repo/$sha',
+  id: "/api/github/sha/$repo/$sha",
+  path: "/api/github/sha/$repo/$sha",
   getParentRoute: () => rootRouteImport,
-} as any)
+} as any);
 
 export interface FileRoutesByFullPath {
-  '/': typeof mainIndexRoute
-  '/educational-process': typeof EducationalProcessRouteRouteWithChildren
-  '/educational-work': typeof EducationalWorkRouteRouteWithChildren
-  '/library': typeof LibraryRouteRouteWithChildren
-  '/ma-natural-math': typeof MaNaturalMathRouteRouteWithChildren
-  '/ma-primary': typeof MaPrimaryRouteRouteWithChildren
-  '/ma-social-humanitarian': typeof MaSocialHumanitarianRouteRouteWithChildren
-  '/methodical-office': typeof MethodicalOfficeRouteRouteWithChildren
-  '/occupational-safety': typeof OccupationalSafetyRouteRouteWithChildren
-  '/parent-forum': typeof ParentForumRouteRouteWithChildren
-  '/project-activity': typeof ProjectActivityRouteRoute
-  '/social-and-psychological-service': typeof SocialAndPsychologicalServiceRouteRouteWithChildren
-  '/about': typeof mainAboutRoute
-  '/album': typeof mainAlbumRouteWithChildren
-  '/budget-funds': typeof mainBudgetFundsRoute
-  '/distance-learning': typeof mainDistanceLearningRoute
-  '/energy-efficiency': typeof mainEnergyEfficiencyRoute
-  '/feedback': typeof mainFeedbackRoute
-  '/graduates': typeof mainGraduatesRoute
-  '/history': typeof mainHistoryRoute
-  '/informant-letters': typeof mainInformantLettersRoute
-  '/meetings-with-director': typeof mainMeetingsWithDirectorRoute
-  '/methodological-organizational-meetings': typeof mainMethodologicalOrganizationalMeetingsRoute
-  '/needs': typeof mainNeedsRoute
-  '/non-budget-funds': typeof mainNonBudgetFundsRoute
-  '/parent-committee': typeof mainParentCommitteeRoute
-  '/pedagogical-councils': typeof mainPedagogicalCouncilsRoute
-  '/public-info': typeof mainPublicInfoRoute
-  '/regulatory-documents': typeof mainRegulatoryDocumentsRoute
-  '/sitemap': typeof mainSitemapRoute
-  '/staff': typeof mainStaffRoute
-  '/textbooks': typeof mainTextbooksRoute
-  '/educational-process/class-distribution': typeof EducationalProcessClassDistributionRoute
-  '/educational-process/class-period': typeof EducationalProcessClassPeriodRoute
-  '/educational-process/competition-regulations': typeof EducationalProcessCompetitionRegulationsRoute
-  '/educational-process/educational-programs': typeof EducationalProcessEducationalProgramsRoute
-  '/educational-process/enrollment-transfers-graduation': typeof EducationalProcessEnrollmentTransfersGraduationRoute
-  '/educational-process/evaluation-criteria': typeof EducationalProcessEvaluationCriteriaRoute
-  '/educational-process/instructional-methodological-recommendations': typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute
-  '/educational-process/pupils-performance-monitoring': typeof EducationalProcessPupilsPerformanceMonitoringRoute
-  '/educational-process/results-of-textbook-selection': typeof EducationalProcessResultsOfTextbookSelectionRoute
-  '/educational-process/sitemap': typeof EducationalProcessSitemapRoute
-  '/educational-process/subject-weeks': typeof EducationalProcessSubjectWeeksRoute
-  '/educational-process/work-plan': typeof EducationalProcessWorkPlanRoute
-  '/educational-work/annual-summary': typeof EducationalWorkAnnualSummaryRoute
-  '/educational-work/ma-class-teachers': typeof EducationalWorkMaClassTeachersRoute
-  '/educational-work/memorandum-of-cooperation': typeof EducationalWorkMemorandumOfCooperationRoute
-  '/educational-work/parental-responsibility': typeof EducationalWorkParentalResponsibilityRoute
-  '/educational-work/plan': typeof EducationalWorkPlanRoute
-  '/educational-work/rainbow': typeof EducationalWorkRainbowRoute
-  '/educational-work/regulatory-documents': typeof EducationalWorkRegulatoryDocumentsRoute
-  '/educational-work/safety-class': typeof EducationalWorkSafetyClassRoute
-  '/educational-work/sitemap': typeof EducationalWorkSitemapRoute
-  '/educational-work/year-of-statehood-in-key-dates': typeof EducationalWorkYearOfStatehoodInKeyDatesRoute
-  '/library/annual-plan': typeof LibraryAnnualPlanRoute
-  '/library/portfolio': typeof LibraryPortfolioRoute
-  '/ma-natural-math/internet-safety': typeof MaNaturalMathInternetSafetyRoute
-  '/ma-natural-math/meeting-minutes': typeof MaNaturalMathMeetingMinutesRoute
-  '/ma-natural-math/meeting-topics': typeof MaNaturalMathMeetingTopicsRoute
-  '/ma-natural-math/members': typeof MaNaturalMathMembersRoute
-  '/ma-natural-math/work-report': typeof MaNaturalMathWorkReportRoute
-  '/ma-primary/calendar-plan': typeof MaPrimaryCalendarPlanRoute
-  '/ma-primary/meeting-minutes': typeof MaPrimaryMeetingMinutesRoute
-  '/ma-primary/meeting-topics': typeof MaPrimaryMeetingTopicsRoute
-  '/ma-primary/members': typeof MaPrimaryMembersRoute
-  '/ma-primary/work-report': typeof MaPrimaryWorkReportRoute
-  '/ma-social-humanitarian/meeting-minutes': typeof MaSocialHumanitarianMeetingMinutesRoute
-  '/ma-social-humanitarian/members': typeof MaSocialHumanitarianMembersRoute
-  '/ma-social-humanitarian/work-report': typeof MaSocialHumanitarianWorkReportRoute
-  '/methodical-office/methodical-work': typeof MethodicalOfficeMethodicalWorkRoute
-  '/methodical-office/organization-of-methodical-work': typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute
-  '/methodical-office/recommendations': typeof MethodicalOfficeRecommendationsRoute
-  '/methodical-office/teachers-methodological-achievements': typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute
-  '/occupational-safety/documentation': typeof OccupationalSafetyDocumentationRoute
-  '/occupational-safety/health-and-hygiene-standards': typeof OccupationalSafetyHealthAndHygieneStandardsRoute
-  '/occupational-safety/health-and-safety-action-plan': typeof OccupationalSafetyHealthAndSafetyActionPlanRoute
-  '/occupational-safety/procedure-for-educational-staff-and-participants-accident': typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute
-  '/occupational-safety/regulatory-documents': typeof OccupationalSafetyRegulatoryDocumentsRoute
-  '/occupational-safety/rules-of-conduct': typeof OccupationalSafetyRulesOfConductRoute
-  '/occupational-safety/safety-guide': typeof OccupationalSafetySafetyGuideRoute
-  '/occupational-safety/sanitary-regulations': typeof OccupationalSafetySanitaryRegulationsRoute
-  '/occupational-safety/shelter': typeof OccupationalSafetyShelterRoute
-  '/occupational-safety/sitemap': typeof OccupationalSafetySitemapRoute
-  '/parent-forum/50-essential-tasks-for-school-preparation': typeof ParentForum50EssentialTasksForSchoolPreparationRoute
-  '/parent-forum/about-personal-data-protection': typeof ParentForumAboutPersonalDataProtectionRoute
-  '/parent-forum/access-control': typeof ParentForumAccessControlRoute
-  '/parent-forum/access-rules': typeof ParentForumAccessRulesRoute
-  '/parent-forum/developmental-age-norms': typeof ParentForumDevelopmentalAgeNormsRoute
-  '/parent-forum/preparing-5-year-olds-for-school': typeof ParentForumPreparing5YearOldsForSchoolRoute
-  '/parent-forum/sitemap': typeof ParentForumSitemapRoute
-  '/parent-forum/tips-for-parents': typeof ParentForumTipsForParentsRoute
-  '/social-and-psychological-service/sitemap': typeof SocialAndPsychologicalServiceSitemapRoute
-  '/educational-process/': typeof EducationalProcessIndexRoute
-  '/educational-work/': typeof EducationalWorkIndexRoute
-  '/library/': typeof LibraryIndexRoute
-  '/ma-natural-math/': typeof MaNaturalMathIndexRoute
-  '/ma-primary/': typeof MaPrimaryIndexRoute
-  '/ma-social-humanitarian/': typeof MaSocialHumanitarianIndexRoute
-  '/methodical-office/': typeof MethodicalOfficeIndexRoute
-  '/occupational-safety/': typeof OccupationalSafetyIndexRoute
-  '/parent-forum/': typeof ParentForumIndexRoute
-  '/social-and-psychological-service/': typeof SocialAndPsychologicalServiceIndexRoute
-  '/achievements/pupil': typeof mainAchievementsPupilRoute
-  '/achievements/school': typeof mainAchievementsSchoolRoute
-  '/achievements/school-pride': typeof mainAchievementsSchoolPrideRoute
-  '/achievements/teacher': typeof mainAchievementsTeacherRoute
-  '/album/$id': typeof mainAlbumIdRoute
-  '/posts/$type': typeof mainPostsTypeRouteWithChildren
-  '/educational-process/gifted-pupils/scientific-research-work': typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute
-  '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
-  '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
-  '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
-  '/educational-work/ca-primrose/news': typeof EducationalWorkCaPrimroseNewsRouteWithChildren
-  '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
-  '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
-  '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
-  '/educational-work/career-guidance/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
-  '/educational-work/career-guidance/news': typeof EducationalWorkCareerGuidanceNewsRouteWithChildren
-  '/educational-work/career-guidance/student-career-guidance-card': typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
-  '/educational-work/career-guidance/useful-information': typeof EducationalWorkCareerGuidanceUsefulInformationRoute
-  '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
-  '/educational-work/falcon-dzhura/news': typeof EducationalWorkFalconDzhuraNewsRouteWithChildren
-  '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
-  '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
-  '/educational-work/falcon-dzhura/terms': typeof EducationalWorkFalconDzhuraTermsRoute
-  '/educational-work/national-and-patriotic-education/action-plans': typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute
-  '/educational-work/national-and-patriotic-education/heroes-live-forever': typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute
-  '/educational-work/national-and-patriotic-education/regulatory-documents': typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute
-  '/educational-work/national-and-patriotic-education/report': typeof EducationalWorkNationalAndPatrioticEducationReportRoute
-  '/educational-work/safe-educational-environment/bullying-prevention-and-response': typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute
-  '/educational-work/safe-educational-environment/information-digest': typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute
-  '/educational-work/safe-educational-environment/regulatory-documents': typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute
-  '/ma-primary/methodological-achievements/certificates': typeof MaPrimaryMethodologicalAchievementsCertificatesRoute
-  '/ma-primary/methodological-achievements/educational-activities': typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute
-  '/ma-primary/methodological-achievements/pupils-work': typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute
-  '/methodical-office/methodical-council/committee-members': typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute
-  '/methodical-office/methodical-council/regulatory-documents': typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute
-  '/methodical-office/methodical-council/work-plan': typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute
-  '/methodical-office/teacher-certification/indicative-professional-development-plan': typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute
-  '/methodical-office/teacher-certification/lists-of-teachers-under-certification': typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute
-  '/methodical-office/teacher-certification/long-term-plan': typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute
-  '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff': typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute
-  '/methodical-office/teacher-certification/regulatory-documents': typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute
-  '/occupational-safety/civil-protection/access-control': typeof OccupationalSafetyCivilProtectionAccessControlRoute
-  '/occupational-safety/civil-protection/access-rules': typeof OccupationalSafetyCivilProtectionAccessRulesRoute
-  '/occupational-safety/civil-protection/evacuation': typeof OccupationalSafetyCivilProtectionEvacuationRoute
-  '/occupational-safety/civil-protection/hostage-taking': typeof OccupationalSafetyCivilProtectionHostageTakingRoute
-  '/occupational-safety/civil-protection/learn-to-survive': typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute
-  '/occupational-safety/civil-protection/mine-safety': typeof OccupationalSafetyCivilProtectionMineSafetyRoute
-  '/occupational-safety/civil-protection/population-actions-during-evacuation': typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute
-  '/occupational-safety/civil-protection/regulatory-documents': typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute
-  '/occupational-safety/civil-protection/safety-abc': typeof OccupationalSafetyCivilProtectionSafetyAbcRoute
-  '/occupational-safety/civil-protection/safety-guide': typeof OccupationalSafetyCivilProtectionSafetyGuideRoute
-  '/occupational-safety/civil-protection/sesu': typeof OccupationalSafetyCivilProtectionSesuRoute
-  '/occupational-safety/covid-19/algorithm-of-actions': typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute
-  '/occupational-safety/covid-19/prevention': typeof OccupationalSafetyCovid19PreventionRoute
-  '/occupational-safety/covid-19/reminder-for-parents': typeof OccupationalSafetyCovid19ReminderForParentsRoute
-  '/occupational-safety/covid-19/reminder-for-school-staff': typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute
-  '/occupational-safety/meals/regulatory-documents': typeof OccupationalSafetyMealsRegulatoryDocumentsRoute
-  '/occupational-safety/meals/useful-tips': typeof OccupationalSafetyMealsUsefulTipsRoute
-  '/occupational-safety/medical-care/medical-examination-of-employees': typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute
-  '/occupational-safety/medical-care/tips': typeof OccupationalSafetyMedicalCareTipsRoute
-  '/occupational-safety/medical-care/vaccinations': typeof OccupationalSafetyMedicalCareVaccinationsRoute
-  '/parent-forum/admission-policy/grade-1': typeof ParentForumAdmissionPolicyGrade1Route
-  '/parent-forum/admission-policy/grade-2-9': typeof ParentForumAdmissionPolicyGrade29Route
-  '/social-and-psychological-service/practical-psychologist/annual-work-plan': typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute
-  '/social-and-psychological-service/practical-psychologist/hotline-numbers': typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute
-  '/social-and-psychological-service/practical-psychologist/regulatory-documents': typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute
-  '/social-and-psychological-service/practical-psychologist/resilience-center': typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-parents': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-pupils': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-teachers': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute
-  '/social-and-psychological-service/social-pedagogue/annual-work-plan': typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute
-  '/social-and-psychological-service/social-pedagogue/hotline-numbers': typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute
-  '/social-and-psychological-service/social-pedagogue/information-asc': typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute
-  '/social-and-psychological-service/social-pedagogue/regulatory-documents': typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute
-  '/social-and-psychological-service/social-pedagogue/safe-internet': typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-parents': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-teachers': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute
-  '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood': typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute
-  '/social-and-psychological-service/speech-therapist/annual-work-plan': typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute
-  '/social-and-psychological-service/speech-therapist/institution-assignments': typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute
-  '/social-and-psychological-service/speech-therapist/regulatory-documents': typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute
-  '/social-and-psychological-service/speech-therapist/tips-for-parents': typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute
-  '/social-and-psychological-service/speech-therapist/tips-for-pupils': typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute
-  '/album/': typeof mainAlbumIndexRoute
-  '/educational-process/gifted-pupils/': typeof EducationalProcessGiftedPupilsIndexRoute
-  '/educational-work/ca-primrose/': typeof EducationalWorkCaPrimroseIndexRoute
-  '/educational-work/career-guidance/': typeof EducationalWorkCareerGuidanceIndexRoute
-  '/educational-work/falcon-dzhura/': typeof EducationalWorkFalconDzhuraIndexRoute
-  '/educational-work/national-and-patriotic-education/': typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
-  '/educational-work/safe-educational-environment/': typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
-  '/occupational-safety/covid-19/': typeof OccupationalSafetyCovid19IndexRoute
-  '/occupational-safety/meals/': typeof OccupationalSafetyMealsIndexRoute
-  '/occupational-safety/medical-care/': typeof OccupationalSafetyMedicalCareIndexRoute
-  '/social-and-psychological-service/practical-psychologist/': typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute
-  '/social-and-psychological-service/social-pedagogue/': typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute
-  '/social-and-psychological-service/speech-therapist/': typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute
-  '/posts/$type/$id': typeof mainPostsTypeIdRoute
-  '/educational-work/ca-primrose/news/$id': typeof EducationalWorkCaPrimroseNewsIdRoute
-  '/educational-work/career-guidance/news/$id': typeof EducationalWorkCareerGuidanceNewsIdRoute
-  '/educational-work/falcon-dzhura/news/$id': typeof EducationalWorkFalconDzhuraNewsIdRoute
-  '/posts/$type/': typeof mainPostsTypeIndexRoute
-  '/educational-work/ca-primrose/news/': typeof EducationalWorkCaPrimroseNewsIndexRoute
-  '/educational-work/career-guidance/news/': typeof EducationalWorkCareerGuidanceNewsIndexRoute
-  '/educational-work/falcon-dzhura/news/': typeof EducationalWorkFalconDzhuraNewsIndexRoute
-  '/api/github/sha/$repo/$sha': typeof ApiGithubShaRepoShaRoute
+  "/": typeof mainIndexRoute;
+  "/educational-process": typeof EducationalProcessRouteRouteWithChildren;
+  "/educational-work": typeof EducationalWorkRouteRouteWithChildren;
+  "/library": typeof LibraryRouteRouteWithChildren;
+  "/ma-natural-math": typeof MaNaturalMathRouteRouteWithChildren;
+  "/ma-primary": typeof MaPrimaryRouteRouteWithChildren;
+  "/ma-social-humanitarian": typeof MaSocialHumanitarianRouteRouteWithChildren;
+  "/methodical-office": typeof MethodicalOfficeRouteRouteWithChildren;
+  "/occupational-safety": typeof OccupationalSafetyRouteRouteWithChildren;
+  "/parent-forum": typeof ParentForumRouteRouteWithChildren;
+  "/project-activity": typeof ProjectActivityRouteRoute;
+  "/social-and-psychological-service": typeof SocialAndPsychologicalServiceRouteRouteWithChildren;
+  "/about": typeof mainAboutRoute;
+  "/album": typeof mainAlbumRouteWithChildren;
+  "/budget-funds": typeof mainBudgetFundsRoute;
+  "/distance-learning": typeof mainDistanceLearningRoute;
+  "/energy-efficiency": typeof mainEnergyEfficiencyRoute;
+  "/feedback": typeof mainFeedbackRoute;
+  "/graduates": typeof mainGraduatesRoute;
+  "/history": typeof mainHistoryRoute;
+  "/informant-letters": typeof mainInformantLettersRoute;
+  "/meetings-with-director": typeof mainMeetingsWithDirectorRoute;
+  "/methodological-organizational-meetings": typeof mainMethodologicalOrganizationalMeetingsRoute;
+  "/needs": typeof mainNeedsRoute;
+  "/non-budget-funds": typeof mainNonBudgetFundsRoute;
+  "/parent-committee": typeof mainParentCommitteeRoute;
+  "/pedagogical-councils": typeof mainPedagogicalCouncilsRoute;
+  "/public-info": typeof mainPublicInfoRoute;
+  "/regulatory-documents": typeof mainRegulatoryDocumentsRoute;
+  "/sitemap": typeof mainSitemapRoute;
+  "/staff": typeof mainStaffRoute;
+  "/textbooks": typeof mainTextbooksRoute;
+  "/educational-process/class-distribution": typeof EducationalProcessClassDistributionRoute;
+  "/educational-process/class-period": typeof EducationalProcessClassPeriodRoute;
+  "/educational-process/competition-regulations": typeof EducationalProcessCompetitionRegulationsRoute;
+  "/educational-process/educational-programs": typeof EducationalProcessEducationalProgramsRoute;
+  "/educational-process/enrollment-transfers-graduation": typeof EducationalProcessEnrollmentTransfersGraduationRoute;
+  "/educational-process/evaluation-criteria": typeof EducationalProcessEvaluationCriteriaRoute;
+  "/educational-process/instructional-methodological-recommendations": typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute;
+  "/educational-process/pupils-performance-monitoring": typeof EducationalProcessPupilsPerformanceMonitoringRoute;
+  "/educational-process/results-of-textbook-selection": typeof EducationalProcessResultsOfTextbookSelectionRoute;
+  "/educational-process/sitemap": typeof EducationalProcessSitemapRoute;
+  "/educational-process/subject-weeks": typeof EducationalProcessSubjectWeeksRoute;
+  "/educational-process/work-plan": typeof EducationalProcessWorkPlanRoute;
+  "/educational-work/annual-summary": typeof EducationalWorkAnnualSummaryRoute;
+  "/educational-work/ma-class-teachers": typeof EducationalWorkMaClassTeachersRoute;
+  "/educational-work/memorandum-of-cooperation": typeof EducationalWorkMemorandumOfCooperationRoute;
+  "/educational-work/parental-responsibility": typeof EducationalWorkParentalResponsibilityRoute;
+  "/educational-work/plan": typeof EducationalWorkPlanRoute;
+  "/educational-work/rainbow": typeof EducationalWorkRainbowRoute;
+  "/educational-work/regulatory-documents": typeof EducationalWorkRegulatoryDocumentsRoute;
+  "/educational-work/safety-class": typeof EducationalWorkSafetyClassRoute;
+  "/educational-work/sitemap": typeof EducationalWorkSitemapRoute;
+  "/educational-work/year-of-statehood-in-key-dates": typeof EducationalWorkYearOfStatehoodInKeyDatesRoute;
+  "/library/annual-plan": typeof LibraryAnnualPlanRoute;
+  "/library/portfolio": typeof LibraryPortfolioRoute;
+  "/ma-natural-math/internet-safety": typeof MaNaturalMathInternetSafetyRoute;
+  "/ma-natural-math/meeting-minutes": typeof MaNaturalMathMeetingMinutesRoute;
+  "/ma-natural-math/meeting-topics": typeof MaNaturalMathMeetingTopicsRoute;
+  "/ma-natural-math/members": typeof MaNaturalMathMembersRoute;
+  "/ma-natural-math/work-report": typeof MaNaturalMathWorkReportRoute;
+  "/ma-primary/calendar-plan": typeof MaPrimaryCalendarPlanRoute;
+  "/ma-primary/meeting-minutes": typeof MaPrimaryMeetingMinutesRoute;
+  "/ma-primary/meeting-topics": typeof MaPrimaryMeetingTopicsRoute;
+  "/ma-primary/members": typeof MaPrimaryMembersRoute;
+  "/ma-primary/work-report": typeof MaPrimaryWorkReportRoute;
+  "/ma-social-humanitarian/meeting-minutes": typeof MaSocialHumanitarianMeetingMinutesRoute;
+  "/ma-social-humanitarian/members": typeof MaSocialHumanitarianMembersRoute;
+  "/ma-social-humanitarian/work-report": typeof MaSocialHumanitarianWorkReportRoute;
+  "/methodical-office/methodical-work": typeof MethodicalOfficeMethodicalWorkRoute;
+  "/methodical-office/organization-of-methodical-work": typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute;
+  "/methodical-office/recommendations": typeof MethodicalOfficeRecommendationsRoute;
+  "/methodical-office/teachers-methodological-achievements": typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute;
+  "/occupational-safety/documentation": typeof OccupationalSafetyDocumentationRoute;
+  "/occupational-safety/health-and-hygiene-standards": typeof OccupationalSafetyHealthAndHygieneStandardsRoute;
+  "/occupational-safety/health-and-safety-action-plan": typeof OccupationalSafetyHealthAndSafetyActionPlanRoute;
+  "/occupational-safety/procedure-for-educational-staff-and-participants-accident": typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute;
+  "/occupational-safety/regulatory-documents": typeof OccupationalSafetyRegulatoryDocumentsRoute;
+  "/occupational-safety/rules-of-conduct": typeof OccupationalSafetyRulesOfConductRoute;
+  "/occupational-safety/safety-guide": typeof OccupationalSafetySafetyGuideRoute;
+  "/occupational-safety/sanitary-regulations": typeof OccupationalSafetySanitaryRegulationsRoute;
+  "/occupational-safety/shelter": typeof OccupationalSafetyShelterRoute;
+  "/occupational-safety/sitemap": typeof OccupationalSafetySitemapRoute;
+  "/parent-forum/50-essential-tasks-for-school-preparation": typeof ParentForum50EssentialTasksForSchoolPreparationRoute;
+  "/parent-forum/about-personal-data-protection": typeof ParentForumAboutPersonalDataProtectionRoute;
+  "/parent-forum/access-control": typeof ParentForumAccessControlRoute;
+  "/parent-forum/access-rules": typeof ParentForumAccessRulesRoute;
+  "/parent-forum/developmental-age-norms": typeof ParentForumDevelopmentalAgeNormsRoute;
+  "/parent-forum/preparing-5-year-olds-for-school": typeof ParentForumPreparing5YearOldsForSchoolRoute;
+  "/parent-forum/sitemap": typeof ParentForumSitemapRoute;
+  "/parent-forum/tips-for-parents": typeof ParentForumTipsForParentsRoute;
+  "/social-and-psychological-service/sitemap": typeof SocialAndPsychologicalServiceSitemapRoute;
+  "/educational-process/": typeof EducationalProcessIndexRoute;
+  "/educational-work/": typeof EducationalWorkIndexRoute;
+  "/library/": typeof LibraryIndexRoute;
+  "/ma-natural-math/": typeof MaNaturalMathIndexRoute;
+  "/ma-primary/": typeof MaPrimaryIndexRoute;
+  "/ma-social-humanitarian/": typeof MaSocialHumanitarianIndexRoute;
+  "/methodical-office/": typeof MethodicalOfficeIndexRoute;
+  "/occupational-safety/": typeof OccupationalSafetyIndexRoute;
+  "/parent-forum/": typeof ParentForumIndexRoute;
+  "/social-and-psychological-service/": typeof SocialAndPsychologicalServiceIndexRoute;
+  "/achievements/pupil": typeof mainAchievementsPupilRoute;
+  "/achievements/school": typeof mainAchievementsSchoolRoute;
+  "/achievements/school-pride": typeof mainAchievementsSchoolPrideRoute;
+  "/achievements/teacher": typeof mainAchievementsTeacherRoute;
+  "/album/$id": typeof mainAlbumIdRoute;
+  "/posts/$type": typeof mainPostsTypeRouteWithChildren;
+  "/educational-process/gifted-pupils/scientific-research-work": typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute;
+  "/educational-work/ca-primrose/charter": typeof EducationalWorkCaPrimroseCharterRoute;
+  "/educational-work/ca-primrose/conditions-for-effectiveness": typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute;
+  "/educational-work/ca-primrose/directions": typeof EducationalWorkCaPrimroseDirectionsRoute;
+  "/educational-work/ca-primrose/news": typeof EducationalWorkCaPrimroseNewsRouteWithChildren;
+  "/educational-work/ca-primrose/presentations": typeof EducationalWorkCaPrimrosePresentationsRoute;
+  "/educational-work/ca-primrose/rules": typeof EducationalWorkCaPrimroseRulesRoute;
+  "/educational-work/ca-primrose/structure": typeof EducationalWorkCaPrimroseStructureRoute;
+  "/educational-work/career-guidance/new-challenges-and-prospects": typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute;
+  "/educational-work/career-guidance/news": typeof EducationalWorkCareerGuidanceNewsRouteWithChildren;
+  "/educational-work/career-guidance/student-career-guidance-card": typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute;
+  "/educational-work/career-guidance/useful-information": typeof EducationalWorkCareerGuidanceUsefulInformationRoute;
+  "/educational-work/falcon-dzhura/guidelines": typeof EducationalWorkFalconDzhuraGuidelinesRoute;
+  "/educational-work/falcon-dzhura/news": typeof EducationalWorkFalconDzhuraNewsRouteWithChildren;
+  "/educational-work/falcon-dzhura/patrols": typeof EducationalWorkFalconDzhuraPatrolsRoute;
+  "/educational-work/falcon-dzhura/regulation": typeof EducationalWorkFalconDzhuraRegulationRoute;
+  "/educational-work/falcon-dzhura/terms": typeof EducationalWorkFalconDzhuraTermsRoute;
+  "/educational-work/national-and-patriotic-education/action-plans": typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute;
+  "/educational-work/national-and-patriotic-education/heroes-live-forever": typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute;
+  "/educational-work/national-and-patriotic-education/regulatory-documents": typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute;
+  "/educational-work/national-and-patriotic-education/report": typeof EducationalWorkNationalAndPatrioticEducationReportRoute;
+  "/educational-work/safe-educational-environment/bullying-prevention-and-response": typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute;
+  "/educational-work/safe-educational-environment/information-digest": typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute;
+  "/educational-work/safe-educational-environment/regulatory-documents": typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute;
+  "/ma-primary/methodological-achievements/certificates": typeof MaPrimaryMethodologicalAchievementsCertificatesRoute;
+  "/ma-primary/methodological-achievements/educational-activities": typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute;
+  "/ma-primary/methodological-achievements/pupils-work": typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute;
+  "/methodical-office/methodical-council/committee-members": typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute;
+  "/methodical-office/methodical-council/regulatory-documents": typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute;
+  "/methodical-office/methodical-council/work-plan": typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute;
+  "/methodical-office/teacher-certification/indicative-professional-development-plan": typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute;
+  "/methodical-office/teacher-certification/lists-of-teachers-under-certification": typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute;
+  "/methodical-office/teacher-certification/long-term-plan": typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute;
+  "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff": typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute;
+  "/methodical-office/teacher-certification/regulatory-documents": typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute;
+  "/occupational-safety/civil-protection/access-control": typeof OccupationalSafetyCivilProtectionAccessControlRoute;
+  "/occupational-safety/civil-protection/access-rules": typeof OccupationalSafetyCivilProtectionAccessRulesRoute;
+  "/occupational-safety/civil-protection/evacuation": typeof OccupationalSafetyCivilProtectionEvacuationRoute;
+  "/occupational-safety/civil-protection/hostage-taking": typeof OccupationalSafetyCivilProtectionHostageTakingRoute;
+  "/occupational-safety/civil-protection/learn-to-survive": typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute;
+  "/occupational-safety/civil-protection/mine-safety": typeof OccupationalSafetyCivilProtectionMineSafetyRoute;
+  "/occupational-safety/civil-protection/population-actions-during-evacuation": typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute;
+  "/occupational-safety/civil-protection/regulatory-documents": typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute;
+  "/occupational-safety/civil-protection/safety-abc": typeof OccupationalSafetyCivilProtectionSafetyAbcRoute;
+  "/occupational-safety/civil-protection/safety-guide": typeof OccupationalSafetyCivilProtectionSafetyGuideRoute;
+  "/occupational-safety/civil-protection/sesu": typeof OccupationalSafetyCivilProtectionSesuRoute;
+  "/occupational-safety/covid-19/algorithm-of-actions": typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute;
+  "/occupational-safety/covid-19/prevention": typeof OccupationalSafetyCovid19PreventionRoute;
+  "/occupational-safety/covid-19/reminder-for-parents": typeof OccupationalSafetyCovid19ReminderForParentsRoute;
+  "/occupational-safety/covid-19/reminder-for-school-staff": typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute;
+  "/occupational-safety/meals/regulatory-documents": typeof OccupationalSafetyMealsRegulatoryDocumentsRoute;
+  "/occupational-safety/meals/useful-tips": typeof OccupationalSafetyMealsUsefulTipsRoute;
+  "/occupational-safety/medical-care/medical-examination-of-employees": typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute;
+  "/occupational-safety/medical-care/tips": typeof OccupationalSafetyMedicalCareTipsRoute;
+  "/occupational-safety/medical-care/vaccinations": typeof OccupationalSafetyMedicalCareVaccinationsRoute;
+  "/parent-forum/admission-policy/grade-1": typeof ParentForumAdmissionPolicyGrade1Route;
+  "/parent-forum/admission-policy/grade-2-9": typeof ParentForumAdmissionPolicyGrade29Route;
+  "/social-and-psychological-service/practical-psychologist/annual-work-plan": typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute;
+  "/social-and-psychological-service/practical-psychologist/hotline-numbers": typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute;
+  "/social-and-psychological-service/practical-psychologist/regulatory-documents": typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/practical-psychologist/resilience-center": typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-parents": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-pupils": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-teachers": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute;
+  "/social-and-psychological-service/social-pedagogue/annual-work-plan": typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute;
+  "/social-and-psychological-service/social-pedagogue/hotline-numbers": typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute;
+  "/social-and-psychological-service/social-pedagogue/information-asc": typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute;
+  "/social-and-psychological-service/social-pedagogue/regulatory-documents": typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/social-pedagogue/safe-internet": typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-parents": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-teachers": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute;
+  "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood": typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute;
+  "/social-and-psychological-service/speech-therapist/annual-work-plan": typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute;
+  "/social-and-psychological-service/speech-therapist/institution-assignments": typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute;
+  "/social-and-psychological-service/speech-therapist/regulatory-documents": typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/speech-therapist/tips-for-parents": typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute;
+  "/social-and-psychological-service/speech-therapist/tips-for-pupils": typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute;
+  "/album/": typeof mainAlbumIndexRoute;
+  "/educational-process/gifted-pupils/": typeof EducationalProcessGiftedPupilsIndexRoute;
+  "/educational-work/ca-primrose/": typeof EducationalWorkCaPrimroseIndexRoute;
+  "/educational-work/career-guidance/": typeof EducationalWorkCareerGuidanceIndexRoute;
+  "/educational-work/falcon-dzhura/": typeof EducationalWorkFalconDzhuraIndexRoute;
+  "/educational-work/national-and-patriotic-education/": typeof EducationalWorkNationalAndPatrioticEducationIndexRoute;
+  "/educational-work/safe-educational-environment/": typeof EducationalWorkSafeEducationalEnvironmentIndexRoute;
+  "/occupational-safety/covid-19/": typeof OccupationalSafetyCovid19IndexRoute;
+  "/occupational-safety/meals/": typeof OccupationalSafetyMealsIndexRoute;
+  "/occupational-safety/medical-care/": typeof OccupationalSafetyMedicalCareIndexRoute;
+  "/social-and-psychological-service/practical-psychologist/": typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute;
+  "/social-and-psychological-service/social-pedagogue/": typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute;
+  "/social-and-psychological-service/speech-therapist/": typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute;
+  "/posts/$type/$id": typeof mainPostsTypeIdRoute;
+  "/educational-work/ca-primrose/news/$id": typeof EducationalWorkCaPrimroseNewsIdRoute;
+  "/educational-work/career-guidance/news/$id": typeof EducationalWorkCareerGuidanceNewsIdRoute;
+  "/educational-work/falcon-dzhura/news/$id": typeof EducationalWorkFalconDzhuraNewsIdRoute;
+  "/posts/$type/": typeof mainPostsTypeIndexRoute;
+  "/educational-work/ca-primrose/news/": typeof EducationalWorkCaPrimroseNewsIndexRoute;
+  "/educational-work/career-guidance/news/": typeof EducationalWorkCareerGuidanceNewsIndexRoute;
+  "/educational-work/falcon-dzhura/news/": typeof EducationalWorkFalconDzhuraNewsIndexRoute;
+  "/api/github/sha/$repo/$sha": typeof ApiGithubShaRepoShaRoute;
 }
 export interface FileRoutesByTo {
-  '/project-activity': typeof ProjectActivityRouteRoute
-  '/about': typeof mainAboutRoute
-  '/budget-funds': typeof mainBudgetFundsRoute
-  '/distance-learning': typeof mainDistanceLearningRoute
-  '/energy-efficiency': typeof mainEnergyEfficiencyRoute
-  '/feedback': typeof mainFeedbackRoute
-  '/graduates': typeof mainGraduatesRoute
-  '/history': typeof mainHistoryRoute
-  '/informant-letters': typeof mainInformantLettersRoute
-  '/meetings-with-director': typeof mainMeetingsWithDirectorRoute
-  '/methodological-organizational-meetings': typeof mainMethodologicalOrganizationalMeetingsRoute
-  '/needs': typeof mainNeedsRoute
-  '/non-budget-funds': typeof mainNonBudgetFundsRoute
-  '/parent-committee': typeof mainParentCommitteeRoute
-  '/pedagogical-councils': typeof mainPedagogicalCouncilsRoute
-  '/public-info': typeof mainPublicInfoRoute
-  '/regulatory-documents': typeof mainRegulatoryDocumentsRoute
-  '/sitemap': typeof mainSitemapRoute
-  '/staff': typeof mainStaffRoute
-  '/textbooks': typeof mainTextbooksRoute
-  '/educational-process/class-distribution': typeof EducationalProcessClassDistributionRoute
-  '/educational-process/class-period': typeof EducationalProcessClassPeriodRoute
-  '/educational-process/competition-regulations': typeof EducationalProcessCompetitionRegulationsRoute
-  '/educational-process/educational-programs': typeof EducationalProcessEducationalProgramsRoute
-  '/educational-process/enrollment-transfers-graduation': typeof EducationalProcessEnrollmentTransfersGraduationRoute
-  '/educational-process/evaluation-criteria': typeof EducationalProcessEvaluationCriteriaRoute
-  '/educational-process/instructional-methodological-recommendations': typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute
-  '/educational-process/pupils-performance-monitoring': typeof EducationalProcessPupilsPerformanceMonitoringRoute
-  '/educational-process/results-of-textbook-selection': typeof EducationalProcessResultsOfTextbookSelectionRoute
-  '/educational-process/sitemap': typeof EducationalProcessSitemapRoute
-  '/educational-process/subject-weeks': typeof EducationalProcessSubjectWeeksRoute
-  '/educational-process/work-plan': typeof EducationalProcessWorkPlanRoute
-  '/educational-work/annual-summary': typeof EducationalWorkAnnualSummaryRoute
-  '/educational-work/ma-class-teachers': typeof EducationalWorkMaClassTeachersRoute
-  '/educational-work/memorandum-of-cooperation': typeof EducationalWorkMemorandumOfCooperationRoute
-  '/educational-work/parental-responsibility': typeof EducationalWorkParentalResponsibilityRoute
-  '/educational-work/plan': typeof EducationalWorkPlanRoute
-  '/educational-work/rainbow': typeof EducationalWorkRainbowRoute
-  '/educational-work/regulatory-documents': typeof EducationalWorkRegulatoryDocumentsRoute
-  '/educational-work/safety-class': typeof EducationalWorkSafetyClassRoute
-  '/educational-work/sitemap': typeof EducationalWorkSitemapRoute
-  '/educational-work/year-of-statehood-in-key-dates': typeof EducationalWorkYearOfStatehoodInKeyDatesRoute
-  '/library/annual-plan': typeof LibraryAnnualPlanRoute
-  '/library/portfolio': typeof LibraryPortfolioRoute
-  '/ma-natural-math/internet-safety': typeof MaNaturalMathInternetSafetyRoute
-  '/ma-natural-math/meeting-minutes': typeof MaNaturalMathMeetingMinutesRoute
-  '/ma-natural-math/meeting-topics': typeof MaNaturalMathMeetingTopicsRoute
-  '/ma-natural-math/members': typeof MaNaturalMathMembersRoute
-  '/ma-natural-math/work-report': typeof MaNaturalMathWorkReportRoute
-  '/ma-primary/calendar-plan': typeof MaPrimaryCalendarPlanRoute
-  '/ma-primary/meeting-minutes': typeof MaPrimaryMeetingMinutesRoute
-  '/ma-primary/meeting-topics': typeof MaPrimaryMeetingTopicsRoute
-  '/ma-primary/members': typeof MaPrimaryMembersRoute
-  '/ma-primary/work-report': typeof MaPrimaryWorkReportRoute
-  '/ma-social-humanitarian/meeting-minutes': typeof MaSocialHumanitarianMeetingMinutesRoute
-  '/ma-social-humanitarian/members': typeof MaSocialHumanitarianMembersRoute
-  '/ma-social-humanitarian/work-report': typeof MaSocialHumanitarianWorkReportRoute
-  '/methodical-office/methodical-work': typeof MethodicalOfficeMethodicalWorkRoute
-  '/methodical-office/organization-of-methodical-work': typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute
-  '/methodical-office/recommendations': typeof MethodicalOfficeRecommendationsRoute
-  '/methodical-office/teachers-methodological-achievements': typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute
-  '/occupational-safety/documentation': typeof OccupationalSafetyDocumentationRoute
-  '/occupational-safety/health-and-hygiene-standards': typeof OccupationalSafetyHealthAndHygieneStandardsRoute
-  '/occupational-safety/health-and-safety-action-plan': typeof OccupationalSafetyHealthAndSafetyActionPlanRoute
-  '/occupational-safety/procedure-for-educational-staff-and-participants-accident': typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute
-  '/occupational-safety/regulatory-documents': typeof OccupationalSafetyRegulatoryDocumentsRoute
-  '/occupational-safety/rules-of-conduct': typeof OccupationalSafetyRulesOfConductRoute
-  '/occupational-safety/safety-guide': typeof OccupationalSafetySafetyGuideRoute
-  '/occupational-safety/sanitary-regulations': typeof OccupationalSafetySanitaryRegulationsRoute
-  '/occupational-safety/shelter': typeof OccupationalSafetyShelterRoute
-  '/occupational-safety/sitemap': typeof OccupationalSafetySitemapRoute
-  '/parent-forum/50-essential-tasks-for-school-preparation': typeof ParentForum50EssentialTasksForSchoolPreparationRoute
-  '/parent-forum/about-personal-data-protection': typeof ParentForumAboutPersonalDataProtectionRoute
-  '/parent-forum/access-control': typeof ParentForumAccessControlRoute
-  '/parent-forum/access-rules': typeof ParentForumAccessRulesRoute
-  '/parent-forum/developmental-age-norms': typeof ParentForumDevelopmentalAgeNormsRoute
-  '/parent-forum/preparing-5-year-olds-for-school': typeof ParentForumPreparing5YearOldsForSchoolRoute
-  '/parent-forum/sitemap': typeof ParentForumSitemapRoute
-  '/parent-forum/tips-for-parents': typeof ParentForumTipsForParentsRoute
-  '/social-and-psychological-service/sitemap': typeof SocialAndPsychologicalServiceSitemapRoute
-  '/': typeof mainIndexRoute
-  '/educational-process': typeof EducationalProcessIndexRoute
-  '/educational-work': typeof EducationalWorkIndexRoute
-  '/library': typeof LibraryIndexRoute
-  '/ma-natural-math': typeof MaNaturalMathIndexRoute
-  '/ma-primary': typeof MaPrimaryIndexRoute
-  '/ma-social-humanitarian': typeof MaSocialHumanitarianIndexRoute
-  '/methodical-office': typeof MethodicalOfficeIndexRoute
-  '/occupational-safety': typeof OccupationalSafetyIndexRoute
-  '/parent-forum': typeof ParentForumIndexRoute
-  '/social-and-psychological-service': typeof SocialAndPsychologicalServiceIndexRoute
-  '/achievements/pupil': typeof mainAchievementsPupilRoute
-  '/achievements/school': typeof mainAchievementsSchoolRoute
-  '/achievements/school-pride': typeof mainAchievementsSchoolPrideRoute
-  '/achievements/teacher': typeof mainAchievementsTeacherRoute
-  '/album/$id': typeof mainAlbumIdRoute
-  '/educational-process/gifted-pupils/scientific-research-work': typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute
-  '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
-  '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
-  '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
-  '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
-  '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
-  '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
-  '/educational-work/career-guidance/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
-  '/educational-work/career-guidance/student-career-guidance-card': typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
-  '/educational-work/career-guidance/useful-information': typeof EducationalWorkCareerGuidanceUsefulInformationRoute
-  '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
-  '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
-  '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
-  '/educational-work/falcon-dzhura/terms': typeof EducationalWorkFalconDzhuraTermsRoute
-  '/educational-work/national-and-patriotic-education/action-plans': typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute
-  '/educational-work/national-and-patriotic-education/heroes-live-forever': typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute
-  '/educational-work/national-and-patriotic-education/regulatory-documents': typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute
-  '/educational-work/national-and-patriotic-education/report': typeof EducationalWorkNationalAndPatrioticEducationReportRoute
-  '/educational-work/safe-educational-environment/bullying-prevention-and-response': typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute
-  '/educational-work/safe-educational-environment/information-digest': typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute
-  '/educational-work/safe-educational-environment/regulatory-documents': typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute
-  '/ma-primary/methodological-achievements/certificates': typeof MaPrimaryMethodologicalAchievementsCertificatesRoute
-  '/ma-primary/methodological-achievements/educational-activities': typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute
-  '/ma-primary/methodological-achievements/pupils-work': typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute
-  '/methodical-office/methodical-council/committee-members': typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute
-  '/methodical-office/methodical-council/regulatory-documents': typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute
-  '/methodical-office/methodical-council/work-plan': typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute
-  '/methodical-office/teacher-certification/indicative-professional-development-plan': typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute
-  '/methodical-office/teacher-certification/lists-of-teachers-under-certification': typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute
-  '/methodical-office/teacher-certification/long-term-plan': typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute
-  '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff': typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute
-  '/methodical-office/teacher-certification/regulatory-documents': typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute
-  '/occupational-safety/civil-protection/access-control': typeof OccupationalSafetyCivilProtectionAccessControlRoute
-  '/occupational-safety/civil-protection/access-rules': typeof OccupationalSafetyCivilProtectionAccessRulesRoute
-  '/occupational-safety/civil-protection/evacuation': typeof OccupationalSafetyCivilProtectionEvacuationRoute
-  '/occupational-safety/civil-protection/hostage-taking': typeof OccupationalSafetyCivilProtectionHostageTakingRoute
-  '/occupational-safety/civil-protection/learn-to-survive': typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute
-  '/occupational-safety/civil-protection/mine-safety': typeof OccupationalSafetyCivilProtectionMineSafetyRoute
-  '/occupational-safety/civil-protection/population-actions-during-evacuation': typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute
-  '/occupational-safety/civil-protection/regulatory-documents': typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute
-  '/occupational-safety/civil-protection/safety-abc': typeof OccupationalSafetyCivilProtectionSafetyAbcRoute
-  '/occupational-safety/civil-protection/safety-guide': typeof OccupationalSafetyCivilProtectionSafetyGuideRoute
-  '/occupational-safety/civil-protection/sesu': typeof OccupationalSafetyCivilProtectionSesuRoute
-  '/occupational-safety/covid-19/algorithm-of-actions': typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute
-  '/occupational-safety/covid-19/prevention': typeof OccupationalSafetyCovid19PreventionRoute
-  '/occupational-safety/covid-19/reminder-for-parents': typeof OccupationalSafetyCovid19ReminderForParentsRoute
-  '/occupational-safety/covid-19/reminder-for-school-staff': typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute
-  '/occupational-safety/meals/regulatory-documents': typeof OccupationalSafetyMealsRegulatoryDocumentsRoute
-  '/occupational-safety/meals/useful-tips': typeof OccupationalSafetyMealsUsefulTipsRoute
-  '/occupational-safety/medical-care/medical-examination-of-employees': typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute
-  '/occupational-safety/medical-care/tips': typeof OccupationalSafetyMedicalCareTipsRoute
-  '/occupational-safety/medical-care/vaccinations': typeof OccupationalSafetyMedicalCareVaccinationsRoute
-  '/parent-forum/admission-policy/grade-1': typeof ParentForumAdmissionPolicyGrade1Route
-  '/parent-forum/admission-policy/grade-2-9': typeof ParentForumAdmissionPolicyGrade29Route
-  '/social-and-psychological-service/practical-psychologist/annual-work-plan': typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute
-  '/social-and-psychological-service/practical-psychologist/hotline-numbers': typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute
-  '/social-and-psychological-service/practical-psychologist/regulatory-documents': typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute
-  '/social-and-psychological-service/practical-psychologist/resilience-center': typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-parents': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-pupils': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-teachers': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute
-  '/social-and-psychological-service/social-pedagogue/annual-work-plan': typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute
-  '/social-and-psychological-service/social-pedagogue/hotline-numbers': typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute
-  '/social-and-psychological-service/social-pedagogue/information-asc': typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute
-  '/social-and-psychological-service/social-pedagogue/regulatory-documents': typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute
-  '/social-and-psychological-service/social-pedagogue/safe-internet': typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-parents': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-teachers': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute
-  '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood': typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute
-  '/social-and-psychological-service/speech-therapist/annual-work-plan': typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute
-  '/social-and-psychological-service/speech-therapist/institution-assignments': typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute
-  '/social-and-psychological-service/speech-therapist/regulatory-documents': typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute
-  '/social-and-psychological-service/speech-therapist/tips-for-parents': typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute
-  '/social-and-psychological-service/speech-therapist/tips-for-pupils': typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute
-  '/album': typeof mainAlbumIndexRoute
-  '/educational-process/gifted-pupils': typeof EducationalProcessGiftedPupilsIndexRoute
-  '/educational-work/ca-primrose': typeof EducationalWorkCaPrimroseIndexRoute
-  '/educational-work/career-guidance': typeof EducationalWorkCareerGuidanceIndexRoute
-  '/educational-work/falcon-dzhura': typeof EducationalWorkFalconDzhuraIndexRoute
-  '/educational-work/national-and-patriotic-education': typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
-  '/educational-work/safe-educational-environment': typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
-  '/occupational-safety/covid-19': typeof OccupationalSafetyCovid19IndexRoute
-  '/occupational-safety/meals': typeof OccupationalSafetyMealsIndexRoute
-  '/occupational-safety/medical-care': typeof OccupationalSafetyMedicalCareIndexRoute
-  '/social-and-psychological-service/practical-psychologist': typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute
-  '/social-and-psychological-service/social-pedagogue': typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute
-  '/social-and-psychological-service/speech-therapist': typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute
-  '/posts/$type/$id': typeof mainPostsTypeIdRoute
-  '/educational-work/ca-primrose/news/$id': typeof EducationalWorkCaPrimroseNewsIdRoute
-  '/educational-work/career-guidance/news/$id': typeof EducationalWorkCareerGuidanceNewsIdRoute
-  '/educational-work/falcon-dzhura/news/$id': typeof EducationalWorkFalconDzhuraNewsIdRoute
-  '/posts/$type': typeof mainPostsTypeIndexRoute
-  '/educational-work/ca-primrose/news': typeof EducationalWorkCaPrimroseNewsIndexRoute
-  '/educational-work/career-guidance/news': typeof EducationalWorkCareerGuidanceNewsIndexRoute
-  '/educational-work/falcon-dzhura/news': typeof EducationalWorkFalconDzhuraNewsIndexRoute
-  '/api/github/sha/$repo/$sha': typeof ApiGithubShaRepoShaRoute
+  "/project-activity": typeof ProjectActivityRouteRoute;
+  "/about": typeof mainAboutRoute;
+  "/budget-funds": typeof mainBudgetFundsRoute;
+  "/distance-learning": typeof mainDistanceLearningRoute;
+  "/energy-efficiency": typeof mainEnergyEfficiencyRoute;
+  "/feedback": typeof mainFeedbackRoute;
+  "/graduates": typeof mainGraduatesRoute;
+  "/history": typeof mainHistoryRoute;
+  "/informant-letters": typeof mainInformantLettersRoute;
+  "/meetings-with-director": typeof mainMeetingsWithDirectorRoute;
+  "/methodological-organizational-meetings": typeof mainMethodologicalOrganizationalMeetingsRoute;
+  "/needs": typeof mainNeedsRoute;
+  "/non-budget-funds": typeof mainNonBudgetFundsRoute;
+  "/parent-committee": typeof mainParentCommitteeRoute;
+  "/pedagogical-councils": typeof mainPedagogicalCouncilsRoute;
+  "/public-info": typeof mainPublicInfoRoute;
+  "/regulatory-documents": typeof mainRegulatoryDocumentsRoute;
+  "/sitemap": typeof mainSitemapRoute;
+  "/staff": typeof mainStaffRoute;
+  "/textbooks": typeof mainTextbooksRoute;
+  "/educational-process/class-distribution": typeof EducationalProcessClassDistributionRoute;
+  "/educational-process/class-period": typeof EducationalProcessClassPeriodRoute;
+  "/educational-process/competition-regulations": typeof EducationalProcessCompetitionRegulationsRoute;
+  "/educational-process/educational-programs": typeof EducationalProcessEducationalProgramsRoute;
+  "/educational-process/enrollment-transfers-graduation": typeof EducationalProcessEnrollmentTransfersGraduationRoute;
+  "/educational-process/evaluation-criteria": typeof EducationalProcessEvaluationCriteriaRoute;
+  "/educational-process/instructional-methodological-recommendations": typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute;
+  "/educational-process/pupils-performance-monitoring": typeof EducationalProcessPupilsPerformanceMonitoringRoute;
+  "/educational-process/results-of-textbook-selection": typeof EducationalProcessResultsOfTextbookSelectionRoute;
+  "/educational-process/sitemap": typeof EducationalProcessSitemapRoute;
+  "/educational-process/subject-weeks": typeof EducationalProcessSubjectWeeksRoute;
+  "/educational-process/work-plan": typeof EducationalProcessWorkPlanRoute;
+  "/educational-work/annual-summary": typeof EducationalWorkAnnualSummaryRoute;
+  "/educational-work/ma-class-teachers": typeof EducationalWorkMaClassTeachersRoute;
+  "/educational-work/memorandum-of-cooperation": typeof EducationalWorkMemorandumOfCooperationRoute;
+  "/educational-work/parental-responsibility": typeof EducationalWorkParentalResponsibilityRoute;
+  "/educational-work/plan": typeof EducationalWorkPlanRoute;
+  "/educational-work/rainbow": typeof EducationalWorkRainbowRoute;
+  "/educational-work/regulatory-documents": typeof EducationalWorkRegulatoryDocumentsRoute;
+  "/educational-work/safety-class": typeof EducationalWorkSafetyClassRoute;
+  "/educational-work/sitemap": typeof EducationalWorkSitemapRoute;
+  "/educational-work/year-of-statehood-in-key-dates": typeof EducationalWorkYearOfStatehoodInKeyDatesRoute;
+  "/library/annual-plan": typeof LibraryAnnualPlanRoute;
+  "/library/portfolio": typeof LibraryPortfolioRoute;
+  "/ma-natural-math/internet-safety": typeof MaNaturalMathInternetSafetyRoute;
+  "/ma-natural-math/meeting-minutes": typeof MaNaturalMathMeetingMinutesRoute;
+  "/ma-natural-math/meeting-topics": typeof MaNaturalMathMeetingTopicsRoute;
+  "/ma-natural-math/members": typeof MaNaturalMathMembersRoute;
+  "/ma-natural-math/work-report": typeof MaNaturalMathWorkReportRoute;
+  "/ma-primary/calendar-plan": typeof MaPrimaryCalendarPlanRoute;
+  "/ma-primary/meeting-minutes": typeof MaPrimaryMeetingMinutesRoute;
+  "/ma-primary/meeting-topics": typeof MaPrimaryMeetingTopicsRoute;
+  "/ma-primary/members": typeof MaPrimaryMembersRoute;
+  "/ma-primary/work-report": typeof MaPrimaryWorkReportRoute;
+  "/ma-social-humanitarian/meeting-minutes": typeof MaSocialHumanitarianMeetingMinutesRoute;
+  "/ma-social-humanitarian/members": typeof MaSocialHumanitarianMembersRoute;
+  "/ma-social-humanitarian/work-report": typeof MaSocialHumanitarianWorkReportRoute;
+  "/methodical-office/methodical-work": typeof MethodicalOfficeMethodicalWorkRoute;
+  "/methodical-office/organization-of-methodical-work": typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute;
+  "/methodical-office/recommendations": typeof MethodicalOfficeRecommendationsRoute;
+  "/methodical-office/teachers-methodological-achievements": typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute;
+  "/occupational-safety/documentation": typeof OccupationalSafetyDocumentationRoute;
+  "/occupational-safety/health-and-hygiene-standards": typeof OccupationalSafetyHealthAndHygieneStandardsRoute;
+  "/occupational-safety/health-and-safety-action-plan": typeof OccupationalSafetyHealthAndSafetyActionPlanRoute;
+  "/occupational-safety/procedure-for-educational-staff-and-participants-accident": typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute;
+  "/occupational-safety/regulatory-documents": typeof OccupationalSafetyRegulatoryDocumentsRoute;
+  "/occupational-safety/rules-of-conduct": typeof OccupationalSafetyRulesOfConductRoute;
+  "/occupational-safety/safety-guide": typeof OccupationalSafetySafetyGuideRoute;
+  "/occupational-safety/sanitary-regulations": typeof OccupationalSafetySanitaryRegulationsRoute;
+  "/occupational-safety/shelter": typeof OccupationalSafetyShelterRoute;
+  "/occupational-safety/sitemap": typeof OccupationalSafetySitemapRoute;
+  "/parent-forum/50-essential-tasks-for-school-preparation": typeof ParentForum50EssentialTasksForSchoolPreparationRoute;
+  "/parent-forum/about-personal-data-protection": typeof ParentForumAboutPersonalDataProtectionRoute;
+  "/parent-forum/access-control": typeof ParentForumAccessControlRoute;
+  "/parent-forum/access-rules": typeof ParentForumAccessRulesRoute;
+  "/parent-forum/developmental-age-norms": typeof ParentForumDevelopmentalAgeNormsRoute;
+  "/parent-forum/preparing-5-year-olds-for-school": typeof ParentForumPreparing5YearOldsForSchoolRoute;
+  "/parent-forum/sitemap": typeof ParentForumSitemapRoute;
+  "/parent-forum/tips-for-parents": typeof ParentForumTipsForParentsRoute;
+  "/social-and-psychological-service/sitemap": typeof SocialAndPsychologicalServiceSitemapRoute;
+  "/": typeof mainIndexRoute;
+  "/educational-process": typeof EducationalProcessIndexRoute;
+  "/educational-work": typeof EducationalWorkIndexRoute;
+  "/library": typeof LibraryIndexRoute;
+  "/ma-natural-math": typeof MaNaturalMathIndexRoute;
+  "/ma-primary": typeof MaPrimaryIndexRoute;
+  "/ma-social-humanitarian": typeof MaSocialHumanitarianIndexRoute;
+  "/methodical-office": typeof MethodicalOfficeIndexRoute;
+  "/occupational-safety": typeof OccupationalSafetyIndexRoute;
+  "/parent-forum": typeof ParentForumIndexRoute;
+  "/social-and-psychological-service": typeof SocialAndPsychologicalServiceIndexRoute;
+  "/achievements/pupil": typeof mainAchievementsPupilRoute;
+  "/achievements/school": typeof mainAchievementsSchoolRoute;
+  "/achievements/school-pride": typeof mainAchievementsSchoolPrideRoute;
+  "/achievements/teacher": typeof mainAchievementsTeacherRoute;
+  "/album/$id": typeof mainAlbumIdRoute;
+  "/educational-process/gifted-pupils/scientific-research-work": typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute;
+  "/educational-work/ca-primrose/charter": typeof EducationalWorkCaPrimroseCharterRoute;
+  "/educational-work/ca-primrose/conditions-for-effectiveness": typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute;
+  "/educational-work/ca-primrose/directions": typeof EducationalWorkCaPrimroseDirectionsRoute;
+  "/educational-work/ca-primrose/presentations": typeof EducationalWorkCaPrimrosePresentationsRoute;
+  "/educational-work/ca-primrose/rules": typeof EducationalWorkCaPrimroseRulesRoute;
+  "/educational-work/ca-primrose/structure": typeof EducationalWorkCaPrimroseStructureRoute;
+  "/educational-work/career-guidance/new-challenges-and-prospects": typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute;
+  "/educational-work/career-guidance/student-career-guidance-card": typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute;
+  "/educational-work/career-guidance/useful-information": typeof EducationalWorkCareerGuidanceUsefulInformationRoute;
+  "/educational-work/falcon-dzhura/guidelines": typeof EducationalWorkFalconDzhuraGuidelinesRoute;
+  "/educational-work/falcon-dzhura/patrols": typeof EducationalWorkFalconDzhuraPatrolsRoute;
+  "/educational-work/falcon-dzhura/regulation": typeof EducationalWorkFalconDzhuraRegulationRoute;
+  "/educational-work/falcon-dzhura/terms": typeof EducationalWorkFalconDzhuraTermsRoute;
+  "/educational-work/national-and-patriotic-education/action-plans": typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute;
+  "/educational-work/national-and-patriotic-education/heroes-live-forever": typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute;
+  "/educational-work/national-and-patriotic-education/regulatory-documents": typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute;
+  "/educational-work/national-and-patriotic-education/report": typeof EducationalWorkNationalAndPatrioticEducationReportRoute;
+  "/educational-work/safe-educational-environment/bullying-prevention-and-response": typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute;
+  "/educational-work/safe-educational-environment/information-digest": typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute;
+  "/educational-work/safe-educational-environment/regulatory-documents": typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute;
+  "/ma-primary/methodological-achievements/certificates": typeof MaPrimaryMethodologicalAchievementsCertificatesRoute;
+  "/ma-primary/methodological-achievements/educational-activities": typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute;
+  "/ma-primary/methodological-achievements/pupils-work": typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute;
+  "/methodical-office/methodical-council/committee-members": typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute;
+  "/methodical-office/methodical-council/regulatory-documents": typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute;
+  "/methodical-office/methodical-council/work-plan": typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute;
+  "/methodical-office/teacher-certification/indicative-professional-development-plan": typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute;
+  "/methodical-office/teacher-certification/lists-of-teachers-under-certification": typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute;
+  "/methodical-office/teacher-certification/long-term-plan": typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute;
+  "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff": typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute;
+  "/methodical-office/teacher-certification/regulatory-documents": typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute;
+  "/occupational-safety/civil-protection/access-control": typeof OccupationalSafetyCivilProtectionAccessControlRoute;
+  "/occupational-safety/civil-protection/access-rules": typeof OccupationalSafetyCivilProtectionAccessRulesRoute;
+  "/occupational-safety/civil-protection/evacuation": typeof OccupationalSafetyCivilProtectionEvacuationRoute;
+  "/occupational-safety/civil-protection/hostage-taking": typeof OccupationalSafetyCivilProtectionHostageTakingRoute;
+  "/occupational-safety/civil-protection/learn-to-survive": typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute;
+  "/occupational-safety/civil-protection/mine-safety": typeof OccupationalSafetyCivilProtectionMineSafetyRoute;
+  "/occupational-safety/civil-protection/population-actions-during-evacuation": typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute;
+  "/occupational-safety/civil-protection/regulatory-documents": typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute;
+  "/occupational-safety/civil-protection/safety-abc": typeof OccupationalSafetyCivilProtectionSafetyAbcRoute;
+  "/occupational-safety/civil-protection/safety-guide": typeof OccupationalSafetyCivilProtectionSafetyGuideRoute;
+  "/occupational-safety/civil-protection/sesu": typeof OccupationalSafetyCivilProtectionSesuRoute;
+  "/occupational-safety/covid-19/algorithm-of-actions": typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute;
+  "/occupational-safety/covid-19/prevention": typeof OccupationalSafetyCovid19PreventionRoute;
+  "/occupational-safety/covid-19/reminder-for-parents": typeof OccupationalSafetyCovid19ReminderForParentsRoute;
+  "/occupational-safety/covid-19/reminder-for-school-staff": typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute;
+  "/occupational-safety/meals/regulatory-documents": typeof OccupationalSafetyMealsRegulatoryDocumentsRoute;
+  "/occupational-safety/meals/useful-tips": typeof OccupationalSafetyMealsUsefulTipsRoute;
+  "/occupational-safety/medical-care/medical-examination-of-employees": typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute;
+  "/occupational-safety/medical-care/tips": typeof OccupationalSafetyMedicalCareTipsRoute;
+  "/occupational-safety/medical-care/vaccinations": typeof OccupationalSafetyMedicalCareVaccinationsRoute;
+  "/parent-forum/admission-policy/grade-1": typeof ParentForumAdmissionPolicyGrade1Route;
+  "/parent-forum/admission-policy/grade-2-9": typeof ParentForumAdmissionPolicyGrade29Route;
+  "/social-and-psychological-service/practical-psychologist/annual-work-plan": typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute;
+  "/social-and-psychological-service/practical-psychologist/hotline-numbers": typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute;
+  "/social-and-psychological-service/practical-psychologist/regulatory-documents": typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/practical-psychologist/resilience-center": typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-parents": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-pupils": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-teachers": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute;
+  "/social-and-psychological-service/social-pedagogue/annual-work-plan": typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute;
+  "/social-and-psychological-service/social-pedagogue/hotline-numbers": typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute;
+  "/social-and-psychological-service/social-pedagogue/information-asc": typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute;
+  "/social-and-psychological-service/social-pedagogue/regulatory-documents": typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/social-pedagogue/safe-internet": typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-parents": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-teachers": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute;
+  "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood": typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute;
+  "/social-and-psychological-service/speech-therapist/annual-work-plan": typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute;
+  "/social-and-psychological-service/speech-therapist/institution-assignments": typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute;
+  "/social-and-psychological-service/speech-therapist/regulatory-documents": typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/speech-therapist/tips-for-parents": typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute;
+  "/social-and-psychological-service/speech-therapist/tips-for-pupils": typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute;
+  "/album": typeof mainAlbumIndexRoute;
+  "/educational-process/gifted-pupils": typeof EducationalProcessGiftedPupilsIndexRoute;
+  "/educational-work/ca-primrose": typeof EducationalWorkCaPrimroseIndexRoute;
+  "/educational-work/career-guidance": typeof EducationalWorkCareerGuidanceIndexRoute;
+  "/educational-work/falcon-dzhura": typeof EducationalWorkFalconDzhuraIndexRoute;
+  "/educational-work/national-and-patriotic-education": typeof EducationalWorkNationalAndPatrioticEducationIndexRoute;
+  "/educational-work/safe-educational-environment": typeof EducationalWorkSafeEducationalEnvironmentIndexRoute;
+  "/occupational-safety/covid-19": typeof OccupationalSafetyCovid19IndexRoute;
+  "/occupational-safety/meals": typeof OccupationalSafetyMealsIndexRoute;
+  "/occupational-safety/medical-care": typeof OccupationalSafetyMedicalCareIndexRoute;
+  "/social-and-psychological-service/practical-psychologist": typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute;
+  "/social-and-psychological-service/social-pedagogue": typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute;
+  "/social-and-psychological-service/speech-therapist": typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute;
+  "/posts/$type/$id": typeof mainPostsTypeIdRoute;
+  "/educational-work/ca-primrose/news/$id": typeof EducationalWorkCaPrimroseNewsIdRoute;
+  "/educational-work/career-guidance/news/$id": typeof EducationalWorkCareerGuidanceNewsIdRoute;
+  "/educational-work/falcon-dzhura/news/$id": typeof EducationalWorkFalconDzhuraNewsIdRoute;
+  "/posts/$type": typeof mainPostsTypeIndexRoute;
+  "/educational-work/ca-primrose/news": typeof EducationalWorkCaPrimroseNewsIndexRoute;
+  "/educational-work/career-guidance/news": typeof EducationalWorkCareerGuidanceNewsIndexRoute;
+  "/educational-work/falcon-dzhura/news": typeof EducationalWorkFalconDzhuraNewsIndexRoute;
+  "/api/github/sha/$repo/$sha": typeof ApiGithubShaRepoShaRoute;
 }
 export interface FileRoutesById {
-  __root__: typeof rootRouteImport
-  '/(main)': typeof mainRouteRouteWithChildren
-  '/educational-process': typeof EducationalProcessRouteRouteWithChildren
-  '/educational-work': typeof EducationalWorkRouteRouteWithChildren
-  '/library': typeof LibraryRouteRouteWithChildren
-  '/ma-natural-math': typeof MaNaturalMathRouteRouteWithChildren
-  '/ma-primary': typeof MaPrimaryRouteRouteWithChildren
-  '/ma-social-humanitarian': typeof MaSocialHumanitarianRouteRouteWithChildren
-  '/methodical-office': typeof MethodicalOfficeRouteRouteWithChildren
-  '/occupational-safety': typeof OccupationalSafetyRouteRouteWithChildren
-  '/parent-forum': typeof ParentForumRouteRouteWithChildren
-  '/project-activity': typeof ProjectActivityRouteRoute
-  '/social-and-psychological-service': typeof SocialAndPsychologicalServiceRouteRouteWithChildren
-  '/(main)/about': typeof mainAboutRoute
-  '/(main)/album': typeof mainAlbumRouteWithChildren
-  '/(main)/budget-funds': typeof mainBudgetFundsRoute
-  '/(main)/distance-learning': typeof mainDistanceLearningRoute
-  '/(main)/energy-efficiency': typeof mainEnergyEfficiencyRoute
-  '/(main)/feedback': typeof mainFeedbackRoute
-  '/(main)/graduates': typeof mainGraduatesRoute
-  '/(main)/history': typeof mainHistoryRoute
-  '/(main)/informant-letters': typeof mainInformantLettersRoute
-  '/(main)/meetings-with-director': typeof mainMeetingsWithDirectorRoute
-  '/(main)/methodological-organizational-meetings': typeof mainMethodologicalOrganizationalMeetingsRoute
-  '/(main)/needs': typeof mainNeedsRoute
-  '/(main)/non-budget-funds': typeof mainNonBudgetFundsRoute
-  '/(main)/parent-committee': typeof mainParentCommitteeRoute
-  '/(main)/pedagogical-councils': typeof mainPedagogicalCouncilsRoute
-  '/(main)/public-info': typeof mainPublicInfoRoute
-  '/(main)/regulatory-documents': typeof mainRegulatoryDocumentsRoute
-  '/(main)/sitemap': typeof mainSitemapRoute
-  '/(main)/staff': typeof mainStaffRoute
-  '/(main)/textbooks': typeof mainTextbooksRoute
-  '/educational-process/class-distribution': typeof EducationalProcessClassDistributionRoute
-  '/educational-process/class-period': typeof EducationalProcessClassPeriodRoute
-  '/educational-process/competition-regulations': typeof EducationalProcessCompetitionRegulationsRoute
-  '/educational-process/educational-programs': typeof EducationalProcessEducationalProgramsRoute
-  '/educational-process/enrollment-transfers-graduation': typeof EducationalProcessEnrollmentTransfersGraduationRoute
-  '/educational-process/evaluation-criteria': typeof EducationalProcessEvaluationCriteriaRoute
-  '/educational-process/instructional-methodological-recommendations': typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute
-  '/educational-process/pupils-performance-monitoring': typeof EducationalProcessPupilsPerformanceMonitoringRoute
-  '/educational-process/results-of-textbook-selection': typeof EducationalProcessResultsOfTextbookSelectionRoute
-  '/educational-process/sitemap': typeof EducationalProcessSitemapRoute
-  '/educational-process/subject-weeks': typeof EducationalProcessSubjectWeeksRoute
-  '/educational-process/work-plan': typeof EducationalProcessWorkPlanRoute
-  '/educational-work/annual-summary': typeof EducationalWorkAnnualSummaryRoute
-  '/educational-work/ma-class-teachers': typeof EducationalWorkMaClassTeachersRoute
-  '/educational-work/memorandum-of-cooperation': typeof EducationalWorkMemorandumOfCooperationRoute
-  '/educational-work/parental-responsibility': typeof EducationalWorkParentalResponsibilityRoute
-  '/educational-work/plan': typeof EducationalWorkPlanRoute
-  '/educational-work/rainbow': typeof EducationalWorkRainbowRoute
-  '/educational-work/regulatory-documents': typeof EducationalWorkRegulatoryDocumentsRoute
-  '/educational-work/safety-class': typeof EducationalWorkSafetyClassRoute
-  '/educational-work/sitemap': typeof EducationalWorkSitemapRoute
-  '/educational-work/year-of-statehood-in-key-dates': typeof EducationalWorkYearOfStatehoodInKeyDatesRoute
-  '/library/annual-plan': typeof LibraryAnnualPlanRoute
-  '/library/portfolio': typeof LibraryPortfolioRoute
-  '/ma-natural-math/internet-safety': typeof MaNaturalMathInternetSafetyRoute
-  '/ma-natural-math/meeting-minutes': typeof MaNaturalMathMeetingMinutesRoute
-  '/ma-natural-math/meeting-topics': typeof MaNaturalMathMeetingTopicsRoute
-  '/ma-natural-math/members': typeof MaNaturalMathMembersRoute
-  '/ma-natural-math/work-report': typeof MaNaturalMathWorkReportRoute
-  '/ma-primary/calendar-plan': typeof MaPrimaryCalendarPlanRoute
-  '/ma-primary/meeting-minutes': typeof MaPrimaryMeetingMinutesRoute
-  '/ma-primary/meeting-topics': typeof MaPrimaryMeetingTopicsRoute
-  '/ma-primary/members': typeof MaPrimaryMembersRoute
-  '/ma-primary/work-report': typeof MaPrimaryWorkReportRoute
-  '/ma-social-humanitarian/meeting-minutes': typeof MaSocialHumanitarianMeetingMinutesRoute
-  '/ma-social-humanitarian/members': typeof MaSocialHumanitarianMembersRoute
-  '/ma-social-humanitarian/work-report': typeof MaSocialHumanitarianWorkReportRoute
-  '/methodical-office/methodical-work': typeof MethodicalOfficeMethodicalWorkRoute
-  '/methodical-office/organization-of-methodical-work': typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute
-  '/methodical-office/recommendations': typeof MethodicalOfficeRecommendationsRoute
-  '/methodical-office/teachers-methodological-achievements': typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute
-  '/occupational-safety/documentation': typeof OccupationalSafetyDocumentationRoute
-  '/occupational-safety/health-and-hygiene-standards': typeof OccupationalSafetyHealthAndHygieneStandardsRoute
-  '/occupational-safety/health-and-safety-action-plan': typeof OccupationalSafetyHealthAndSafetyActionPlanRoute
-  '/occupational-safety/procedure-for-educational-staff-and-participants-accident': typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute
-  '/occupational-safety/regulatory-documents': typeof OccupationalSafetyRegulatoryDocumentsRoute
-  '/occupational-safety/rules-of-conduct': typeof OccupationalSafetyRulesOfConductRoute
-  '/occupational-safety/safety-guide': typeof OccupationalSafetySafetyGuideRoute
-  '/occupational-safety/sanitary-regulations': typeof OccupationalSafetySanitaryRegulationsRoute
-  '/occupational-safety/shelter': typeof OccupationalSafetyShelterRoute
-  '/occupational-safety/sitemap': typeof OccupationalSafetySitemapRoute
-  '/parent-forum/50-essential-tasks-for-school-preparation': typeof ParentForum50EssentialTasksForSchoolPreparationRoute
-  '/parent-forum/about-personal-data-protection': typeof ParentForumAboutPersonalDataProtectionRoute
-  '/parent-forum/access-control': typeof ParentForumAccessControlRoute
-  '/parent-forum/access-rules': typeof ParentForumAccessRulesRoute
-  '/parent-forum/developmental-age-norms': typeof ParentForumDevelopmentalAgeNormsRoute
-  '/parent-forum/preparing-5-year-olds-for-school': typeof ParentForumPreparing5YearOldsForSchoolRoute
-  '/parent-forum/sitemap': typeof ParentForumSitemapRoute
-  '/parent-forum/tips-for-parents': typeof ParentForumTipsForParentsRoute
-  '/social-and-psychological-service/sitemap': typeof SocialAndPsychologicalServiceSitemapRoute
-  '/(main)/': typeof mainIndexRoute
-  '/educational-process/': typeof EducationalProcessIndexRoute
-  '/educational-work/': typeof EducationalWorkIndexRoute
-  '/library/': typeof LibraryIndexRoute
-  '/ma-natural-math/': typeof MaNaturalMathIndexRoute
-  '/ma-primary/': typeof MaPrimaryIndexRoute
-  '/ma-social-humanitarian/': typeof MaSocialHumanitarianIndexRoute
-  '/methodical-office/': typeof MethodicalOfficeIndexRoute
-  '/occupational-safety/': typeof OccupationalSafetyIndexRoute
-  '/parent-forum/': typeof ParentForumIndexRoute
-  '/social-and-psychological-service/': typeof SocialAndPsychologicalServiceIndexRoute
-  '/(main)/achievements/pupil': typeof mainAchievementsPupilRoute
-  '/(main)/achievements/school': typeof mainAchievementsSchoolRoute
-  '/(main)/achievements/school-pride': typeof mainAchievementsSchoolPrideRoute
-  '/(main)/achievements/teacher': typeof mainAchievementsTeacherRoute
-  '/(main)/album/$id': typeof mainAlbumIdRoute
-  '/(main)/posts/$type': typeof mainPostsTypeRouteWithChildren
-  '/educational-process/gifted-pupils/scientific-research-work': typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute
-  '/educational-work/ca-primrose/charter': typeof EducationalWorkCaPrimroseCharterRoute
-  '/educational-work/ca-primrose/conditions-for-effectiveness': typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
-  '/educational-work/ca-primrose/directions': typeof EducationalWorkCaPrimroseDirectionsRoute
-  '/educational-work/ca-primrose/news': typeof EducationalWorkCaPrimroseNewsRouteWithChildren
-  '/educational-work/ca-primrose/presentations': typeof EducationalWorkCaPrimrosePresentationsRoute
-  '/educational-work/ca-primrose/rules': typeof EducationalWorkCaPrimroseRulesRoute
-  '/educational-work/ca-primrose/structure': typeof EducationalWorkCaPrimroseStructureRoute
-  '/educational-work/career-guidance/new-challenges-and-prospects': typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
-  '/educational-work/career-guidance/news': typeof EducationalWorkCareerGuidanceNewsRouteWithChildren
-  '/educational-work/career-guidance/student-career-guidance-card': typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
-  '/educational-work/career-guidance/useful-information': typeof EducationalWorkCareerGuidanceUsefulInformationRoute
-  '/educational-work/falcon-dzhura/guidelines': typeof EducationalWorkFalconDzhuraGuidelinesRoute
-  '/educational-work/falcon-dzhura/news': typeof EducationalWorkFalconDzhuraNewsRouteWithChildren
-  '/educational-work/falcon-dzhura/patrols': typeof EducationalWorkFalconDzhuraPatrolsRoute
-  '/educational-work/falcon-dzhura/regulation': typeof EducationalWorkFalconDzhuraRegulationRoute
-  '/educational-work/falcon-dzhura/terms': typeof EducationalWorkFalconDzhuraTermsRoute
-  '/educational-work/national-and-patriotic-education/action-plans': typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute
-  '/educational-work/national-and-patriotic-education/heroes-live-forever': typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute
-  '/educational-work/national-and-patriotic-education/regulatory-documents': typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute
-  '/educational-work/national-and-patriotic-education/report': typeof EducationalWorkNationalAndPatrioticEducationReportRoute
-  '/educational-work/safe-educational-environment/bullying-prevention-and-response': typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute
-  '/educational-work/safe-educational-environment/information-digest': typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute
-  '/educational-work/safe-educational-environment/regulatory-documents': typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute
-  '/ma-primary/methodological-achievements/certificates': typeof MaPrimaryMethodologicalAchievementsCertificatesRoute
-  '/ma-primary/methodological-achievements/educational-activities': typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute
-  '/ma-primary/methodological-achievements/pupils-work': typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute
-  '/methodical-office/methodical-council/committee-members': typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute
-  '/methodical-office/methodical-council/regulatory-documents': typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute
-  '/methodical-office/methodical-council/work-plan': typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute
-  '/methodical-office/teacher-certification/indicative-professional-development-plan': typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute
-  '/methodical-office/teacher-certification/lists-of-teachers-under-certification': typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute
-  '/methodical-office/teacher-certification/long-term-plan': typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute
-  '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff': typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute
-  '/methodical-office/teacher-certification/regulatory-documents': typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute
-  '/occupational-safety/civil-protection/access-control': typeof OccupationalSafetyCivilProtectionAccessControlRoute
-  '/occupational-safety/civil-protection/access-rules': typeof OccupationalSafetyCivilProtectionAccessRulesRoute
-  '/occupational-safety/civil-protection/evacuation': typeof OccupationalSafetyCivilProtectionEvacuationRoute
-  '/occupational-safety/civil-protection/hostage-taking': typeof OccupationalSafetyCivilProtectionHostageTakingRoute
-  '/occupational-safety/civil-protection/learn-to-survive': typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute
-  '/occupational-safety/civil-protection/mine-safety': typeof OccupationalSafetyCivilProtectionMineSafetyRoute
-  '/occupational-safety/civil-protection/population-actions-during-evacuation': typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute
-  '/occupational-safety/civil-protection/regulatory-documents': typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute
-  '/occupational-safety/civil-protection/safety-abc': typeof OccupationalSafetyCivilProtectionSafetyAbcRoute
-  '/occupational-safety/civil-protection/safety-guide': typeof OccupationalSafetyCivilProtectionSafetyGuideRoute
-  '/occupational-safety/civil-protection/sesu': typeof OccupationalSafetyCivilProtectionSesuRoute
-  '/occupational-safety/covid-19/algorithm-of-actions': typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute
-  '/occupational-safety/covid-19/prevention': typeof OccupationalSafetyCovid19PreventionRoute
-  '/occupational-safety/covid-19/reminder-for-parents': typeof OccupationalSafetyCovid19ReminderForParentsRoute
-  '/occupational-safety/covid-19/reminder-for-school-staff': typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute
-  '/occupational-safety/meals/regulatory-documents': typeof OccupationalSafetyMealsRegulatoryDocumentsRoute
-  '/occupational-safety/meals/useful-tips': typeof OccupationalSafetyMealsUsefulTipsRoute
-  '/occupational-safety/medical-care/medical-examination-of-employees': typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute
-  '/occupational-safety/medical-care/tips': typeof OccupationalSafetyMedicalCareTipsRoute
-  '/occupational-safety/medical-care/vaccinations': typeof OccupationalSafetyMedicalCareVaccinationsRoute
-  '/parent-forum/admission-policy/grade-1': typeof ParentForumAdmissionPolicyGrade1Route
-  '/parent-forum/admission-policy/grade-2-9': typeof ParentForumAdmissionPolicyGrade29Route
-  '/social-and-psychological-service/practical-psychologist/annual-work-plan': typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute
-  '/social-and-psychological-service/practical-psychologist/hotline-numbers': typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute
-  '/social-and-psychological-service/practical-psychologist/regulatory-documents': typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute
-  '/social-and-psychological-service/practical-psychologist/resilience-center': typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-parents': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-pupils': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute
-  '/social-and-psychological-service/practical-psychologist/tips-for-teachers': typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute
-  '/social-and-psychological-service/social-pedagogue/annual-work-plan': typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute
-  '/social-and-psychological-service/social-pedagogue/hotline-numbers': typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute
-  '/social-and-psychological-service/social-pedagogue/information-asc': typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute
-  '/social-and-psychological-service/social-pedagogue/regulatory-documents': typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute
-  '/social-and-psychological-service/social-pedagogue/safe-internet': typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-parents': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-teachers': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute
-  '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families': typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute
-  '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood': typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute
-  '/social-and-psychological-service/speech-therapist/annual-work-plan': typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute
-  '/social-and-psychological-service/speech-therapist/institution-assignments': typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute
-  '/social-and-psychological-service/speech-therapist/regulatory-documents': typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute
-  '/social-and-psychological-service/speech-therapist/tips-for-parents': typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute
-  '/social-and-psychological-service/speech-therapist/tips-for-pupils': typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute
-  '/(main)/album/': typeof mainAlbumIndexRoute
-  '/educational-process/gifted-pupils/': typeof EducationalProcessGiftedPupilsIndexRoute
-  '/educational-work/ca-primrose/': typeof EducationalWorkCaPrimroseIndexRoute
-  '/educational-work/career-guidance/': typeof EducationalWorkCareerGuidanceIndexRoute
-  '/educational-work/falcon-dzhura/': typeof EducationalWorkFalconDzhuraIndexRoute
-  '/educational-work/national-and-patriotic-education/': typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
-  '/educational-work/safe-educational-environment/': typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
-  '/occupational-safety/covid-19/': typeof OccupationalSafetyCovid19IndexRoute
-  '/occupational-safety/meals/': typeof OccupationalSafetyMealsIndexRoute
-  '/occupational-safety/medical-care/': typeof OccupationalSafetyMedicalCareIndexRoute
-  '/social-and-psychological-service/practical-psychologist/': typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute
-  '/social-and-psychological-service/social-pedagogue/': typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute
-  '/social-and-psychological-service/speech-therapist/': typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute
-  '/(main)/posts/$type/$id': typeof mainPostsTypeIdRoute
-  '/educational-work/ca-primrose/news/$id': typeof EducationalWorkCaPrimroseNewsIdRoute
-  '/educational-work/career-guidance/news/$id': typeof EducationalWorkCareerGuidanceNewsIdRoute
-  '/educational-work/falcon-dzhura/news/$id': typeof EducationalWorkFalconDzhuraNewsIdRoute
-  '/(main)/posts/$type/': typeof mainPostsTypeIndexRoute
-  '/educational-work/ca-primrose/news/': typeof EducationalWorkCaPrimroseNewsIndexRoute
-  '/educational-work/career-guidance/news/': typeof EducationalWorkCareerGuidanceNewsIndexRoute
-  '/educational-work/falcon-dzhura/news/': typeof EducationalWorkFalconDzhuraNewsIndexRoute
-  '/api/github/sha/$repo/$sha': typeof ApiGithubShaRepoShaRoute
+  __root__: typeof rootRouteImport;
+  "/(main)": typeof mainRouteRouteWithChildren;
+  "/educational-process": typeof EducationalProcessRouteRouteWithChildren;
+  "/educational-work": typeof EducationalWorkRouteRouteWithChildren;
+  "/library": typeof LibraryRouteRouteWithChildren;
+  "/ma-natural-math": typeof MaNaturalMathRouteRouteWithChildren;
+  "/ma-primary": typeof MaPrimaryRouteRouteWithChildren;
+  "/ma-social-humanitarian": typeof MaSocialHumanitarianRouteRouteWithChildren;
+  "/methodical-office": typeof MethodicalOfficeRouteRouteWithChildren;
+  "/occupational-safety": typeof OccupationalSafetyRouteRouteWithChildren;
+  "/parent-forum": typeof ParentForumRouteRouteWithChildren;
+  "/project-activity": typeof ProjectActivityRouteRoute;
+  "/social-and-psychological-service": typeof SocialAndPsychologicalServiceRouteRouteWithChildren;
+  "/(main)/about": typeof mainAboutRoute;
+  "/(main)/album": typeof mainAlbumRouteWithChildren;
+  "/(main)/budget-funds": typeof mainBudgetFundsRoute;
+  "/(main)/distance-learning": typeof mainDistanceLearningRoute;
+  "/(main)/energy-efficiency": typeof mainEnergyEfficiencyRoute;
+  "/(main)/feedback": typeof mainFeedbackRoute;
+  "/(main)/graduates": typeof mainGraduatesRoute;
+  "/(main)/history": typeof mainHistoryRoute;
+  "/(main)/informant-letters": typeof mainInformantLettersRoute;
+  "/(main)/meetings-with-director": typeof mainMeetingsWithDirectorRoute;
+  "/(main)/methodological-organizational-meetings": typeof mainMethodologicalOrganizationalMeetingsRoute;
+  "/(main)/needs": typeof mainNeedsRoute;
+  "/(main)/non-budget-funds": typeof mainNonBudgetFundsRoute;
+  "/(main)/parent-committee": typeof mainParentCommitteeRoute;
+  "/(main)/pedagogical-councils": typeof mainPedagogicalCouncilsRoute;
+  "/(main)/public-info": typeof mainPublicInfoRoute;
+  "/(main)/regulatory-documents": typeof mainRegulatoryDocumentsRoute;
+  "/(main)/sitemap": typeof mainSitemapRoute;
+  "/(main)/staff": typeof mainStaffRoute;
+  "/(main)/textbooks": typeof mainTextbooksRoute;
+  "/educational-process/class-distribution": typeof EducationalProcessClassDistributionRoute;
+  "/educational-process/class-period": typeof EducationalProcessClassPeriodRoute;
+  "/educational-process/competition-regulations": typeof EducationalProcessCompetitionRegulationsRoute;
+  "/educational-process/educational-programs": typeof EducationalProcessEducationalProgramsRoute;
+  "/educational-process/enrollment-transfers-graduation": typeof EducationalProcessEnrollmentTransfersGraduationRoute;
+  "/educational-process/evaluation-criteria": typeof EducationalProcessEvaluationCriteriaRoute;
+  "/educational-process/instructional-methodological-recommendations": typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute;
+  "/educational-process/pupils-performance-monitoring": typeof EducationalProcessPupilsPerformanceMonitoringRoute;
+  "/educational-process/results-of-textbook-selection": typeof EducationalProcessResultsOfTextbookSelectionRoute;
+  "/educational-process/sitemap": typeof EducationalProcessSitemapRoute;
+  "/educational-process/subject-weeks": typeof EducationalProcessSubjectWeeksRoute;
+  "/educational-process/work-plan": typeof EducationalProcessWorkPlanRoute;
+  "/educational-work/annual-summary": typeof EducationalWorkAnnualSummaryRoute;
+  "/educational-work/ma-class-teachers": typeof EducationalWorkMaClassTeachersRoute;
+  "/educational-work/memorandum-of-cooperation": typeof EducationalWorkMemorandumOfCooperationRoute;
+  "/educational-work/parental-responsibility": typeof EducationalWorkParentalResponsibilityRoute;
+  "/educational-work/plan": typeof EducationalWorkPlanRoute;
+  "/educational-work/rainbow": typeof EducationalWorkRainbowRoute;
+  "/educational-work/regulatory-documents": typeof EducationalWorkRegulatoryDocumentsRoute;
+  "/educational-work/safety-class": typeof EducationalWorkSafetyClassRoute;
+  "/educational-work/sitemap": typeof EducationalWorkSitemapRoute;
+  "/educational-work/year-of-statehood-in-key-dates": typeof EducationalWorkYearOfStatehoodInKeyDatesRoute;
+  "/library/annual-plan": typeof LibraryAnnualPlanRoute;
+  "/library/portfolio": typeof LibraryPortfolioRoute;
+  "/ma-natural-math/internet-safety": typeof MaNaturalMathInternetSafetyRoute;
+  "/ma-natural-math/meeting-minutes": typeof MaNaturalMathMeetingMinutesRoute;
+  "/ma-natural-math/meeting-topics": typeof MaNaturalMathMeetingTopicsRoute;
+  "/ma-natural-math/members": typeof MaNaturalMathMembersRoute;
+  "/ma-natural-math/work-report": typeof MaNaturalMathWorkReportRoute;
+  "/ma-primary/calendar-plan": typeof MaPrimaryCalendarPlanRoute;
+  "/ma-primary/meeting-minutes": typeof MaPrimaryMeetingMinutesRoute;
+  "/ma-primary/meeting-topics": typeof MaPrimaryMeetingTopicsRoute;
+  "/ma-primary/members": typeof MaPrimaryMembersRoute;
+  "/ma-primary/work-report": typeof MaPrimaryWorkReportRoute;
+  "/ma-social-humanitarian/meeting-minutes": typeof MaSocialHumanitarianMeetingMinutesRoute;
+  "/ma-social-humanitarian/members": typeof MaSocialHumanitarianMembersRoute;
+  "/ma-social-humanitarian/work-report": typeof MaSocialHumanitarianWorkReportRoute;
+  "/methodical-office/methodical-work": typeof MethodicalOfficeMethodicalWorkRoute;
+  "/methodical-office/organization-of-methodical-work": typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute;
+  "/methodical-office/recommendations": typeof MethodicalOfficeRecommendationsRoute;
+  "/methodical-office/teachers-methodological-achievements": typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute;
+  "/occupational-safety/documentation": typeof OccupationalSafetyDocumentationRoute;
+  "/occupational-safety/health-and-hygiene-standards": typeof OccupationalSafetyHealthAndHygieneStandardsRoute;
+  "/occupational-safety/health-and-safety-action-plan": typeof OccupationalSafetyHealthAndSafetyActionPlanRoute;
+  "/occupational-safety/procedure-for-educational-staff-and-participants-accident": typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute;
+  "/occupational-safety/regulatory-documents": typeof OccupationalSafetyRegulatoryDocumentsRoute;
+  "/occupational-safety/rules-of-conduct": typeof OccupationalSafetyRulesOfConductRoute;
+  "/occupational-safety/safety-guide": typeof OccupationalSafetySafetyGuideRoute;
+  "/occupational-safety/sanitary-regulations": typeof OccupationalSafetySanitaryRegulationsRoute;
+  "/occupational-safety/shelter": typeof OccupationalSafetyShelterRoute;
+  "/occupational-safety/sitemap": typeof OccupationalSafetySitemapRoute;
+  "/parent-forum/50-essential-tasks-for-school-preparation": typeof ParentForum50EssentialTasksForSchoolPreparationRoute;
+  "/parent-forum/about-personal-data-protection": typeof ParentForumAboutPersonalDataProtectionRoute;
+  "/parent-forum/access-control": typeof ParentForumAccessControlRoute;
+  "/parent-forum/access-rules": typeof ParentForumAccessRulesRoute;
+  "/parent-forum/developmental-age-norms": typeof ParentForumDevelopmentalAgeNormsRoute;
+  "/parent-forum/preparing-5-year-olds-for-school": typeof ParentForumPreparing5YearOldsForSchoolRoute;
+  "/parent-forum/sitemap": typeof ParentForumSitemapRoute;
+  "/parent-forum/tips-for-parents": typeof ParentForumTipsForParentsRoute;
+  "/social-and-psychological-service/sitemap": typeof SocialAndPsychologicalServiceSitemapRoute;
+  "/(main)/": typeof mainIndexRoute;
+  "/educational-process/": typeof EducationalProcessIndexRoute;
+  "/educational-work/": typeof EducationalWorkIndexRoute;
+  "/library/": typeof LibraryIndexRoute;
+  "/ma-natural-math/": typeof MaNaturalMathIndexRoute;
+  "/ma-primary/": typeof MaPrimaryIndexRoute;
+  "/ma-social-humanitarian/": typeof MaSocialHumanitarianIndexRoute;
+  "/methodical-office/": typeof MethodicalOfficeIndexRoute;
+  "/occupational-safety/": typeof OccupationalSafetyIndexRoute;
+  "/parent-forum/": typeof ParentForumIndexRoute;
+  "/social-and-psychological-service/": typeof SocialAndPsychologicalServiceIndexRoute;
+  "/(main)/achievements/pupil": typeof mainAchievementsPupilRoute;
+  "/(main)/achievements/school": typeof mainAchievementsSchoolRoute;
+  "/(main)/achievements/school-pride": typeof mainAchievementsSchoolPrideRoute;
+  "/(main)/achievements/teacher": typeof mainAchievementsTeacherRoute;
+  "/(main)/album/$id": typeof mainAlbumIdRoute;
+  "/(main)/posts/$type": typeof mainPostsTypeRouteWithChildren;
+  "/educational-process/gifted-pupils/scientific-research-work": typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute;
+  "/educational-work/ca-primrose/charter": typeof EducationalWorkCaPrimroseCharterRoute;
+  "/educational-work/ca-primrose/conditions-for-effectiveness": typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute;
+  "/educational-work/ca-primrose/directions": typeof EducationalWorkCaPrimroseDirectionsRoute;
+  "/educational-work/ca-primrose/news": typeof EducationalWorkCaPrimroseNewsRouteWithChildren;
+  "/educational-work/ca-primrose/presentations": typeof EducationalWorkCaPrimrosePresentationsRoute;
+  "/educational-work/ca-primrose/rules": typeof EducationalWorkCaPrimroseRulesRoute;
+  "/educational-work/ca-primrose/structure": typeof EducationalWorkCaPrimroseStructureRoute;
+  "/educational-work/career-guidance/new-challenges-and-prospects": typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute;
+  "/educational-work/career-guidance/news": typeof EducationalWorkCareerGuidanceNewsRouteWithChildren;
+  "/educational-work/career-guidance/student-career-guidance-card": typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute;
+  "/educational-work/career-guidance/useful-information": typeof EducationalWorkCareerGuidanceUsefulInformationRoute;
+  "/educational-work/falcon-dzhura/guidelines": typeof EducationalWorkFalconDzhuraGuidelinesRoute;
+  "/educational-work/falcon-dzhura/news": typeof EducationalWorkFalconDzhuraNewsRouteWithChildren;
+  "/educational-work/falcon-dzhura/patrols": typeof EducationalWorkFalconDzhuraPatrolsRoute;
+  "/educational-work/falcon-dzhura/regulation": typeof EducationalWorkFalconDzhuraRegulationRoute;
+  "/educational-work/falcon-dzhura/terms": typeof EducationalWorkFalconDzhuraTermsRoute;
+  "/educational-work/national-and-patriotic-education/action-plans": typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute;
+  "/educational-work/national-and-patriotic-education/heroes-live-forever": typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute;
+  "/educational-work/national-and-patriotic-education/regulatory-documents": typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute;
+  "/educational-work/national-and-patriotic-education/report": typeof EducationalWorkNationalAndPatrioticEducationReportRoute;
+  "/educational-work/safe-educational-environment/bullying-prevention-and-response": typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute;
+  "/educational-work/safe-educational-environment/information-digest": typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute;
+  "/educational-work/safe-educational-environment/regulatory-documents": typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute;
+  "/ma-primary/methodological-achievements/certificates": typeof MaPrimaryMethodologicalAchievementsCertificatesRoute;
+  "/ma-primary/methodological-achievements/educational-activities": typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute;
+  "/ma-primary/methodological-achievements/pupils-work": typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute;
+  "/methodical-office/methodical-council/committee-members": typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute;
+  "/methodical-office/methodical-council/regulatory-documents": typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute;
+  "/methodical-office/methodical-council/work-plan": typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute;
+  "/methodical-office/teacher-certification/indicative-professional-development-plan": typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute;
+  "/methodical-office/teacher-certification/lists-of-teachers-under-certification": typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute;
+  "/methodical-office/teacher-certification/long-term-plan": typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute;
+  "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff": typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute;
+  "/methodical-office/teacher-certification/regulatory-documents": typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute;
+  "/occupational-safety/civil-protection/access-control": typeof OccupationalSafetyCivilProtectionAccessControlRoute;
+  "/occupational-safety/civil-protection/access-rules": typeof OccupationalSafetyCivilProtectionAccessRulesRoute;
+  "/occupational-safety/civil-protection/evacuation": typeof OccupationalSafetyCivilProtectionEvacuationRoute;
+  "/occupational-safety/civil-protection/hostage-taking": typeof OccupationalSafetyCivilProtectionHostageTakingRoute;
+  "/occupational-safety/civil-protection/learn-to-survive": typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute;
+  "/occupational-safety/civil-protection/mine-safety": typeof OccupationalSafetyCivilProtectionMineSafetyRoute;
+  "/occupational-safety/civil-protection/population-actions-during-evacuation": typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute;
+  "/occupational-safety/civil-protection/regulatory-documents": typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute;
+  "/occupational-safety/civil-protection/safety-abc": typeof OccupationalSafetyCivilProtectionSafetyAbcRoute;
+  "/occupational-safety/civil-protection/safety-guide": typeof OccupationalSafetyCivilProtectionSafetyGuideRoute;
+  "/occupational-safety/civil-protection/sesu": typeof OccupationalSafetyCivilProtectionSesuRoute;
+  "/occupational-safety/covid-19/algorithm-of-actions": typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute;
+  "/occupational-safety/covid-19/prevention": typeof OccupationalSafetyCovid19PreventionRoute;
+  "/occupational-safety/covid-19/reminder-for-parents": typeof OccupationalSafetyCovid19ReminderForParentsRoute;
+  "/occupational-safety/covid-19/reminder-for-school-staff": typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute;
+  "/occupational-safety/meals/regulatory-documents": typeof OccupationalSafetyMealsRegulatoryDocumentsRoute;
+  "/occupational-safety/meals/useful-tips": typeof OccupationalSafetyMealsUsefulTipsRoute;
+  "/occupational-safety/medical-care/medical-examination-of-employees": typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute;
+  "/occupational-safety/medical-care/tips": typeof OccupationalSafetyMedicalCareTipsRoute;
+  "/occupational-safety/medical-care/vaccinations": typeof OccupationalSafetyMedicalCareVaccinationsRoute;
+  "/parent-forum/admission-policy/grade-1": typeof ParentForumAdmissionPolicyGrade1Route;
+  "/parent-forum/admission-policy/grade-2-9": typeof ParentForumAdmissionPolicyGrade29Route;
+  "/social-and-psychological-service/practical-psychologist/annual-work-plan": typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute;
+  "/social-and-psychological-service/practical-psychologist/hotline-numbers": typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute;
+  "/social-and-psychological-service/practical-psychologist/regulatory-documents": typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/practical-psychologist/resilience-center": typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-parents": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-pupils": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute;
+  "/social-and-psychological-service/practical-psychologist/tips-for-teachers": typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute;
+  "/social-and-psychological-service/social-pedagogue/annual-work-plan": typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute;
+  "/social-and-psychological-service/social-pedagogue/hotline-numbers": typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute;
+  "/social-and-psychological-service/social-pedagogue/information-asc": typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute;
+  "/social-and-psychological-service/social-pedagogue/regulatory-documents": typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/social-pedagogue/safe-internet": typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-parents": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-teachers": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute;
+  "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families": typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute;
+  "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood": typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute;
+  "/social-and-psychological-service/speech-therapist/annual-work-plan": typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute;
+  "/social-and-psychological-service/speech-therapist/institution-assignments": typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute;
+  "/social-and-psychological-service/speech-therapist/regulatory-documents": typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute;
+  "/social-and-psychological-service/speech-therapist/tips-for-parents": typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute;
+  "/social-and-psychological-service/speech-therapist/tips-for-pupils": typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute;
+  "/(main)/album/": typeof mainAlbumIndexRoute;
+  "/educational-process/gifted-pupils/": typeof EducationalProcessGiftedPupilsIndexRoute;
+  "/educational-work/ca-primrose/": typeof EducationalWorkCaPrimroseIndexRoute;
+  "/educational-work/career-guidance/": typeof EducationalWorkCareerGuidanceIndexRoute;
+  "/educational-work/falcon-dzhura/": typeof EducationalWorkFalconDzhuraIndexRoute;
+  "/educational-work/national-and-patriotic-education/": typeof EducationalWorkNationalAndPatrioticEducationIndexRoute;
+  "/educational-work/safe-educational-environment/": typeof EducationalWorkSafeEducationalEnvironmentIndexRoute;
+  "/occupational-safety/covid-19/": typeof OccupationalSafetyCovid19IndexRoute;
+  "/occupational-safety/meals/": typeof OccupationalSafetyMealsIndexRoute;
+  "/occupational-safety/medical-care/": typeof OccupationalSafetyMedicalCareIndexRoute;
+  "/social-and-psychological-service/practical-psychologist/": typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute;
+  "/social-and-psychological-service/social-pedagogue/": typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute;
+  "/social-and-psychological-service/speech-therapist/": typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute;
+  "/(main)/posts/$type/$id": typeof mainPostsTypeIdRoute;
+  "/educational-work/ca-primrose/news/$id": typeof EducationalWorkCaPrimroseNewsIdRoute;
+  "/educational-work/career-guidance/news/$id": typeof EducationalWorkCareerGuidanceNewsIdRoute;
+  "/educational-work/falcon-dzhura/news/$id": typeof EducationalWorkFalconDzhuraNewsIdRoute;
+  "/(main)/posts/$type/": typeof mainPostsTypeIndexRoute;
+  "/educational-work/ca-primrose/news/": typeof EducationalWorkCaPrimroseNewsIndexRoute;
+  "/educational-work/career-guidance/news/": typeof EducationalWorkCareerGuidanceNewsIndexRoute;
+  "/educational-work/falcon-dzhura/news/": typeof EducationalWorkFalconDzhuraNewsIndexRoute;
+  "/api/github/sha/$repo/$sha": typeof ApiGithubShaRepoShaRoute;
 }
 export interface FileRouteTypes {
-  fileRoutesByFullPath: FileRoutesByFullPath
+  fileRoutesByFullPath: FileRoutesByFullPath;
   fullPaths:
-    | '/'
-    | '/educational-process'
-    | '/educational-work'
-    | '/library'
-    | '/ma-natural-math'
-    | '/ma-primary'
-    | '/ma-social-humanitarian'
-    | '/methodical-office'
-    | '/occupational-safety'
-    | '/parent-forum'
-    | '/project-activity'
-    | '/social-and-psychological-service'
-    | '/about'
-    | '/album'
-    | '/budget-funds'
-    | '/distance-learning'
-    | '/energy-efficiency'
-    | '/feedback'
-    | '/graduates'
-    | '/history'
-    | '/informant-letters'
-    | '/meetings-with-director'
-    | '/methodological-organizational-meetings'
-    | '/needs'
-    | '/non-budget-funds'
-    | '/parent-committee'
-    | '/pedagogical-councils'
-    | '/public-info'
-    | '/regulatory-documents'
-    | '/sitemap'
-    | '/staff'
-    | '/textbooks'
-    | '/educational-process/class-distribution'
-    | '/educational-process/class-period'
-    | '/educational-process/competition-regulations'
-    | '/educational-process/educational-programs'
-    | '/educational-process/enrollment-transfers-graduation'
-    | '/educational-process/evaluation-criteria'
-    | '/educational-process/instructional-methodological-recommendations'
-    | '/educational-process/pupils-performance-monitoring'
-    | '/educational-process/results-of-textbook-selection'
-    | '/educational-process/sitemap'
-    | '/educational-process/subject-weeks'
-    | '/educational-process/work-plan'
-    | '/educational-work/annual-summary'
-    | '/educational-work/ma-class-teachers'
-    | '/educational-work/memorandum-of-cooperation'
-    | '/educational-work/parental-responsibility'
-    | '/educational-work/plan'
-    | '/educational-work/rainbow'
-    | '/educational-work/regulatory-documents'
-    | '/educational-work/safety-class'
-    | '/educational-work/sitemap'
-    | '/educational-work/year-of-statehood-in-key-dates'
-    | '/library/annual-plan'
-    | '/library/portfolio'
-    | '/ma-natural-math/internet-safety'
-    | '/ma-natural-math/meeting-minutes'
-    | '/ma-natural-math/meeting-topics'
-    | '/ma-natural-math/members'
-    | '/ma-natural-math/work-report'
-    | '/ma-primary/calendar-plan'
-    | '/ma-primary/meeting-minutes'
-    | '/ma-primary/meeting-topics'
-    | '/ma-primary/members'
-    | '/ma-primary/work-report'
-    | '/ma-social-humanitarian/meeting-minutes'
-    | '/ma-social-humanitarian/members'
-    | '/ma-social-humanitarian/work-report'
-    | '/methodical-office/methodical-work'
-    | '/methodical-office/organization-of-methodical-work'
-    | '/methodical-office/recommendations'
-    | '/methodical-office/teachers-methodological-achievements'
-    | '/occupational-safety/documentation'
-    | '/occupational-safety/health-and-hygiene-standards'
-    | '/occupational-safety/health-and-safety-action-plan'
-    | '/occupational-safety/procedure-for-educational-staff-and-participants-accident'
-    | '/occupational-safety/regulatory-documents'
-    | '/occupational-safety/rules-of-conduct'
-    | '/occupational-safety/safety-guide'
-    | '/occupational-safety/sanitary-regulations'
-    | '/occupational-safety/shelter'
-    | '/occupational-safety/sitemap'
-    | '/parent-forum/50-essential-tasks-for-school-preparation'
-    | '/parent-forum/about-personal-data-protection'
-    | '/parent-forum/access-control'
-    | '/parent-forum/access-rules'
-    | '/parent-forum/developmental-age-norms'
-    | '/parent-forum/preparing-5-year-olds-for-school'
-    | '/parent-forum/sitemap'
-    | '/parent-forum/tips-for-parents'
-    | '/social-and-psychological-service/sitemap'
-    | '/educational-process/'
-    | '/educational-work/'
-    | '/library/'
-    | '/ma-natural-math/'
-    | '/ma-primary/'
-    | '/ma-social-humanitarian/'
-    | '/methodical-office/'
-    | '/occupational-safety/'
-    | '/parent-forum/'
-    | '/social-and-psychological-service/'
-    | '/achievements/pupil'
-    | '/achievements/school'
-    | '/achievements/school-pride'
-    | '/achievements/teacher'
-    | '/album/$id'
-    | '/posts/$type'
-    | '/educational-process/gifted-pupils/scientific-research-work'
-    | '/educational-work/ca-primrose/charter'
-    | '/educational-work/ca-primrose/conditions-for-effectiveness'
-    | '/educational-work/ca-primrose/directions'
-    | '/educational-work/ca-primrose/news'
-    | '/educational-work/ca-primrose/presentations'
-    | '/educational-work/ca-primrose/rules'
-    | '/educational-work/ca-primrose/structure'
-    | '/educational-work/career-guidance/new-challenges-and-prospects'
-    | '/educational-work/career-guidance/news'
-    | '/educational-work/career-guidance/student-career-guidance-card'
-    | '/educational-work/career-guidance/useful-information'
-    | '/educational-work/falcon-dzhura/guidelines'
-    | '/educational-work/falcon-dzhura/news'
-    | '/educational-work/falcon-dzhura/patrols'
-    | '/educational-work/falcon-dzhura/regulation'
-    | '/educational-work/falcon-dzhura/terms'
-    | '/educational-work/national-and-patriotic-education/action-plans'
-    | '/educational-work/national-and-patriotic-education/heroes-live-forever'
-    | '/educational-work/national-and-patriotic-education/regulatory-documents'
-    | '/educational-work/national-and-patriotic-education/report'
-    | '/educational-work/safe-educational-environment/bullying-prevention-and-response'
-    | '/educational-work/safe-educational-environment/information-digest'
-    | '/educational-work/safe-educational-environment/regulatory-documents'
-    | '/ma-primary/methodological-achievements/certificates'
-    | '/ma-primary/methodological-achievements/educational-activities'
-    | '/ma-primary/methodological-achievements/pupils-work'
-    | '/methodical-office/methodical-council/committee-members'
-    | '/methodical-office/methodical-council/regulatory-documents'
-    | '/methodical-office/methodical-council/work-plan'
-    | '/methodical-office/teacher-certification/indicative-professional-development-plan'
-    | '/methodical-office/teacher-certification/lists-of-teachers-under-certification'
-    | '/methodical-office/teacher-certification/long-term-plan'
-    | '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff'
-    | '/methodical-office/teacher-certification/regulatory-documents'
-    | '/occupational-safety/civil-protection/access-control'
-    | '/occupational-safety/civil-protection/access-rules'
-    | '/occupational-safety/civil-protection/evacuation'
-    | '/occupational-safety/civil-protection/hostage-taking'
-    | '/occupational-safety/civil-protection/learn-to-survive'
-    | '/occupational-safety/civil-protection/mine-safety'
-    | '/occupational-safety/civil-protection/population-actions-during-evacuation'
-    | '/occupational-safety/civil-protection/regulatory-documents'
-    | '/occupational-safety/civil-protection/safety-abc'
-    | '/occupational-safety/civil-protection/safety-guide'
-    | '/occupational-safety/civil-protection/sesu'
-    | '/occupational-safety/covid-19/algorithm-of-actions'
-    | '/occupational-safety/covid-19/prevention'
-    | '/occupational-safety/covid-19/reminder-for-parents'
-    | '/occupational-safety/covid-19/reminder-for-school-staff'
-    | '/occupational-safety/meals/regulatory-documents'
-    | '/occupational-safety/meals/useful-tips'
-    | '/occupational-safety/medical-care/medical-examination-of-employees'
-    | '/occupational-safety/medical-care/tips'
-    | '/occupational-safety/medical-care/vaccinations'
-    | '/parent-forum/admission-policy/grade-1'
-    | '/parent-forum/admission-policy/grade-2-9'
-    | '/social-and-psychological-service/practical-psychologist/annual-work-plan'
-    | '/social-and-psychological-service/practical-psychologist/hotline-numbers'
-    | '/social-and-psychological-service/practical-psychologist/regulatory-documents'
-    | '/social-and-psychological-service/practical-psychologist/resilience-center'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-parents'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-pupils'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-teachers'
-    | '/social-and-psychological-service/social-pedagogue/annual-work-plan'
-    | '/social-and-psychological-service/social-pedagogue/hotline-numbers'
-    | '/social-and-psychological-service/social-pedagogue/information-asc'
-    | '/social-and-psychological-service/social-pedagogue/regulatory-documents'
-    | '/social-and-psychological-service/social-pedagogue/safe-internet'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-parents'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-teachers'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families'
-    | '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood'
-    | '/social-and-psychological-service/speech-therapist/annual-work-plan'
-    | '/social-and-psychological-service/speech-therapist/institution-assignments'
-    | '/social-and-psychological-service/speech-therapist/regulatory-documents'
-    | '/social-and-psychological-service/speech-therapist/tips-for-parents'
-    | '/social-and-psychological-service/speech-therapist/tips-for-pupils'
-    | '/album/'
-    | '/educational-process/gifted-pupils/'
-    | '/educational-work/ca-primrose/'
-    | '/educational-work/career-guidance/'
-    | '/educational-work/falcon-dzhura/'
-    | '/educational-work/national-and-patriotic-education/'
-    | '/educational-work/safe-educational-environment/'
-    | '/occupational-safety/covid-19/'
-    | '/occupational-safety/meals/'
-    | '/occupational-safety/medical-care/'
-    | '/social-and-psychological-service/practical-psychologist/'
-    | '/social-and-psychological-service/social-pedagogue/'
-    | '/social-and-psychological-service/speech-therapist/'
-    | '/posts/$type/$id'
-    | '/educational-work/ca-primrose/news/$id'
-    | '/educational-work/career-guidance/news/$id'
-    | '/educational-work/falcon-dzhura/news/$id'
-    | '/posts/$type/'
-    | '/educational-work/ca-primrose/news/'
-    | '/educational-work/career-guidance/news/'
-    | '/educational-work/falcon-dzhura/news/'
-    | '/api/github/sha/$repo/$sha'
-  fileRoutesByTo: FileRoutesByTo
+    | "/"
+    | "/educational-process"
+    | "/educational-work"
+    | "/library"
+    | "/ma-natural-math"
+    | "/ma-primary"
+    | "/ma-social-humanitarian"
+    | "/methodical-office"
+    | "/occupational-safety"
+    | "/parent-forum"
+    | "/project-activity"
+    | "/social-and-psychological-service"
+    | "/about"
+    | "/album"
+    | "/budget-funds"
+    | "/distance-learning"
+    | "/energy-efficiency"
+    | "/feedback"
+    | "/graduates"
+    | "/history"
+    | "/informant-letters"
+    | "/meetings-with-director"
+    | "/methodological-organizational-meetings"
+    | "/needs"
+    | "/non-budget-funds"
+    | "/parent-committee"
+    | "/pedagogical-councils"
+    | "/public-info"
+    | "/regulatory-documents"
+    | "/sitemap"
+    | "/staff"
+    | "/textbooks"
+    | "/educational-process/class-distribution"
+    | "/educational-process/class-period"
+    | "/educational-process/competition-regulations"
+    | "/educational-process/educational-programs"
+    | "/educational-process/enrollment-transfers-graduation"
+    | "/educational-process/evaluation-criteria"
+    | "/educational-process/instructional-methodological-recommendations"
+    | "/educational-process/pupils-performance-monitoring"
+    | "/educational-process/results-of-textbook-selection"
+    | "/educational-process/sitemap"
+    | "/educational-process/subject-weeks"
+    | "/educational-process/work-plan"
+    | "/educational-work/annual-summary"
+    | "/educational-work/ma-class-teachers"
+    | "/educational-work/memorandum-of-cooperation"
+    | "/educational-work/parental-responsibility"
+    | "/educational-work/plan"
+    | "/educational-work/rainbow"
+    | "/educational-work/regulatory-documents"
+    | "/educational-work/safety-class"
+    | "/educational-work/sitemap"
+    | "/educational-work/year-of-statehood-in-key-dates"
+    | "/library/annual-plan"
+    | "/library/portfolio"
+    | "/ma-natural-math/internet-safety"
+    | "/ma-natural-math/meeting-minutes"
+    | "/ma-natural-math/meeting-topics"
+    | "/ma-natural-math/members"
+    | "/ma-natural-math/work-report"
+    | "/ma-primary/calendar-plan"
+    | "/ma-primary/meeting-minutes"
+    | "/ma-primary/meeting-topics"
+    | "/ma-primary/members"
+    | "/ma-primary/work-report"
+    | "/ma-social-humanitarian/meeting-minutes"
+    | "/ma-social-humanitarian/members"
+    | "/ma-social-humanitarian/work-report"
+    | "/methodical-office/methodical-work"
+    | "/methodical-office/organization-of-methodical-work"
+    | "/methodical-office/recommendations"
+    | "/methodical-office/teachers-methodological-achievements"
+    | "/occupational-safety/documentation"
+    | "/occupational-safety/health-and-hygiene-standards"
+    | "/occupational-safety/health-and-safety-action-plan"
+    | "/occupational-safety/procedure-for-educational-staff-and-participants-accident"
+    | "/occupational-safety/regulatory-documents"
+    | "/occupational-safety/rules-of-conduct"
+    | "/occupational-safety/safety-guide"
+    | "/occupational-safety/sanitary-regulations"
+    | "/occupational-safety/shelter"
+    | "/occupational-safety/sitemap"
+    | "/parent-forum/50-essential-tasks-for-school-preparation"
+    | "/parent-forum/about-personal-data-protection"
+    | "/parent-forum/access-control"
+    | "/parent-forum/access-rules"
+    | "/parent-forum/developmental-age-norms"
+    | "/parent-forum/preparing-5-year-olds-for-school"
+    | "/parent-forum/sitemap"
+    | "/parent-forum/tips-for-parents"
+    | "/social-and-psychological-service/sitemap"
+    | "/educational-process/"
+    | "/educational-work/"
+    | "/library/"
+    | "/ma-natural-math/"
+    | "/ma-primary/"
+    | "/ma-social-humanitarian/"
+    | "/methodical-office/"
+    | "/occupational-safety/"
+    | "/parent-forum/"
+    | "/social-and-psychological-service/"
+    | "/achievements/pupil"
+    | "/achievements/school"
+    | "/achievements/school-pride"
+    | "/achievements/teacher"
+    | "/album/$id"
+    | "/posts/$type"
+    | "/educational-process/gifted-pupils/scientific-research-work"
+    | "/educational-work/ca-primrose/charter"
+    | "/educational-work/ca-primrose/conditions-for-effectiveness"
+    | "/educational-work/ca-primrose/directions"
+    | "/educational-work/ca-primrose/news"
+    | "/educational-work/ca-primrose/presentations"
+    | "/educational-work/ca-primrose/rules"
+    | "/educational-work/ca-primrose/structure"
+    | "/educational-work/career-guidance/new-challenges-and-prospects"
+    | "/educational-work/career-guidance/news"
+    | "/educational-work/career-guidance/student-career-guidance-card"
+    | "/educational-work/career-guidance/useful-information"
+    | "/educational-work/falcon-dzhura/guidelines"
+    | "/educational-work/falcon-dzhura/news"
+    | "/educational-work/falcon-dzhura/patrols"
+    | "/educational-work/falcon-dzhura/regulation"
+    | "/educational-work/falcon-dzhura/terms"
+    | "/educational-work/national-and-patriotic-education/action-plans"
+    | "/educational-work/national-and-patriotic-education/heroes-live-forever"
+    | "/educational-work/national-and-patriotic-education/regulatory-documents"
+    | "/educational-work/national-and-patriotic-education/report"
+    | "/educational-work/safe-educational-environment/bullying-prevention-and-response"
+    | "/educational-work/safe-educational-environment/information-digest"
+    | "/educational-work/safe-educational-environment/regulatory-documents"
+    | "/ma-primary/methodological-achievements/certificates"
+    | "/ma-primary/methodological-achievements/educational-activities"
+    | "/ma-primary/methodological-achievements/pupils-work"
+    | "/methodical-office/methodical-council/committee-members"
+    | "/methodical-office/methodical-council/regulatory-documents"
+    | "/methodical-office/methodical-council/work-plan"
+    | "/methodical-office/teacher-certification/indicative-professional-development-plan"
+    | "/methodical-office/teacher-certification/lists-of-teachers-under-certification"
+    | "/methodical-office/teacher-certification/long-term-plan"
+    | "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff"
+    | "/methodical-office/teacher-certification/regulatory-documents"
+    | "/occupational-safety/civil-protection/access-control"
+    | "/occupational-safety/civil-protection/access-rules"
+    | "/occupational-safety/civil-protection/evacuation"
+    | "/occupational-safety/civil-protection/hostage-taking"
+    | "/occupational-safety/civil-protection/learn-to-survive"
+    | "/occupational-safety/civil-protection/mine-safety"
+    | "/occupational-safety/civil-protection/population-actions-during-evacuation"
+    | "/occupational-safety/civil-protection/regulatory-documents"
+    | "/occupational-safety/civil-protection/safety-abc"
+    | "/occupational-safety/civil-protection/safety-guide"
+    | "/occupational-safety/civil-protection/sesu"
+    | "/occupational-safety/covid-19/algorithm-of-actions"
+    | "/occupational-safety/covid-19/prevention"
+    | "/occupational-safety/covid-19/reminder-for-parents"
+    | "/occupational-safety/covid-19/reminder-for-school-staff"
+    | "/occupational-safety/meals/regulatory-documents"
+    | "/occupational-safety/meals/useful-tips"
+    | "/occupational-safety/medical-care/medical-examination-of-employees"
+    | "/occupational-safety/medical-care/tips"
+    | "/occupational-safety/medical-care/vaccinations"
+    | "/parent-forum/admission-policy/grade-1"
+    | "/parent-forum/admission-policy/grade-2-9"
+    | "/social-and-psychological-service/practical-psychologist/annual-work-plan"
+    | "/social-and-psychological-service/practical-psychologist/hotline-numbers"
+    | "/social-and-psychological-service/practical-psychologist/regulatory-documents"
+    | "/social-and-psychological-service/practical-psychologist/resilience-center"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-parents"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-pupils"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-teachers"
+    | "/social-and-psychological-service/social-pedagogue/annual-work-plan"
+    | "/social-and-psychological-service/social-pedagogue/hotline-numbers"
+    | "/social-and-psychological-service/social-pedagogue/information-asc"
+    | "/social-and-psychological-service/social-pedagogue/regulatory-documents"
+    | "/social-and-psychological-service/social-pedagogue/safe-internet"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-parents"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-teachers"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families"
+    | "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood"
+    | "/social-and-psychological-service/speech-therapist/annual-work-plan"
+    | "/social-and-psychological-service/speech-therapist/institution-assignments"
+    | "/social-and-psychological-service/speech-therapist/regulatory-documents"
+    | "/social-and-psychological-service/speech-therapist/tips-for-parents"
+    | "/social-and-psychological-service/speech-therapist/tips-for-pupils"
+    | "/album/"
+    | "/educational-process/gifted-pupils/"
+    | "/educational-work/ca-primrose/"
+    | "/educational-work/career-guidance/"
+    | "/educational-work/falcon-dzhura/"
+    | "/educational-work/national-and-patriotic-education/"
+    | "/educational-work/safe-educational-environment/"
+    | "/occupational-safety/covid-19/"
+    | "/occupational-safety/meals/"
+    | "/occupational-safety/medical-care/"
+    | "/social-and-psychological-service/practical-psychologist/"
+    | "/social-and-psychological-service/social-pedagogue/"
+    | "/social-and-psychological-service/speech-therapist/"
+    | "/posts/$type/$id"
+    | "/educational-work/ca-primrose/news/$id"
+    | "/educational-work/career-guidance/news/$id"
+    | "/educational-work/falcon-dzhura/news/$id"
+    | "/posts/$type/"
+    | "/educational-work/ca-primrose/news/"
+    | "/educational-work/career-guidance/news/"
+    | "/educational-work/falcon-dzhura/news/"
+    | "/api/github/sha/$repo/$sha";
+  fileRoutesByTo: FileRoutesByTo;
   to:
-    | '/project-activity'
-    | '/about'
-    | '/budget-funds'
-    | '/distance-learning'
-    | '/energy-efficiency'
-    | '/feedback'
-    | '/graduates'
-    | '/history'
-    | '/informant-letters'
-    | '/meetings-with-director'
-    | '/methodological-organizational-meetings'
-    | '/needs'
-    | '/non-budget-funds'
-    | '/parent-committee'
-    | '/pedagogical-councils'
-    | '/public-info'
-    | '/regulatory-documents'
-    | '/sitemap'
-    | '/staff'
-    | '/textbooks'
-    | '/educational-process/class-distribution'
-    | '/educational-process/class-period'
-    | '/educational-process/competition-regulations'
-    | '/educational-process/educational-programs'
-    | '/educational-process/enrollment-transfers-graduation'
-    | '/educational-process/evaluation-criteria'
-    | '/educational-process/instructional-methodological-recommendations'
-    | '/educational-process/pupils-performance-monitoring'
-    | '/educational-process/results-of-textbook-selection'
-    | '/educational-process/sitemap'
-    | '/educational-process/subject-weeks'
-    | '/educational-process/work-plan'
-    | '/educational-work/annual-summary'
-    | '/educational-work/ma-class-teachers'
-    | '/educational-work/memorandum-of-cooperation'
-    | '/educational-work/parental-responsibility'
-    | '/educational-work/plan'
-    | '/educational-work/rainbow'
-    | '/educational-work/regulatory-documents'
-    | '/educational-work/safety-class'
-    | '/educational-work/sitemap'
-    | '/educational-work/year-of-statehood-in-key-dates'
-    | '/library/annual-plan'
-    | '/library/portfolio'
-    | '/ma-natural-math/internet-safety'
-    | '/ma-natural-math/meeting-minutes'
-    | '/ma-natural-math/meeting-topics'
-    | '/ma-natural-math/members'
-    | '/ma-natural-math/work-report'
-    | '/ma-primary/calendar-plan'
-    | '/ma-primary/meeting-minutes'
-    | '/ma-primary/meeting-topics'
-    | '/ma-primary/members'
-    | '/ma-primary/work-report'
-    | '/ma-social-humanitarian/meeting-minutes'
-    | '/ma-social-humanitarian/members'
-    | '/ma-social-humanitarian/work-report'
-    | '/methodical-office/methodical-work'
-    | '/methodical-office/organization-of-methodical-work'
-    | '/methodical-office/recommendations'
-    | '/methodical-office/teachers-methodological-achievements'
-    | '/occupational-safety/documentation'
-    | '/occupational-safety/health-and-hygiene-standards'
-    | '/occupational-safety/health-and-safety-action-plan'
-    | '/occupational-safety/procedure-for-educational-staff-and-participants-accident'
-    | '/occupational-safety/regulatory-documents'
-    | '/occupational-safety/rules-of-conduct'
-    | '/occupational-safety/safety-guide'
-    | '/occupational-safety/sanitary-regulations'
-    | '/occupational-safety/shelter'
-    | '/occupational-safety/sitemap'
-    | '/parent-forum/50-essential-tasks-for-school-preparation'
-    | '/parent-forum/about-personal-data-protection'
-    | '/parent-forum/access-control'
-    | '/parent-forum/access-rules'
-    | '/parent-forum/developmental-age-norms'
-    | '/parent-forum/preparing-5-year-olds-for-school'
-    | '/parent-forum/sitemap'
-    | '/parent-forum/tips-for-parents'
-    | '/social-and-psychological-service/sitemap'
-    | '/'
-    | '/educational-process'
-    | '/educational-work'
-    | '/library'
-    | '/ma-natural-math'
-    | '/ma-primary'
-    | '/ma-social-humanitarian'
-    | '/methodical-office'
-    | '/occupational-safety'
-    | '/parent-forum'
-    | '/social-and-psychological-service'
-    | '/achievements/pupil'
-    | '/achievements/school'
-    | '/achievements/school-pride'
-    | '/achievements/teacher'
-    | '/album/$id'
-    | '/educational-process/gifted-pupils/scientific-research-work'
-    | '/educational-work/ca-primrose/charter'
-    | '/educational-work/ca-primrose/conditions-for-effectiveness'
-    | '/educational-work/ca-primrose/directions'
-    | '/educational-work/ca-primrose/presentations'
-    | '/educational-work/ca-primrose/rules'
-    | '/educational-work/ca-primrose/structure'
-    | '/educational-work/career-guidance/new-challenges-and-prospects'
-    | '/educational-work/career-guidance/student-career-guidance-card'
-    | '/educational-work/career-guidance/useful-information'
-    | '/educational-work/falcon-dzhura/guidelines'
-    | '/educational-work/falcon-dzhura/patrols'
-    | '/educational-work/falcon-dzhura/regulation'
-    | '/educational-work/falcon-dzhura/terms'
-    | '/educational-work/national-and-patriotic-education/action-plans'
-    | '/educational-work/national-and-patriotic-education/heroes-live-forever'
-    | '/educational-work/national-and-patriotic-education/regulatory-documents'
-    | '/educational-work/national-and-patriotic-education/report'
-    | '/educational-work/safe-educational-environment/bullying-prevention-and-response'
-    | '/educational-work/safe-educational-environment/information-digest'
-    | '/educational-work/safe-educational-environment/regulatory-documents'
-    | '/ma-primary/methodological-achievements/certificates'
-    | '/ma-primary/methodological-achievements/educational-activities'
-    | '/ma-primary/methodological-achievements/pupils-work'
-    | '/methodical-office/methodical-council/committee-members'
-    | '/methodical-office/methodical-council/regulatory-documents'
-    | '/methodical-office/methodical-council/work-plan'
-    | '/methodical-office/teacher-certification/indicative-professional-development-plan'
-    | '/methodical-office/teacher-certification/lists-of-teachers-under-certification'
-    | '/methodical-office/teacher-certification/long-term-plan'
-    | '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff'
-    | '/methodical-office/teacher-certification/regulatory-documents'
-    | '/occupational-safety/civil-protection/access-control'
-    | '/occupational-safety/civil-protection/access-rules'
-    | '/occupational-safety/civil-protection/evacuation'
-    | '/occupational-safety/civil-protection/hostage-taking'
-    | '/occupational-safety/civil-protection/learn-to-survive'
-    | '/occupational-safety/civil-protection/mine-safety'
-    | '/occupational-safety/civil-protection/population-actions-during-evacuation'
-    | '/occupational-safety/civil-protection/regulatory-documents'
-    | '/occupational-safety/civil-protection/safety-abc'
-    | '/occupational-safety/civil-protection/safety-guide'
-    | '/occupational-safety/civil-protection/sesu'
-    | '/occupational-safety/covid-19/algorithm-of-actions'
-    | '/occupational-safety/covid-19/prevention'
-    | '/occupational-safety/covid-19/reminder-for-parents'
-    | '/occupational-safety/covid-19/reminder-for-school-staff'
-    | '/occupational-safety/meals/regulatory-documents'
-    | '/occupational-safety/meals/useful-tips'
-    | '/occupational-safety/medical-care/medical-examination-of-employees'
-    | '/occupational-safety/medical-care/tips'
-    | '/occupational-safety/medical-care/vaccinations'
-    | '/parent-forum/admission-policy/grade-1'
-    | '/parent-forum/admission-policy/grade-2-9'
-    | '/social-and-psychological-service/practical-psychologist/annual-work-plan'
-    | '/social-and-psychological-service/practical-psychologist/hotline-numbers'
-    | '/social-and-psychological-service/practical-psychologist/regulatory-documents'
-    | '/social-and-psychological-service/practical-psychologist/resilience-center'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-parents'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-pupils'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-teachers'
-    | '/social-and-psychological-service/social-pedagogue/annual-work-plan'
-    | '/social-and-psychological-service/social-pedagogue/hotline-numbers'
-    | '/social-and-psychological-service/social-pedagogue/information-asc'
-    | '/social-and-psychological-service/social-pedagogue/regulatory-documents'
-    | '/social-and-psychological-service/social-pedagogue/safe-internet'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-parents'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-teachers'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families'
-    | '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood'
-    | '/social-and-psychological-service/speech-therapist/annual-work-plan'
-    | '/social-and-psychological-service/speech-therapist/institution-assignments'
-    | '/social-and-psychological-service/speech-therapist/regulatory-documents'
-    | '/social-and-psychological-service/speech-therapist/tips-for-parents'
-    | '/social-and-psychological-service/speech-therapist/tips-for-pupils'
-    | '/album'
-    | '/educational-process/gifted-pupils'
-    | '/educational-work/ca-primrose'
-    | '/educational-work/career-guidance'
-    | '/educational-work/falcon-dzhura'
-    | '/educational-work/national-and-patriotic-education'
-    | '/educational-work/safe-educational-environment'
-    | '/occupational-safety/covid-19'
-    | '/occupational-safety/meals'
-    | '/occupational-safety/medical-care'
-    | '/social-and-psychological-service/practical-psychologist'
-    | '/social-and-psychological-service/social-pedagogue'
-    | '/social-and-psychological-service/speech-therapist'
-    | '/posts/$type/$id'
-    | '/educational-work/ca-primrose/news/$id'
-    | '/educational-work/career-guidance/news/$id'
-    | '/educational-work/falcon-dzhura/news/$id'
-    | '/posts/$type'
-    | '/educational-work/ca-primrose/news'
-    | '/educational-work/career-guidance/news'
-    | '/educational-work/falcon-dzhura/news'
-    | '/api/github/sha/$repo/$sha'
+    | "/project-activity"
+    | "/about"
+    | "/budget-funds"
+    | "/distance-learning"
+    | "/energy-efficiency"
+    | "/feedback"
+    | "/graduates"
+    | "/history"
+    | "/informant-letters"
+    | "/meetings-with-director"
+    | "/methodological-organizational-meetings"
+    | "/needs"
+    | "/non-budget-funds"
+    | "/parent-committee"
+    | "/pedagogical-councils"
+    | "/public-info"
+    | "/regulatory-documents"
+    | "/sitemap"
+    | "/staff"
+    | "/textbooks"
+    | "/educational-process/class-distribution"
+    | "/educational-process/class-period"
+    | "/educational-process/competition-regulations"
+    | "/educational-process/educational-programs"
+    | "/educational-process/enrollment-transfers-graduation"
+    | "/educational-process/evaluation-criteria"
+    | "/educational-process/instructional-methodological-recommendations"
+    | "/educational-process/pupils-performance-monitoring"
+    | "/educational-process/results-of-textbook-selection"
+    | "/educational-process/sitemap"
+    | "/educational-process/subject-weeks"
+    | "/educational-process/work-plan"
+    | "/educational-work/annual-summary"
+    | "/educational-work/ma-class-teachers"
+    | "/educational-work/memorandum-of-cooperation"
+    | "/educational-work/parental-responsibility"
+    | "/educational-work/plan"
+    | "/educational-work/rainbow"
+    | "/educational-work/regulatory-documents"
+    | "/educational-work/safety-class"
+    | "/educational-work/sitemap"
+    | "/educational-work/year-of-statehood-in-key-dates"
+    | "/library/annual-plan"
+    | "/library/portfolio"
+    | "/ma-natural-math/internet-safety"
+    | "/ma-natural-math/meeting-minutes"
+    | "/ma-natural-math/meeting-topics"
+    | "/ma-natural-math/members"
+    | "/ma-natural-math/work-report"
+    | "/ma-primary/calendar-plan"
+    | "/ma-primary/meeting-minutes"
+    | "/ma-primary/meeting-topics"
+    | "/ma-primary/members"
+    | "/ma-primary/work-report"
+    | "/ma-social-humanitarian/meeting-minutes"
+    | "/ma-social-humanitarian/members"
+    | "/ma-social-humanitarian/work-report"
+    | "/methodical-office/methodical-work"
+    | "/methodical-office/organization-of-methodical-work"
+    | "/methodical-office/recommendations"
+    | "/methodical-office/teachers-methodological-achievements"
+    | "/occupational-safety/documentation"
+    | "/occupational-safety/health-and-hygiene-standards"
+    | "/occupational-safety/health-and-safety-action-plan"
+    | "/occupational-safety/procedure-for-educational-staff-and-participants-accident"
+    | "/occupational-safety/regulatory-documents"
+    | "/occupational-safety/rules-of-conduct"
+    | "/occupational-safety/safety-guide"
+    | "/occupational-safety/sanitary-regulations"
+    | "/occupational-safety/shelter"
+    | "/occupational-safety/sitemap"
+    | "/parent-forum/50-essential-tasks-for-school-preparation"
+    | "/parent-forum/about-personal-data-protection"
+    | "/parent-forum/access-control"
+    | "/parent-forum/access-rules"
+    | "/parent-forum/developmental-age-norms"
+    | "/parent-forum/preparing-5-year-olds-for-school"
+    | "/parent-forum/sitemap"
+    | "/parent-forum/tips-for-parents"
+    | "/social-and-psychological-service/sitemap"
+    | "/"
+    | "/educational-process"
+    | "/educational-work"
+    | "/library"
+    | "/ma-natural-math"
+    | "/ma-primary"
+    | "/ma-social-humanitarian"
+    | "/methodical-office"
+    | "/occupational-safety"
+    | "/parent-forum"
+    | "/social-and-psychological-service"
+    | "/achievements/pupil"
+    | "/achievements/school"
+    | "/achievements/school-pride"
+    | "/achievements/teacher"
+    | "/album/$id"
+    | "/educational-process/gifted-pupils/scientific-research-work"
+    | "/educational-work/ca-primrose/charter"
+    | "/educational-work/ca-primrose/conditions-for-effectiveness"
+    | "/educational-work/ca-primrose/directions"
+    | "/educational-work/ca-primrose/presentations"
+    | "/educational-work/ca-primrose/rules"
+    | "/educational-work/ca-primrose/structure"
+    | "/educational-work/career-guidance/new-challenges-and-prospects"
+    | "/educational-work/career-guidance/student-career-guidance-card"
+    | "/educational-work/career-guidance/useful-information"
+    | "/educational-work/falcon-dzhura/guidelines"
+    | "/educational-work/falcon-dzhura/patrols"
+    | "/educational-work/falcon-dzhura/regulation"
+    | "/educational-work/falcon-dzhura/terms"
+    | "/educational-work/national-and-patriotic-education/action-plans"
+    | "/educational-work/national-and-patriotic-education/heroes-live-forever"
+    | "/educational-work/national-and-patriotic-education/regulatory-documents"
+    | "/educational-work/national-and-patriotic-education/report"
+    | "/educational-work/safe-educational-environment/bullying-prevention-and-response"
+    | "/educational-work/safe-educational-environment/information-digest"
+    | "/educational-work/safe-educational-environment/regulatory-documents"
+    | "/ma-primary/methodological-achievements/certificates"
+    | "/ma-primary/methodological-achievements/educational-activities"
+    | "/ma-primary/methodological-achievements/pupils-work"
+    | "/methodical-office/methodical-council/committee-members"
+    | "/methodical-office/methodical-council/regulatory-documents"
+    | "/methodical-office/methodical-council/work-plan"
+    | "/methodical-office/teacher-certification/indicative-professional-development-plan"
+    | "/methodical-office/teacher-certification/lists-of-teachers-under-certification"
+    | "/methodical-office/teacher-certification/long-term-plan"
+    | "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff"
+    | "/methodical-office/teacher-certification/regulatory-documents"
+    | "/occupational-safety/civil-protection/access-control"
+    | "/occupational-safety/civil-protection/access-rules"
+    | "/occupational-safety/civil-protection/evacuation"
+    | "/occupational-safety/civil-protection/hostage-taking"
+    | "/occupational-safety/civil-protection/learn-to-survive"
+    | "/occupational-safety/civil-protection/mine-safety"
+    | "/occupational-safety/civil-protection/population-actions-during-evacuation"
+    | "/occupational-safety/civil-protection/regulatory-documents"
+    | "/occupational-safety/civil-protection/safety-abc"
+    | "/occupational-safety/civil-protection/safety-guide"
+    | "/occupational-safety/civil-protection/sesu"
+    | "/occupational-safety/covid-19/algorithm-of-actions"
+    | "/occupational-safety/covid-19/prevention"
+    | "/occupational-safety/covid-19/reminder-for-parents"
+    | "/occupational-safety/covid-19/reminder-for-school-staff"
+    | "/occupational-safety/meals/regulatory-documents"
+    | "/occupational-safety/meals/useful-tips"
+    | "/occupational-safety/medical-care/medical-examination-of-employees"
+    | "/occupational-safety/medical-care/tips"
+    | "/occupational-safety/medical-care/vaccinations"
+    | "/parent-forum/admission-policy/grade-1"
+    | "/parent-forum/admission-policy/grade-2-9"
+    | "/social-and-psychological-service/practical-psychologist/annual-work-plan"
+    | "/social-and-psychological-service/practical-psychologist/hotline-numbers"
+    | "/social-and-psychological-service/practical-psychologist/regulatory-documents"
+    | "/social-and-psychological-service/practical-psychologist/resilience-center"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-parents"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-pupils"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-teachers"
+    | "/social-and-psychological-service/social-pedagogue/annual-work-plan"
+    | "/social-and-psychological-service/social-pedagogue/hotline-numbers"
+    | "/social-and-psychological-service/social-pedagogue/information-asc"
+    | "/social-and-psychological-service/social-pedagogue/regulatory-documents"
+    | "/social-and-psychological-service/social-pedagogue/safe-internet"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-parents"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-teachers"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families"
+    | "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood"
+    | "/social-and-psychological-service/speech-therapist/annual-work-plan"
+    | "/social-and-psychological-service/speech-therapist/institution-assignments"
+    | "/social-and-psychological-service/speech-therapist/regulatory-documents"
+    | "/social-and-psychological-service/speech-therapist/tips-for-parents"
+    | "/social-and-psychological-service/speech-therapist/tips-for-pupils"
+    | "/album"
+    | "/educational-process/gifted-pupils"
+    | "/educational-work/ca-primrose"
+    | "/educational-work/career-guidance"
+    | "/educational-work/falcon-dzhura"
+    | "/educational-work/national-and-patriotic-education"
+    | "/educational-work/safe-educational-environment"
+    | "/occupational-safety/covid-19"
+    | "/occupational-safety/meals"
+    | "/occupational-safety/medical-care"
+    | "/social-and-psychological-service/practical-psychologist"
+    | "/social-and-psychological-service/social-pedagogue"
+    | "/social-and-psychological-service/speech-therapist"
+    | "/posts/$type/$id"
+    | "/educational-work/ca-primrose/news/$id"
+    | "/educational-work/career-guidance/news/$id"
+    | "/educational-work/falcon-dzhura/news/$id"
+    | "/posts/$type"
+    | "/educational-work/ca-primrose/news"
+    | "/educational-work/career-guidance/news"
+    | "/educational-work/falcon-dzhura/news"
+    | "/api/github/sha/$repo/$sha";
   id:
-    | '__root__'
-    | '/(main)'
-    | '/educational-process'
-    | '/educational-work'
-    | '/library'
-    | '/ma-natural-math'
-    | '/ma-primary'
-    | '/ma-social-humanitarian'
-    | '/methodical-office'
-    | '/occupational-safety'
-    | '/parent-forum'
-    | '/project-activity'
-    | '/social-and-psychological-service'
-    | '/(main)/about'
-    | '/(main)/album'
-    | '/(main)/budget-funds'
-    | '/(main)/distance-learning'
-    | '/(main)/energy-efficiency'
-    | '/(main)/feedback'
-    | '/(main)/graduates'
-    | '/(main)/history'
-    | '/(main)/informant-letters'
-    | '/(main)/meetings-with-director'
-    | '/(main)/methodological-organizational-meetings'
-    | '/(main)/needs'
-    | '/(main)/non-budget-funds'
-    | '/(main)/parent-committee'
-    | '/(main)/pedagogical-councils'
-    | '/(main)/public-info'
-    | '/(main)/regulatory-documents'
-    | '/(main)/sitemap'
-    | '/(main)/staff'
-    | '/(main)/textbooks'
-    | '/educational-process/class-distribution'
-    | '/educational-process/class-period'
-    | '/educational-process/competition-regulations'
-    | '/educational-process/educational-programs'
-    | '/educational-process/enrollment-transfers-graduation'
-    | '/educational-process/evaluation-criteria'
-    | '/educational-process/instructional-methodological-recommendations'
-    | '/educational-process/pupils-performance-monitoring'
-    | '/educational-process/results-of-textbook-selection'
-    | '/educational-process/sitemap'
-    | '/educational-process/subject-weeks'
-    | '/educational-process/work-plan'
-    | '/educational-work/annual-summary'
-    | '/educational-work/ma-class-teachers'
-    | '/educational-work/memorandum-of-cooperation'
-    | '/educational-work/parental-responsibility'
-    | '/educational-work/plan'
-    | '/educational-work/rainbow'
-    | '/educational-work/regulatory-documents'
-    | '/educational-work/safety-class'
-    | '/educational-work/sitemap'
-    | '/educational-work/year-of-statehood-in-key-dates'
-    | '/library/annual-plan'
-    | '/library/portfolio'
-    | '/ma-natural-math/internet-safety'
-    | '/ma-natural-math/meeting-minutes'
-    | '/ma-natural-math/meeting-topics'
-    | '/ma-natural-math/members'
-    | '/ma-natural-math/work-report'
-    | '/ma-primary/calendar-plan'
-    | '/ma-primary/meeting-minutes'
-    | '/ma-primary/meeting-topics'
-    | '/ma-primary/members'
-    | '/ma-primary/work-report'
-    | '/ma-social-humanitarian/meeting-minutes'
-    | '/ma-social-humanitarian/members'
-    | '/ma-social-humanitarian/work-report'
-    | '/methodical-office/methodical-work'
-    | '/methodical-office/organization-of-methodical-work'
-    | '/methodical-office/recommendations'
-    | '/methodical-office/teachers-methodological-achievements'
-    | '/occupational-safety/documentation'
-    | '/occupational-safety/health-and-hygiene-standards'
-    | '/occupational-safety/health-and-safety-action-plan'
-    | '/occupational-safety/procedure-for-educational-staff-and-participants-accident'
-    | '/occupational-safety/regulatory-documents'
-    | '/occupational-safety/rules-of-conduct'
-    | '/occupational-safety/safety-guide'
-    | '/occupational-safety/sanitary-regulations'
-    | '/occupational-safety/shelter'
-    | '/occupational-safety/sitemap'
-    | '/parent-forum/50-essential-tasks-for-school-preparation'
-    | '/parent-forum/about-personal-data-protection'
-    | '/parent-forum/access-control'
-    | '/parent-forum/access-rules'
-    | '/parent-forum/developmental-age-norms'
-    | '/parent-forum/preparing-5-year-olds-for-school'
-    | '/parent-forum/sitemap'
-    | '/parent-forum/tips-for-parents'
-    | '/social-and-psychological-service/sitemap'
-    | '/(main)/'
-    | '/educational-process/'
-    | '/educational-work/'
-    | '/library/'
-    | '/ma-natural-math/'
-    | '/ma-primary/'
-    | '/ma-social-humanitarian/'
-    | '/methodical-office/'
-    | '/occupational-safety/'
-    | '/parent-forum/'
-    | '/social-and-psychological-service/'
-    | '/(main)/achievements/pupil'
-    | '/(main)/achievements/school'
-    | '/(main)/achievements/school-pride'
-    | '/(main)/achievements/teacher'
-    | '/(main)/album/$id'
-    | '/(main)/posts/$type'
-    | '/educational-process/gifted-pupils/scientific-research-work'
-    | '/educational-work/ca-primrose/charter'
-    | '/educational-work/ca-primrose/conditions-for-effectiveness'
-    | '/educational-work/ca-primrose/directions'
-    | '/educational-work/ca-primrose/news'
-    | '/educational-work/ca-primrose/presentations'
-    | '/educational-work/ca-primrose/rules'
-    | '/educational-work/ca-primrose/structure'
-    | '/educational-work/career-guidance/new-challenges-and-prospects'
-    | '/educational-work/career-guidance/news'
-    | '/educational-work/career-guidance/student-career-guidance-card'
-    | '/educational-work/career-guidance/useful-information'
-    | '/educational-work/falcon-dzhura/guidelines'
-    | '/educational-work/falcon-dzhura/news'
-    | '/educational-work/falcon-dzhura/patrols'
-    | '/educational-work/falcon-dzhura/regulation'
-    | '/educational-work/falcon-dzhura/terms'
-    | '/educational-work/national-and-patriotic-education/action-plans'
-    | '/educational-work/national-and-patriotic-education/heroes-live-forever'
-    | '/educational-work/national-and-patriotic-education/regulatory-documents'
-    | '/educational-work/national-and-patriotic-education/report'
-    | '/educational-work/safe-educational-environment/bullying-prevention-and-response'
-    | '/educational-work/safe-educational-environment/information-digest'
-    | '/educational-work/safe-educational-environment/regulatory-documents'
-    | '/ma-primary/methodological-achievements/certificates'
-    | '/ma-primary/methodological-achievements/educational-activities'
-    | '/ma-primary/methodological-achievements/pupils-work'
-    | '/methodical-office/methodical-council/committee-members'
-    | '/methodical-office/methodical-council/regulatory-documents'
-    | '/methodical-office/methodical-council/work-plan'
-    | '/methodical-office/teacher-certification/indicative-professional-development-plan'
-    | '/methodical-office/teacher-certification/lists-of-teachers-under-certification'
-    | '/methodical-office/teacher-certification/long-term-plan'
-    | '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff'
-    | '/methodical-office/teacher-certification/regulatory-documents'
-    | '/occupational-safety/civil-protection/access-control'
-    | '/occupational-safety/civil-protection/access-rules'
-    | '/occupational-safety/civil-protection/evacuation'
-    | '/occupational-safety/civil-protection/hostage-taking'
-    | '/occupational-safety/civil-protection/learn-to-survive'
-    | '/occupational-safety/civil-protection/mine-safety'
-    | '/occupational-safety/civil-protection/population-actions-during-evacuation'
-    | '/occupational-safety/civil-protection/regulatory-documents'
-    | '/occupational-safety/civil-protection/safety-abc'
-    | '/occupational-safety/civil-protection/safety-guide'
-    | '/occupational-safety/civil-protection/sesu'
-    | '/occupational-safety/covid-19/algorithm-of-actions'
-    | '/occupational-safety/covid-19/prevention'
-    | '/occupational-safety/covid-19/reminder-for-parents'
-    | '/occupational-safety/covid-19/reminder-for-school-staff'
-    | '/occupational-safety/meals/regulatory-documents'
-    | '/occupational-safety/meals/useful-tips'
-    | '/occupational-safety/medical-care/medical-examination-of-employees'
-    | '/occupational-safety/medical-care/tips'
-    | '/occupational-safety/medical-care/vaccinations'
-    | '/parent-forum/admission-policy/grade-1'
-    | '/parent-forum/admission-policy/grade-2-9'
-    | '/social-and-psychological-service/practical-psychologist/annual-work-plan'
-    | '/social-and-psychological-service/practical-psychologist/hotline-numbers'
-    | '/social-and-psychological-service/practical-psychologist/regulatory-documents'
-    | '/social-and-psychological-service/practical-psychologist/resilience-center'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-parents'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-pupils'
-    | '/social-and-psychological-service/practical-psychologist/tips-for-teachers'
-    | '/social-and-psychological-service/social-pedagogue/annual-work-plan'
-    | '/social-and-psychological-service/social-pedagogue/hotline-numbers'
-    | '/social-and-psychological-service/social-pedagogue/information-asc'
-    | '/social-and-psychological-service/social-pedagogue/regulatory-documents'
-    | '/social-and-psychological-service/social-pedagogue/safe-internet'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-parents'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-teachers'
-    | '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families'
-    | '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood'
-    | '/social-and-psychological-service/speech-therapist/annual-work-plan'
-    | '/social-and-psychological-service/speech-therapist/institution-assignments'
-    | '/social-and-psychological-service/speech-therapist/regulatory-documents'
-    | '/social-and-psychological-service/speech-therapist/tips-for-parents'
-    | '/social-and-psychological-service/speech-therapist/tips-for-pupils'
-    | '/(main)/album/'
-    | '/educational-process/gifted-pupils/'
-    | '/educational-work/ca-primrose/'
-    | '/educational-work/career-guidance/'
-    | '/educational-work/falcon-dzhura/'
-    | '/educational-work/national-and-patriotic-education/'
-    | '/educational-work/safe-educational-environment/'
-    | '/occupational-safety/covid-19/'
-    | '/occupational-safety/meals/'
-    | '/occupational-safety/medical-care/'
-    | '/social-and-psychological-service/practical-psychologist/'
-    | '/social-and-psychological-service/social-pedagogue/'
-    | '/social-and-psychological-service/speech-therapist/'
-    | '/(main)/posts/$type/$id'
-    | '/educational-work/ca-primrose/news/$id'
-    | '/educational-work/career-guidance/news/$id'
-    | '/educational-work/falcon-dzhura/news/$id'
-    | '/(main)/posts/$type/'
-    | '/educational-work/ca-primrose/news/'
-    | '/educational-work/career-guidance/news/'
-    | '/educational-work/falcon-dzhura/news/'
-    | '/api/github/sha/$repo/$sha'
-  fileRoutesById: FileRoutesById
+    | "__root__"
+    | "/(main)"
+    | "/educational-process"
+    | "/educational-work"
+    | "/library"
+    | "/ma-natural-math"
+    | "/ma-primary"
+    | "/ma-social-humanitarian"
+    | "/methodical-office"
+    | "/occupational-safety"
+    | "/parent-forum"
+    | "/project-activity"
+    | "/social-and-psychological-service"
+    | "/(main)/about"
+    | "/(main)/album"
+    | "/(main)/budget-funds"
+    | "/(main)/distance-learning"
+    | "/(main)/energy-efficiency"
+    | "/(main)/feedback"
+    | "/(main)/graduates"
+    | "/(main)/history"
+    | "/(main)/informant-letters"
+    | "/(main)/meetings-with-director"
+    | "/(main)/methodological-organizational-meetings"
+    | "/(main)/needs"
+    | "/(main)/non-budget-funds"
+    | "/(main)/parent-committee"
+    | "/(main)/pedagogical-councils"
+    | "/(main)/public-info"
+    | "/(main)/regulatory-documents"
+    | "/(main)/sitemap"
+    | "/(main)/staff"
+    | "/(main)/textbooks"
+    | "/educational-process/class-distribution"
+    | "/educational-process/class-period"
+    | "/educational-process/competition-regulations"
+    | "/educational-process/educational-programs"
+    | "/educational-process/enrollment-transfers-graduation"
+    | "/educational-process/evaluation-criteria"
+    | "/educational-process/instructional-methodological-recommendations"
+    | "/educational-process/pupils-performance-monitoring"
+    | "/educational-process/results-of-textbook-selection"
+    | "/educational-process/sitemap"
+    | "/educational-process/subject-weeks"
+    | "/educational-process/work-plan"
+    | "/educational-work/annual-summary"
+    | "/educational-work/ma-class-teachers"
+    | "/educational-work/memorandum-of-cooperation"
+    | "/educational-work/parental-responsibility"
+    | "/educational-work/plan"
+    | "/educational-work/rainbow"
+    | "/educational-work/regulatory-documents"
+    | "/educational-work/safety-class"
+    | "/educational-work/sitemap"
+    | "/educational-work/year-of-statehood-in-key-dates"
+    | "/library/annual-plan"
+    | "/library/portfolio"
+    | "/ma-natural-math/internet-safety"
+    | "/ma-natural-math/meeting-minutes"
+    | "/ma-natural-math/meeting-topics"
+    | "/ma-natural-math/members"
+    | "/ma-natural-math/work-report"
+    | "/ma-primary/calendar-plan"
+    | "/ma-primary/meeting-minutes"
+    | "/ma-primary/meeting-topics"
+    | "/ma-primary/members"
+    | "/ma-primary/work-report"
+    | "/ma-social-humanitarian/meeting-minutes"
+    | "/ma-social-humanitarian/members"
+    | "/ma-social-humanitarian/work-report"
+    | "/methodical-office/methodical-work"
+    | "/methodical-office/organization-of-methodical-work"
+    | "/methodical-office/recommendations"
+    | "/methodical-office/teachers-methodological-achievements"
+    | "/occupational-safety/documentation"
+    | "/occupational-safety/health-and-hygiene-standards"
+    | "/occupational-safety/health-and-safety-action-plan"
+    | "/occupational-safety/procedure-for-educational-staff-and-participants-accident"
+    | "/occupational-safety/regulatory-documents"
+    | "/occupational-safety/rules-of-conduct"
+    | "/occupational-safety/safety-guide"
+    | "/occupational-safety/sanitary-regulations"
+    | "/occupational-safety/shelter"
+    | "/occupational-safety/sitemap"
+    | "/parent-forum/50-essential-tasks-for-school-preparation"
+    | "/parent-forum/about-personal-data-protection"
+    | "/parent-forum/access-control"
+    | "/parent-forum/access-rules"
+    | "/parent-forum/developmental-age-norms"
+    | "/parent-forum/preparing-5-year-olds-for-school"
+    | "/parent-forum/sitemap"
+    | "/parent-forum/tips-for-parents"
+    | "/social-and-psychological-service/sitemap"
+    | "/(main)/"
+    | "/educational-process/"
+    | "/educational-work/"
+    | "/library/"
+    | "/ma-natural-math/"
+    | "/ma-primary/"
+    | "/ma-social-humanitarian/"
+    | "/methodical-office/"
+    | "/occupational-safety/"
+    | "/parent-forum/"
+    | "/social-and-psychological-service/"
+    | "/(main)/achievements/pupil"
+    | "/(main)/achievements/school"
+    | "/(main)/achievements/school-pride"
+    | "/(main)/achievements/teacher"
+    | "/(main)/album/$id"
+    | "/(main)/posts/$type"
+    | "/educational-process/gifted-pupils/scientific-research-work"
+    | "/educational-work/ca-primrose/charter"
+    | "/educational-work/ca-primrose/conditions-for-effectiveness"
+    | "/educational-work/ca-primrose/directions"
+    | "/educational-work/ca-primrose/news"
+    | "/educational-work/ca-primrose/presentations"
+    | "/educational-work/ca-primrose/rules"
+    | "/educational-work/ca-primrose/structure"
+    | "/educational-work/career-guidance/new-challenges-and-prospects"
+    | "/educational-work/career-guidance/news"
+    | "/educational-work/career-guidance/student-career-guidance-card"
+    | "/educational-work/career-guidance/useful-information"
+    | "/educational-work/falcon-dzhura/guidelines"
+    | "/educational-work/falcon-dzhura/news"
+    | "/educational-work/falcon-dzhura/patrols"
+    | "/educational-work/falcon-dzhura/regulation"
+    | "/educational-work/falcon-dzhura/terms"
+    | "/educational-work/national-and-patriotic-education/action-plans"
+    | "/educational-work/national-and-patriotic-education/heroes-live-forever"
+    | "/educational-work/national-and-patriotic-education/regulatory-documents"
+    | "/educational-work/national-and-patriotic-education/report"
+    | "/educational-work/safe-educational-environment/bullying-prevention-and-response"
+    | "/educational-work/safe-educational-environment/information-digest"
+    | "/educational-work/safe-educational-environment/regulatory-documents"
+    | "/ma-primary/methodological-achievements/certificates"
+    | "/ma-primary/methodological-achievements/educational-activities"
+    | "/ma-primary/methodological-achievements/pupils-work"
+    | "/methodical-office/methodical-council/committee-members"
+    | "/methodical-office/methodical-council/regulatory-documents"
+    | "/methodical-office/methodical-council/work-plan"
+    | "/methodical-office/teacher-certification/indicative-professional-development-plan"
+    | "/methodical-office/teacher-certification/lists-of-teachers-under-certification"
+    | "/methodical-office/teacher-certification/long-term-plan"
+    | "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff"
+    | "/methodical-office/teacher-certification/regulatory-documents"
+    | "/occupational-safety/civil-protection/access-control"
+    | "/occupational-safety/civil-protection/access-rules"
+    | "/occupational-safety/civil-protection/evacuation"
+    | "/occupational-safety/civil-protection/hostage-taking"
+    | "/occupational-safety/civil-protection/learn-to-survive"
+    | "/occupational-safety/civil-protection/mine-safety"
+    | "/occupational-safety/civil-protection/population-actions-during-evacuation"
+    | "/occupational-safety/civil-protection/regulatory-documents"
+    | "/occupational-safety/civil-protection/safety-abc"
+    | "/occupational-safety/civil-protection/safety-guide"
+    | "/occupational-safety/civil-protection/sesu"
+    | "/occupational-safety/covid-19/algorithm-of-actions"
+    | "/occupational-safety/covid-19/prevention"
+    | "/occupational-safety/covid-19/reminder-for-parents"
+    | "/occupational-safety/covid-19/reminder-for-school-staff"
+    | "/occupational-safety/meals/regulatory-documents"
+    | "/occupational-safety/meals/useful-tips"
+    | "/occupational-safety/medical-care/medical-examination-of-employees"
+    | "/occupational-safety/medical-care/tips"
+    | "/occupational-safety/medical-care/vaccinations"
+    | "/parent-forum/admission-policy/grade-1"
+    | "/parent-forum/admission-policy/grade-2-9"
+    | "/social-and-psychological-service/practical-psychologist/annual-work-plan"
+    | "/social-and-psychological-service/practical-psychologist/hotline-numbers"
+    | "/social-and-psychological-service/practical-psychologist/regulatory-documents"
+    | "/social-and-psychological-service/practical-psychologist/resilience-center"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-parents"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-pupils"
+    | "/social-and-psychological-service/practical-psychologist/tips-for-teachers"
+    | "/social-and-psychological-service/social-pedagogue/annual-work-plan"
+    | "/social-and-psychological-service/social-pedagogue/hotline-numbers"
+    | "/social-and-psychological-service/social-pedagogue/information-asc"
+    | "/social-and-psychological-service/social-pedagogue/regulatory-documents"
+    | "/social-and-psychological-service/social-pedagogue/safe-internet"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-parents"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-teachers"
+    | "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families"
+    | "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood"
+    | "/social-and-psychological-service/speech-therapist/annual-work-plan"
+    | "/social-and-psychological-service/speech-therapist/institution-assignments"
+    | "/social-and-psychological-service/speech-therapist/regulatory-documents"
+    | "/social-and-psychological-service/speech-therapist/tips-for-parents"
+    | "/social-and-psychological-service/speech-therapist/tips-for-pupils"
+    | "/(main)/album/"
+    | "/educational-process/gifted-pupils/"
+    | "/educational-work/ca-primrose/"
+    | "/educational-work/career-guidance/"
+    | "/educational-work/falcon-dzhura/"
+    | "/educational-work/national-and-patriotic-education/"
+    | "/educational-work/safe-educational-environment/"
+    | "/occupational-safety/covid-19/"
+    | "/occupational-safety/meals/"
+    | "/occupational-safety/medical-care/"
+    | "/social-and-psychological-service/practical-psychologist/"
+    | "/social-and-psychological-service/social-pedagogue/"
+    | "/social-and-psychological-service/speech-therapist/"
+    | "/(main)/posts/$type/$id"
+    | "/educational-work/ca-primrose/news/$id"
+    | "/educational-work/career-guidance/news/$id"
+    | "/educational-work/falcon-dzhura/news/$id"
+    | "/(main)/posts/$type/"
+    | "/educational-work/ca-primrose/news/"
+    | "/educational-work/career-guidance/news/"
+    | "/educational-work/falcon-dzhura/news/"
+    | "/api/github/sha/$repo/$sha";
+  fileRoutesById: FileRoutesById;
 }
 export interface RootRouteChildren {
-  mainRouteRoute: typeof mainRouteRouteWithChildren
-  EducationalProcessRouteRoute: typeof EducationalProcessRouteRouteWithChildren
-  EducationalWorkRouteRoute: typeof EducationalWorkRouteRouteWithChildren
-  LibraryRouteRoute: typeof LibraryRouteRouteWithChildren
-  MaNaturalMathRouteRoute: typeof MaNaturalMathRouteRouteWithChildren
-  MaPrimaryRouteRoute: typeof MaPrimaryRouteRouteWithChildren
-  MaSocialHumanitarianRouteRoute: typeof MaSocialHumanitarianRouteRouteWithChildren
-  MethodicalOfficeRouteRoute: typeof MethodicalOfficeRouteRouteWithChildren
-  OccupationalSafetyRouteRoute: typeof OccupationalSafetyRouteRouteWithChildren
-  ParentForumRouteRoute: typeof ParentForumRouteRouteWithChildren
-  ProjectActivityRouteRoute: typeof ProjectActivityRouteRoute
-  SocialAndPsychologicalServiceRouteRoute: typeof SocialAndPsychologicalServiceRouteRouteWithChildren
-  ApiGithubShaRepoShaRoute: typeof ApiGithubShaRepoShaRoute
+  mainRouteRoute: typeof mainRouteRouteWithChildren;
+  EducationalProcessRouteRoute: typeof EducationalProcessRouteRouteWithChildren;
+  EducationalWorkRouteRoute: typeof EducationalWorkRouteRouteWithChildren;
+  LibraryRouteRoute: typeof LibraryRouteRouteWithChildren;
+  MaNaturalMathRouteRoute: typeof MaNaturalMathRouteRouteWithChildren;
+  MaPrimaryRouteRoute: typeof MaPrimaryRouteRouteWithChildren;
+  MaSocialHumanitarianRouteRoute: typeof MaSocialHumanitarianRouteRouteWithChildren;
+  MethodicalOfficeRouteRoute: typeof MethodicalOfficeRouteRouteWithChildren;
+  OccupationalSafetyRouteRoute: typeof OccupationalSafetyRouteRouteWithChildren;
+  ParentForumRouteRoute: typeof ParentForumRouteRouteWithChildren;
+  ProjectActivityRouteRoute: typeof ProjectActivityRouteRoute;
+  SocialAndPsychologicalServiceRouteRoute: typeof SocialAndPsychologicalServiceRouteRouteWithChildren;
+  ApiGithubShaRepoShaRoute: typeof ApiGithubShaRepoShaRoute;
 }
 
-declare module '@tanstack/react-router' {
+declare module "@tanstack/react-router" {
   interface FileRoutesByPath {
-    '/(main)': {
-      id: '/(main)'
-      path: ''
-      fullPath: '/'
-      preLoaderRoute: typeof mainRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/educational-process': {
-      id: '/educational-process'
-      path: '/educational-process'
-      fullPath: '/educational-process'
-      preLoaderRoute: typeof EducationalProcessRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/educational-work': {
-      id: '/educational-work'
-      path: '/educational-work'
-      fullPath: '/educational-work'
-      preLoaderRoute: typeof EducationalWorkRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/library': {
-      id: '/library'
-      path: '/library'
-      fullPath: '/library'
-      preLoaderRoute: typeof LibraryRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ma-natural-math': {
-      id: '/ma-natural-math'
-      path: '/ma-natural-math'
-      fullPath: '/ma-natural-math'
-      preLoaderRoute: typeof MaNaturalMathRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ma-primary': {
-      id: '/ma-primary'
-      path: '/ma-primary'
-      fullPath: '/ma-primary'
-      preLoaderRoute: typeof MaPrimaryRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ma-social-humanitarian': {
-      id: '/ma-social-humanitarian'
-      path: '/ma-social-humanitarian'
-      fullPath: '/ma-social-humanitarian'
-      preLoaderRoute: typeof MaSocialHumanitarianRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/methodical-office': {
-      id: '/methodical-office'
-      path: '/methodical-office'
-      fullPath: '/methodical-office'
-      preLoaderRoute: typeof MethodicalOfficeRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/occupational-safety': {
-      id: '/occupational-safety'
-      path: '/occupational-safety'
-      fullPath: '/occupational-safety'
-      preLoaderRoute: typeof OccupationalSafetyRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/parent-forum': {
-      id: '/parent-forum'
-      path: '/parent-forum'
-      fullPath: '/parent-forum'
-      preLoaderRoute: typeof ParentForumRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/project-activity': {
-      id: '/project-activity'
-      path: '/project-activity'
-      fullPath: '/project-activity'
-      preLoaderRoute: typeof ProjectActivityRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/social-and-psychological-service': {
-      id: '/social-and-psychological-service'
-      path: '/social-and-psychological-service'
-      fullPath: '/social-and-psychological-service'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceRouteRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/(main)/': {
-      id: '/(main)/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof mainIndexRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/about': {
-      id: '/(main)/about'
-      path: '/about'
-      fullPath: '/about'
-      preLoaderRoute: typeof mainAboutRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/album': {
-      id: '/(main)/album'
-      path: '/album'
-      fullPath: '/album'
-      preLoaderRoute: typeof mainAlbumRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/budget-funds': {
-      id: '/(main)/budget-funds'
-      path: '/budget-funds'
-      fullPath: '/budget-funds'
-      preLoaderRoute: typeof mainBudgetFundsRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/distance-learning': {
-      id: '/(main)/distance-learning'
-      path: '/distance-learning'
-      fullPath: '/distance-learning'
-      preLoaderRoute: typeof mainDistanceLearningRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/energy-efficiency': {
-      id: '/(main)/energy-efficiency'
-      path: '/energy-efficiency'
-      fullPath: '/energy-efficiency'
-      preLoaderRoute: typeof mainEnergyEfficiencyRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/feedback': {
-      id: '/(main)/feedback'
-      path: '/feedback'
-      fullPath: '/feedback'
-      preLoaderRoute: typeof mainFeedbackRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/graduates': {
-      id: '/(main)/graduates'
-      path: '/graduates'
-      fullPath: '/graduates'
-      preLoaderRoute: typeof mainGraduatesRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/history': {
-      id: '/(main)/history'
-      path: '/history'
-      fullPath: '/history'
-      preLoaderRoute: typeof mainHistoryRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/informant-letters': {
-      id: '/(main)/informant-letters'
-      path: '/informant-letters'
-      fullPath: '/informant-letters'
-      preLoaderRoute: typeof mainInformantLettersRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/meetings-with-director': {
-      id: '/(main)/meetings-with-director'
-      path: '/meetings-with-director'
-      fullPath: '/meetings-with-director'
-      preLoaderRoute: typeof mainMeetingsWithDirectorRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/methodological-organizational-meetings': {
-      id: '/(main)/methodological-organizational-meetings'
-      path: '/methodological-organizational-meetings'
-      fullPath: '/methodological-organizational-meetings'
-      preLoaderRoute: typeof mainMethodologicalOrganizationalMeetingsRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/needs': {
-      id: '/(main)/needs'
-      path: '/needs'
-      fullPath: '/needs'
-      preLoaderRoute: typeof mainNeedsRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/non-budget-funds': {
-      id: '/(main)/non-budget-funds'
-      path: '/non-budget-funds'
-      fullPath: '/non-budget-funds'
-      preLoaderRoute: typeof mainNonBudgetFundsRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/parent-committee': {
-      id: '/(main)/parent-committee'
-      path: '/parent-committee'
-      fullPath: '/parent-committee'
-      preLoaderRoute: typeof mainParentCommitteeRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/pedagogical-councils': {
-      id: '/(main)/pedagogical-councils'
-      path: '/pedagogical-councils'
-      fullPath: '/pedagogical-councils'
-      preLoaderRoute: typeof mainPedagogicalCouncilsRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/public-info': {
-      id: '/(main)/public-info'
-      path: '/public-info'
-      fullPath: '/public-info'
-      preLoaderRoute: typeof mainPublicInfoRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/regulatory-documents': {
-      id: '/(main)/regulatory-documents'
-      path: '/regulatory-documents'
-      fullPath: '/regulatory-documents'
-      preLoaderRoute: typeof mainRegulatoryDocumentsRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/sitemap': {
-      id: '/(main)/sitemap'
-      path: '/sitemap'
-      fullPath: '/sitemap'
-      preLoaderRoute: typeof mainSitemapRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/staff': {
-      id: '/(main)/staff'
-      path: '/staff'
-      fullPath: '/staff'
-      preLoaderRoute: typeof mainStaffRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/textbooks': {
-      id: '/(main)/textbooks'
-      path: '/textbooks'
-      fullPath: '/textbooks'
-      preLoaderRoute: typeof mainTextbooksRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/educational-process/': {
-      id: '/educational-process/'
-      path: '/'
-      fullPath: '/educational-process/'
-      preLoaderRoute: typeof EducationalProcessIndexRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/class-distribution': {
-      id: '/educational-process/class-distribution'
-      path: '/class-distribution'
-      fullPath: '/educational-process/class-distribution'
-      preLoaderRoute: typeof EducationalProcessClassDistributionRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/class-period': {
-      id: '/educational-process/class-period'
-      path: '/class-period'
-      fullPath: '/educational-process/class-period'
-      preLoaderRoute: typeof EducationalProcessClassPeriodRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/competition-regulations': {
-      id: '/educational-process/competition-regulations'
-      path: '/competition-regulations'
-      fullPath: '/educational-process/competition-regulations'
-      preLoaderRoute: typeof EducationalProcessCompetitionRegulationsRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/educational-programs': {
-      id: '/educational-process/educational-programs'
-      path: '/educational-programs'
-      fullPath: '/educational-process/educational-programs'
-      preLoaderRoute: typeof EducationalProcessEducationalProgramsRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/enrollment-transfers-graduation': {
-      id: '/educational-process/enrollment-transfers-graduation'
-      path: '/enrollment-transfers-graduation'
-      fullPath: '/educational-process/enrollment-transfers-graduation'
-      preLoaderRoute: typeof EducationalProcessEnrollmentTransfersGraduationRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/evaluation-criteria': {
-      id: '/educational-process/evaluation-criteria'
-      path: '/evaluation-criteria'
-      fullPath: '/educational-process/evaluation-criteria'
-      preLoaderRoute: typeof EducationalProcessEvaluationCriteriaRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/instructional-methodological-recommendations': {
-      id: '/educational-process/instructional-methodological-recommendations'
-      path: '/instructional-methodological-recommendations'
-      fullPath: '/educational-process/instructional-methodological-recommendations'
-      preLoaderRoute: typeof EducationalProcessInstructionalMethodologicalRecommendationsRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/pupils-performance-monitoring': {
-      id: '/educational-process/pupils-performance-monitoring'
-      path: '/pupils-performance-monitoring'
-      fullPath: '/educational-process/pupils-performance-monitoring'
-      preLoaderRoute: typeof EducationalProcessPupilsPerformanceMonitoringRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/results-of-textbook-selection': {
-      id: '/educational-process/results-of-textbook-selection'
-      path: '/results-of-textbook-selection'
-      fullPath: '/educational-process/results-of-textbook-selection'
-      preLoaderRoute: typeof EducationalProcessResultsOfTextbookSelectionRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/sitemap': {
-      id: '/educational-process/sitemap'
-      path: '/sitemap'
-      fullPath: '/educational-process/sitemap'
-      preLoaderRoute: typeof EducationalProcessSitemapRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/subject-weeks': {
-      id: '/educational-process/subject-weeks'
-      path: '/subject-weeks'
-      fullPath: '/educational-process/subject-weeks'
-      preLoaderRoute: typeof EducationalProcessSubjectWeeksRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/work-plan': {
-      id: '/educational-process/work-plan'
-      path: '/work-plan'
-      fullPath: '/educational-process/work-plan'
-      preLoaderRoute: typeof EducationalProcessWorkPlanRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-work/': {
-      id: '/educational-work/'
-      path: '/'
-      fullPath: '/educational-work/'
-      preLoaderRoute: typeof EducationalWorkIndexRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/annual-summary': {
-      id: '/educational-work/annual-summary'
-      path: '/annual-summary'
-      fullPath: '/educational-work/annual-summary'
-      preLoaderRoute: typeof EducationalWorkAnnualSummaryRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ma-class-teachers': {
-      id: '/educational-work/ma-class-teachers'
-      path: '/ma-class-teachers'
-      fullPath: '/educational-work/ma-class-teachers'
-      preLoaderRoute: typeof EducationalWorkMaClassTeachersRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/memorandum-of-cooperation': {
-      id: '/educational-work/memorandum-of-cooperation'
-      path: '/memorandum-of-cooperation'
-      fullPath: '/educational-work/memorandum-of-cooperation'
-      preLoaderRoute: typeof EducationalWorkMemorandumOfCooperationRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/parental-responsibility': {
-      id: '/educational-work/parental-responsibility'
-      path: '/parental-responsibility'
-      fullPath: '/educational-work/parental-responsibility'
-      preLoaderRoute: typeof EducationalWorkParentalResponsibilityRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/plan': {
-      id: '/educational-work/plan'
-      path: '/plan'
-      fullPath: '/educational-work/plan'
-      preLoaderRoute: typeof EducationalWorkPlanRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/rainbow': {
-      id: '/educational-work/rainbow'
-      path: '/rainbow'
-      fullPath: '/educational-work/rainbow'
-      preLoaderRoute: typeof EducationalWorkRainbowRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/regulatory-documents': {
-      id: '/educational-work/regulatory-documents'
-      path: '/regulatory-documents'
-      fullPath: '/educational-work/regulatory-documents'
-      preLoaderRoute: typeof EducationalWorkRegulatoryDocumentsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/safety-class': {
-      id: '/educational-work/safety-class'
-      path: '/safety-class'
-      fullPath: '/educational-work/safety-class'
-      preLoaderRoute: typeof EducationalWorkSafetyClassRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/sitemap': {
-      id: '/educational-work/sitemap'
-      path: '/sitemap'
-      fullPath: '/educational-work/sitemap'
-      preLoaderRoute: typeof EducationalWorkSitemapRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/year-of-statehood-in-key-dates': {
-      id: '/educational-work/year-of-statehood-in-key-dates'
-      path: '/year-of-statehood-in-key-dates'
-      fullPath: '/educational-work/year-of-statehood-in-key-dates'
-      preLoaderRoute: typeof EducationalWorkYearOfStatehoodInKeyDatesRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/library/': {
-      id: '/library/'
-      path: '/'
-      fullPath: '/library/'
-      preLoaderRoute: typeof LibraryIndexRouteImport
-      parentRoute: typeof LibraryRouteRoute
-    }
-    '/library/annual-plan': {
-      id: '/library/annual-plan'
-      path: '/annual-plan'
-      fullPath: '/library/annual-plan'
-      preLoaderRoute: typeof LibraryAnnualPlanRouteImport
-      parentRoute: typeof LibraryRouteRoute
-    }
-    '/library/portfolio': {
-      id: '/library/portfolio'
-      path: '/portfolio'
-      fullPath: '/library/portfolio'
-      preLoaderRoute: typeof LibraryPortfolioRouteImport
-      parentRoute: typeof LibraryRouteRoute
-    }
-    '/ma-natural-math/': {
-      id: '/ma-natural-math/'
-      path: '/'
-      fullPath: '/ma-natural-math/'
-      preLoaderRoute: typeof MaNaturalMathIndexRouteImport
-      parentRoute: typeof MaNaturalMathRouteRoute
-    }
-    '/ma-natural-math/internet-safety': {
-      id: '/ma-natural-math/internet-safety'
-      path: '/internet-safety'
-      fullPath: '/ma-natural-math/internet-safety'
-      preLoaderRoute: typeof MaNaturalMathInternetSafetyRouteImport
-      parentRoute: typeof MaNaturalMathRouteRoute
-    }
-    '/ma-natural-math/meeting-minutes': {
-      id: '/ma-natural-math/meeting-minutes'
-      path: '/meeting-minutes'
-      fullPath: '/ma-natural-math/meeting-minutes'
-      preLoaderRoute: typeof MaNaturalMathMeetingMinutesRouteImport
-      parentRoute: typeof MaNaturalMathRouteRoute
-    }
-    '/ma-natural-math/meeting-topics': {
-      id: '/ma-natural-math/meeting-topics'
-      path: '/meeting-topics'
-      fullPath: '/ma-natural-math/meeting-topics'
-      preLoaderRoute: typeof MaNaturalMathMeetingTopicsRouteImport
-      parentRoute: typeof MaNaturalMathRouteRoute
-    }
-    '/ma-natural-math/members': {
-      id: '/ma-natural-math/members'
-      path: '/members'
-      fullPath: '/ma-natural-math/members'
-      preLoaderRoute: typeof MaNaturalMathMembersRouteImport
-      parentRoute: typeof MaNaturalMathRouteRoute
-    }
-    '/ma-natural-math/work-report': {
-      id: '/ma-natural-math/work-report'
-      path: '/work-report'
-      fullPath: '/ma-natural-math/work-report'
-      preLoaderRoute: typeof MaNaturalMathWorkReportRouteImport
-      parentRoute: typeof MaNaturalMathRouteRoute
-    }
-    '/ma-primary/': {
-      id: '/ma-primary/'
-      path: '/'
-      fullPath: '/ma-primary/'
-      preLoaderRoute: typeof MaPrimaryIndexRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-primary/calendar-plan': {
-      id: '/ma-primary/calendar-plan'
-      path: '/calendar-plan'
-      fullPath: '/ma-primary/calendar-plan'
-      preLoaderRoute: typeof MaPrimaryCalendarPlanRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-primary/meeting-minutes': {
-      id: '/ma-primary/meeting-minutes'
-      path: '/meeting-minutes'
-      fullPath: '/ma-primary/meeting-minutes'
-      preLoaderRoute: typeof MaPrimaryMeetingMinutesRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-primary/meeting-topics': {
-      id: '/ma-primary/meeting-topics'
-      path: '/meeting-topics'
-      fullPath: '/ma-primary/meeting-topics'
-      preLoaderRoute: typeof MaPrimaryMeetingTopicsRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-primary/members': {
-      id: '/ma-primary/members'
-      path: '/members'
-      fullPath: '/ma-primary/members'
-      preLoaderRoute: typeof MaPrimaryMembersRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-primary/work-report': {
-      id: '/ma-primary/work-report'
-      path: '/work-report'
-      fullPath: '/ma-primary/work-report'
-      preLoaderRoute: typeof MaPrimaryWorkReportRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-social-humanitarian/': {
-      id: '/ma-social-humanitarian/'
-      path: '/'
-      fullPath: '/ma-social-humanitarian/'
-      preLoaderRoute: typeof MaSocialHumanitarianIndexRouteImport
-      parentRoute: typeof MaSocialHumanitarianRouteRoute
-    }
-    '/ma-social-humanitarian/meeting-minutes': {
-      id: '/ma-social-humanitarian/meeting-minutes'
-      path: '/meeting-minutes'
-      fullPath: '/ma-social-humanitarian/meeting-minutes'
-      preLoaderRoute: typeof MaSocialHumanitarianMeetingMinutesRouteImport
-      parentRoute: typeof MaSocialHumanitarianRouteRoute
-    }
-    '/ma-social-humanitarian/members': {
-      id: '/ma-social-humanitarian/members'
-      path: '/members'
-      fullPath: '/ma-social-humanitarian/members'
-      preLoaderRoute: typeof MaSocialHumanitarianMembersRouteImport
-      parentRoute: typeof MaSocialHumanitarianRouteRoute
-    }
-    '/ma-social-humanitarian/work-report': {
-      id: '/ma-social-humanitarian/work-report'
-      path: '/work-report'
-      fullPath: '/ma-social-humanitarian/work-report'
-      preLoaderRoute: typeof MaSocialHumanitarianWorkReportRouteImport
-      parentRoute: typeof MaSocialHumanitarianRouteRoute
-    }
-    '/methodical-office/': {
-      id: '/methodical-office/'
-      path: '/'
-      fullPath: '/methodical-office/'
-      preLoaderRoute: typeof MethodicalOfficeIndexRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/methodical-work': {
-      id: '/methodical-office/methodical-work'
-      path: '/methodical-work'
-      fullPath: '/methodical-office/methodical-work'
-      preLoaderRoute: typeof MethodicalOfficeMethodicalWorkRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/organization-of-methodical-work': {
-      id: '/methodical-office/organization-of-methodical-work'
-      path: '/organization-of-methodical-work'
-      fullPath: '/methodical-office/organization-of-methodical-work'
-      preLoaderRoute: typeof MethodicalOfficeOrganizationOfMethodicalWorkRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/recommendations': {
-      id: '/methodical-office/recommendations'
-      path: '/recommendations'
-      fullPath: '/methodical-office/recommendations'
-      preLoaderRoute: typeof MethodicalOfficeRecommendationsRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/teachers-methodological-achievements': {
-      id: '/methodical-office/teachers-methodological-achievements'
-      path: '/teachers-methodological-achievements'
-      fullPath: '/methodical-office/teachers-methodological-achievements'
-      preLoaderRoute: typeof MethodicalOfficeTeachersMethodologicalAchievementsRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/occupational-safety/': {
-      id: '/occupational-safety/'
-      path: '/'
-      fullPath: '/occupational-safety/'
-      preLoaderRoute: typeof OccupationalSafetyIndexRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/documentation': {
-      id: '/occupational-safety/documentation'
-      path: '/documentation'
-      fullPath: '/occupational-safety/documentation'
-      preLoaderRoute: typeof OccupationalSafetyDocumentationRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/health-and-hygiene-standards': {
-      id: '/occupational-safety/health-and-hygiene-standards'
-      path: '/health-and-hygiene-standards'
-      fullPath: '/occupational-safety/health-and-hygiene-standards'
-      preLoaderRoute: typeof OccupationalSafetyHealthAndHygieneStandardsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/health-and-safety-action-plan': {
-      id: '/occupational-safety/health-and-safety-action-plan'
-      path: '/health-and-safety-action-plan'
-      fullPath: '/occupational-safety/health-and-safety-action-plan'
-      preLoaderRoute: typeof OccupationalSafetyHealthAndSafetyActionPlanRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/procedure-for-educational-staff-and-participants-accident': {
-      id: '/occupational-safety/procedure-for-educational-staff-and-participants-accident'
-      path: '/procedure-for-educational-staff-and-participants-accident'
-      fullPath: '/occupational-safety/procedure-for-educational-staff-and-participants-accident'
-      preLoaderRoute: typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/regulatory-documents': {
-      id: '/occupational-safety/regulatory-documents'
-      path: '/regulatory-documents'
-      fullPath: '/occupational-safety/regulatory-documents'
-      preLoaderRoute: typeof OccupationalSafetyRegulatoryDocumentsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/rules-of-conduct': {
-      id: '/occupational-safety/rules-of-conduct'
-      path: '/rules-of-conduct'
-      fullPath: '/occupational-safety/rules-of-conduct'
-      preLoaderRoute: typeof OccupationalSafetyRulesOfConductRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/safety-guide': {
-      id: '/occupational-safety/safety-guide'
-      path: '/safety-guide'
-      fullPath: '/occupational-safety/safety-guide'
-      preLoaderRoute: typeof OccupationalSafetySafetyGuideRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/sanitary-regulations': {
-      id: '/occupational-safety/sanitary-regulations'
-      path: '/sanitary-regulations'
-      fullPath: '/occupational-safety/sanitary-regulations'
-      preLoaderRoute: typeof OccupationalSafetySanitaryRegulationsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/shelter': {
-      id: '/occupational-safety/shelter'
-      path: '/shelter'
-      fullPath: '/occupational-safety/shelter'
-      preLoaderRoute: typeof OccupationalSafetyShelterRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/sitemap': {
-      id: '/occupational-safety/sitemap'
-      path: '/sitemap'
-      fullPath: '/occupational-safety/sitemap'
-      preLoaderRoute: typeof OccupationalSafetySitemapRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/parent-forum/': {
-      id: '/parent-forum/'
-      path: '/'
-      fullPath: '/parent-forum/'
-      preLoaderRoute: typeof ParentForumIndexRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/50-essential-tasks-for-school-preparation': {
-      id: '/parent-forum/50-essential-tasks-for-school-preparation'
-      path: '/50-essential-tasks-for-school-preparation'
-      fullPath: '/parent-forum/50-essential-tasks-for-school-preparation'
-      preLoaderRoute: typeof ParentForum50EssentialTasksForSchoolPreparationRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/about-personal-data-protection': {
-      id: '/parent-forum/about-personal-data-protection'
-      path: '/about-personal-data-protection'
-      fullPath: '/parent-forum/about-personal-data-protection'
-      preLoaderRoute: typeof ParentForumAboutPersonalDataProtectionRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/access-control': {
-      id: '/parent-forum/access-control'
-      path: '/access-control'
-      fullPath: '/parent-forum/access-control'
-      preLoaderRoute: typeof ParentForumAccessControlRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/access-rules': {
-      id: '/parent-forum/access-rules'
-      path: '/access-rules'
-      fullPath: '/parent-forum/access-rules'
-      preLoaderRoute: typeof ParentForumAccessRulesRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/developmental-age-norms': {
-      id: '/parent-forum/developmental-age-norms'
-      path: '/developmental-age-norms'
-      fullPath: '/parent-forum/developmental-age-norms'
-      preLoaderRoute: typeof ParentForumDevelopmentalAgeNormsRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/preparing-5-year-olds-for-school': {
-      id: '/parent-forum/preparing-5-year-olds-for-school'
-      path: '/preparing-5-year-olds-for-school'
-      fullPath: '/parent-forum/preparing-5-year-olds-for-school'
-      preLoaderRoute: typeof ParentForumPreparing5YearOldsForSchoolRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/sitemap': {
-      id: '/parent-forum/sitemap'
-      path: '/sitemap'
-      fullPath: '/parent-forum/sitemap'
-      preLoaderRoute: typeof ParentForumSitemapRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/tips-for-parents': {
-      id: '/parent-forum/tips-for-parents'
-      path: '/tips-for-parents'
-      fullPath: '/parent-forum/tips-for-parents'
-      preLoaderRoute: typeof ParentForumTipsForParentsRouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/social-and-psychological-service/': {
-      id: '/social-and-psychological-service/'
-      path: '/'
-      fullPath: '/social-and-psychological-service/'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceIndexRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/sitemap': {
-      id: '/social-and-psychological-service/sitemap'
-      path: '/sitemap'
-      fullPath: '/social-and-psychological-service/sitemap'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSitemapRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/(main)/achievements/pupil': {
-      id: '/(main)/achievements/pupil'
-      path: '/achievements/pupil'
-      fullPath: '/achievements/pupil'
-      preLoaderRoute: typeof mainAchievementsPupilRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/achievements/school': {
-      id: '/(main)/achievements/school'
-      path: '/achievements/school'
-      fullPath: '/achievements/school'
-      preLoaderRoute: typeof mainAchievementsSchoolRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/achievements/school-pride': {
-      id: '/(main)/achievements/school-pride'
-      path: '/achievements/school-pride'
-      fullPath: '/achievements/school-pride'
-      preLoaderRoute: typeof mainAchievementsSchoolPrideRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/achievements/teacher': {
-      id: '/(main)/achievements/teacher'
-      path: '/achievements/teacher'
-      fullPath: '/achievements/teacher'
-      preLoaderRoute: typeof mainAchievementsTeacherRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/(main)/album/': {
-      id: '/(main)/album/'
-      path: '/'
-      fullPath: '/album/'
-      preLoaderRoute: typeof mainAlbumIndexRouteImport
-      parentRoute: typeof mainAlbumRoute
-    }
-    '/(main)/album/$id': {
-      id: '/(main)/album/$id'
-      path: '/$id'
-      fullPath: '/album/$id'
-      preLoaderRoute: typeof mainAlbumIdRouteImport
-      parentRoute: typeof mainAlbumRoute
-    }
-    '/(main)/posts/$type': {
-      id: '/(main)/posts/$type'
-      path: '/posts/$type'
-      fullPath: '/posts/$type'
-      preLoaderRoute: typeof mainPostsTypeRouteImport
-      parentRoute: typeof mainRouteRoute
-    }
-    '/educational-process/gifted-pupils/': {
-      id: '/educational-process/gifted-pupils/'
-      path: '/gifted-pupils'
-      fullPath: '/educational-process/gifted-pupils/'
-      preLoaderRoute: typeof EducationalProcessGiftedPupilsIndexRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-process/gifted-pupils/scientific-research-work': {
-      id: '/educational-process/gifted-pupils/scientific-research-work'
-      path: '/gifted-pupils/scientific-research-work'
-      fullPath: '/educational-process/gifted-pupils/scientific-research-work'
-      preLoaderRoute: typeof EducationalProcessGiftedPupilsScientificResearchWorkRouteImport
-      parentRoute: typeof EducationalProcessRouteRoute
-    }
-    '/educational-work/ca-primrose/': {
-      id: '/educational-work/ca-primrose/'
-      path: '/ca-primrose'
-      fullPath: '/educational-work/ca-primrose/'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseIndexRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ca-primrose/charter': {
-      id: '/educational-work/ca-primrose/charter'
-      path: '/ca-primrose/charter'
-      fullPath: '/educational-work/ca-primrose/charter'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseCharterRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ca-primrose/conditions-for-effectiveness': {
-      id: '/educational-work/ca-primrose/conditions-for-effectiveness'
-      path: '/ca-primrose/conditions-for-effectiveness'
-      fullPath: '/educational-work/ca-primrose/conditions-for-effectiveness'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseConditionsForEffectivenessRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ca-primrose/directions': {
-      id: '/educational-work/ca-primrose/directions'
-      path: '/ca-primrose/directions'
-      fullPath: '/educational-work/ca-primrose/directions'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseDirectionsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ca-primrose/news': {
-      id: '/educational-work/ca-primrose/news'
-      path: '/ca-primrose/news'
-      fullPath: '/educational-work/ca-primrose/news'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ca-primrose/presentations': {
-      id: '/educational-work/ca-primrose/presentations'
-      path: '/ca-primrose/presentations'
-      fullPath: '/educational-work/ca-primrose/presentations'
-      preLoaderRoute: typeof EducationalWorkCaPrimrosePresentationsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ca-primrose/rules': {
-      id: '/educational-work/ca-primrose/rules'
-      path: '/ca-primrose/rules'
-      fullPath: '/educational-work/ca-primrose/rules'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseRulesRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/ca-primrose/structure': {
-      id: '/educational-work/ca-primrose/structure'
-      path: '/ca-primrose/structure'
-      fullPath: '/educational-work/ca-primrose/structure'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseStructureRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/career-guidance/': {
-      id: '/educational-work/career-guidance/'
-      path: '/career-guidance'
-      fullPath: '/educational-work/career-guidance/'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceIndexRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/career-guidance/new-challenges-and-prospects': {
-      id: '/educational-work/career-guidance/new-challenges-and-prospects'
-      path: '/career-guidance/new-challenges-and-prospects'
-      fullPath: '/educational-work/career-guidance/new-challenges-and-prospects'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/career-guidance/news': {
-      id: '/educational-work/career-guidance/news'
-      path: '/career-guidance/news'
-      fullPath: '/educational-work/career-guidance/news'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/career-guidance/student-career-guidance-card': {
-      id: '/educational-work/career-guidance/student-career-guidance-card'
-      path: '/career-guidance/student-career-guidance-card'
-      fullPath: '/educational-work/career-guidance/student-career-guidance-card'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/career-guidance/useful-information': {
-      id: '/educational-work/career-guidance/useful-information'
-      path: '/career-guidance/useful-information'
-      fullPath: '/educational-work/career-guidance/useful-information'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceUsefulInformationRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/falcon-dzhura/': {
-      id: '/educational-work/falcon-dzhura/'
-      path: '/falcon-dzhura'
-      fullPath: '/educational-work/falcon-dzhura/'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraIndexRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/falcon-dzhura/guidelines': {
-      id: '/educational-work/falcon-dzhura/guidelines'
-      path: '/falcon-dzhura/guidelines'
-      fullPath: '/educational-work/falcon-dzhura/guidelines'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraGuidelinesRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/falcon-dzhura/news': {
-      id: '/educational-work/falcon-dzhura/news'
-      path: '/falcon-dzhura/news'
-      fullPath: '/educational-work/falcon-dzhura/news'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraNewsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/falcon-dzhura/patrols': {
-      id: '/educational-work/falcon-dzhura/patrols'
-      path: '/falcon-dzhura/patrols'
-      fullPath: '/educational-work/falcon-dzhura/patrols'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraPatrolsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/falcon-dzhura/regulation': {
-      id: '/educational-work/falcon-dzhura/regulation'
-      path: '/falcon-dzhura/regulation'
-      fullPath: '/educational-work/falcon-dzhura/regulation'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraRegulationRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/falcon-dzhura/terms': {
-      id: '/educational-work/falcon-dzhura/terms'
-      path: '/falcon-dzhura/terms'
-      fullPath: '/educational-work/falcon-dzhura/terms'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraTermsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/national-and-patriotic-education/': {
-      id: '/educational-work/national-and-patriotic-education/'
-      path: '/national-and-patriotic-education'
-      fullPath: '/educational-work/national-and-patriotic-education/'
-      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationIndexRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/national-and-patriotic-education/action-plans': {
-      id: '/educational-work/national-and-patriotic-education/action-plans'
-      path: '/national-and-patriotic-education/action-plans'
-      fullPath: '/educational-work/national-and-patriotic-education/action-plans'
-      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationActionPlansRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/national-and-patriotic-education/heroes-live-forever': {
-      id: '/educational-work/national-and-patriotic-education/heroes-live-forever'
-      path: '/national-and-patriotic-education/heroes-live-forever'
-      fullPath: '/educational-work/national-and-patriotic-education/heroes-live-forever'
-      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/national-and-patriotic-education/regulatory-documents': {
-      id: '/educational-work/national-and-patriotic-education/regulatory-documents'
-      path: '/national-and-patriotic-education/regulatory-documents'
-      fullPath: '/educational-work/national-and-patriotic-education/regulatory-documents'
-      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/national-and-patriotic-education/report': {
-      id: '/educational-work/national-and-patriotic-education/report'
-      path: '/national-and-patriotic-education/report'
-      fullPath: '/educational-work/national-and-patriotic-education/report'
-      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationReportRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/safe-educational-environment/': {
-      id: '/educational-work/safe-educational-environment/'
-      path: '/safe-educational-environment'
-      fullPath: '/educational-work/safe-educational-environment/'
-      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentIndexRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/safe-educational-environment/bullying-prevention-and-response': {
-      id: '/educational-work/safe-educational-environment/bullying-prevention-and-response'
-      path: '/safe-educational-environment/bullying-prevention-and-response'
-      fullPath: '/educational-work/safe-educational-environment/bullying-prevention-and-response'
-      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/safe-educational-environment/information-digest': {
-      id: '/educational-work/safe-educational-environment/information-digest'
-      path: '/safe-educational-environment/information-digest'
-      fullPath: '/educational-work/safe-educational-environment/information-digest'
-      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/educational-work/safe-educational-environment/regulatory-documents': {
-      id: '/educational-work/safe-educational-environment/regulatory-documents'
-      path: '/safe-educational-environment/regulatory-documents'
-      fullPath: '/educational-work/safe-educational-environment/regulatory-documents'
-      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRouteImport
-      parentRoute: typeof EducationalWorkRouteRoute
-    }
-    '/ma-primary/methodological-achievements/certificates': {
-      id: '/ma-primary/methodological-achievements/certificates'
-      path: '/methodological-achievements/certificates'
-      fullPath: '/ma-primary/methodological-achievements/certificates'
-      preLoaderRoute: typeof MaPrimaryMethodologicalAchievementsCertificatesRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-primary/methodological-achievements/educational-activities': {
-      id: '/ma-primary/methodological-achievements/educational-activities'
-      path: '/methodological-achievements/educational-activities'
-      fullPath: '/ma-primary/methodological-achievements/educational-activities'
-      preLoaderRoute: typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/ma-primary/methodological-achievements/pupils-work': {
-      id: '/ma-primary/methodological-achievements/pupils-work'
-      path: '/methodological-achievements/pupils-work'
-      fullPath: '/ma-primary/methodological-achievements/pupils-work'
-      preLoaderRoute: typeof MaPrimaryMethodologicalAchievementsPupilsWorkRouteImport
-      parentRoute: typeof MaPrimaryRouteRoute
-    }
-    '/methodical-office/methodical-council/committee-members': {
-      id: '/methodical-office/methodical-council/committee-members'
-      path: '/methodical-council/committee-members'
-      fullPath: '/methodical-office/methodical-council/committee-members'
-      preLoaderRoute: typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/methodical-council/regulatory-documents': {
-      id: '/methodical-office/methodical-council/regulatory-documents'
-      path: '/methodical-council/regulatory-documents'
-      fullPath: '/methodical-office/methodical-council/regulatory-documents'
-      preLoaderRoute: typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/methodical-council/work-plan': {
-      id: '/methodical-office/methodical-council/work-plan'
-      path: '/methodical-council/work-plan'
-      fullPath: '/methodical-office/methodical-council/work-plan'
-      preLoaderRoute: typeof MethodicalOfficeMethodicalCouncilWorkPlanRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/teacher-certification/indicative-professional-development-plan': {
-      id: '/methodical-office/teacher-certification/indicative-professional-development-plan'
-      path: '/teacher-certification/indicative-professional-development-plan'
-      fullPath: '/methodical-office/teacher-certification/indicative-professional-development-plan'
-      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/teacher-certification/lists-of-teachers-under-certification': {
-      id: '/methodical-office/teacher-certification/lists-of-teachers-under-certification'
-      path: '/teacher-certification/lists-of-teachers-under-certification'
-      fullPath: '/methodical-office/teacher-certification/lists-of-teachers-under-certification'
-      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/teacher-certification/long-term-plan': {
-      id: '/methodical-office/teacher-certification/long-term-plan'
-      path: '/teacher-certification/long-term-plan'
-      fullPath: '/methodical-office/teacher-certification/long-term-plan'
-      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationLongTermPlanRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff': {
-      id: '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff'
-      path: '/teacher-certification/qualitative-composition-of-teaching-staff'
-      fullPath: '/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff'
-      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/methodical-office/teacher-certification/regulatory-documents': {
-      id: '/methodical-office/teacher-certification/regulatory-documents'
-      path: '/teacher-certification/regulatory-documents'
-      fullPath: '/methodical-office/teacher-certification/regulatory-documents'
-      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRouteImport
-      parentRoute: typeof MethodicalOfficeRouteRoute
-    }
-    '/occupational-safety/civil-protection/access-control': {
-      id: '/occupational-safety/civil-protection/access-control'
-      path: '/civil-protection/access-control'
-      fullPath: '/occupational-safety/civil-protection/access-control'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionAccessControlRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/access-rules': {
-      id: '/occupational-safety/civil-protection/access-rules'
-      path: '/civil-protection/access-rules'
-      fullPath: '/occupational-safety/civil-protection/access-rules'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionAccessRulesRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/evacuation': {
-      id: '/occupational-safety/civil-protection/evacuation'
-      path: '/civil-protection/evacuation'
-      fullPath: '/occupational-safety/civil-protection/evacuation'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionEvacuationRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/hostage-taking': {
-      id: '/occupational-safety/civil-protection/hostage-taking'
-      path: '/civil-protection/hostage-taking'
-      fullPath: '/occupational-safety/civil-protection/hostage-taking'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionHostageTakingRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/learn-to-survive': {
-      id: '/occupational-safety/civil-protection/learn-to-survive'
-      path: '/civil-protection/learn-to-survive'
-      fullPath: '/occupational-safety/civil-protection/learn-to-survive'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionLearnToSurviveRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/mine-safety': {
-      id: '/occupational-safety/civil-protection/mine-safety'
-      path: '/civil-protection/mine-safety'
-      fullPath: '/occupational-safety/civil-protection/mine-safety'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionMineSafetyRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/population-actions-during-evacuation': {
-      id: '/occupational-safety/civil-protection/population-actions-during-evacuation'
-      path: '/civil-protection/population-actions-during-evacuation'
-      fullPath: '/occupational-safety/civil-protection/population-actions-during-evacuation'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/regulatory-documents': {
-      id: '/occupational-safety/civil-protection/regulatory-documents'
-      path: '/civil-protection/regulatory-documents'
-      fullPath: '/occupational-safety/civil-protection/regulatory-documents'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/safety-abc': {
-      id: '/occupational-safety/civil-protection/safety-abc'
-      path: '/civil-protection/safety-abc'
-      fullPath: '/occupational-safety/civil-protection/safety-abc'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionSafetyAbcRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/safety-guide': {
-      id: '/occupational-safety/civil-protection/safety-guide'
-      path: '/civil-protection/safety-guide'
-      fullPath: '/occupational-safety/civil-protection/safety-guide'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionSafetyGuideRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/civil-protection/sesu': {
-      id: '/occupational-safety/civil-protection/sesu'
-      path: '/civil-protection/sesu'
-      fullPath: '/occupational-safety/civil-protection/sesu'
-      preLoaderRoute: typeof OccupationalSafetyCivilProtectionSesuRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/covid-19/': {
-      id: '/occupational-safety/covid-19/'
-      path: '/covid-19'
-      fullPath: '/occupational-safety/covid-19/'
-      preLoaderRoute: typeof OccupationalSafetyCovid19IndexRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/covid-19/algorithm-of-actions': {
-      id: '/occupational-safety/covid-19/algorithm-of-actions'
-      path: '/covid-19/algorithm-of-actions'
-      fullPath: '/occupational-safety/covid-19/algorithm-of-actions'
-      preLoaderRoute: typeof OccupationalSafetyCovid19AlgorithmOfActionsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/covid-19/prevention': {
-      id: '/occupational-safety/covid-19/prevention'
-      path: '/covid-19/prevention'
-      fullPath: '/occupational-safety/covid-19/prevention'
-      preLoaderRoute: typeof OccupationalSafetyCovid19PreventionRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/covid-19/reminder-for-parents': {
-      id: '/occupational-safety/covid-19/reminder-for-parents'
-      path: '/covid-19/reminder-for-parents'
-      fullPath: '/occupational-safety/covid-19/reminder-for-parents'
-      preLoaderRoute: typeof OccupationalSafetyCovid19ReminderForParentsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/covid-19/reminder-for-school-staff': {
-      id: '/occupational-safety/covid-19/reminder-for-school-staff'
-      path: '/covid-19/reminder-for-school-staff'
-      fullPath: '/occupational-safety/covid-19/reminder-for-school-staff'
-      preLoaderRoute: typeof OccupationalSafetyCovid19ReminderForSchoolStaffRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/meals/': {
-      id: '/occupational-safety/meals/'
-      path: '/meals'
-      fullPath: '/occupational-safety/meals/'
-      preLoaderRoute: typeof OccupationalSafetyMealsIndexRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/meals/regulatory-documents': {
-      id: '/occupational-safety/meals/regulatory-documents'
-      path: '/meals/regulatory-documents'
-      fullPath: '/occupational-safety/meals/regulatory-documents'
-      preLoaderRoute: typeof OccupationalSafetyMealsRegulatoryDocumentsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/meals/useful-tips': {
-      id: '/occupational-safety/meals/useful-tips'
-      path: '/meals/useful-tips'
-      fullPath: '/occupational-safety/meals/useful-tips'
-      preLoaderRoute: typeof OccupationalSafetyMealsUsefulTipsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/medical-care/': {
-      id: '/occupational-safety/medical-care/'
-      path: '/medical-care'
-      fullPath: '/occupational-safety/medical-care/'
-      preLoaderRoute: typeof OccupationalSafetyMedicalCareIndexRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/medical-care/medical-examination-of-employees': {
-      id: '/occupational-safety/medical-care/medical-examination-of-employees'
-      path: '/medical-care/medical-examination-of-employees'
-      fullPath: '/occupational-safety/medical-care/medical-examination-of-employees'
-      preLoaderRoute: typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/medical-care/tips': {
-      id: '/occupational-safety/medical-care/tips'
-      path: '/medical-care/tips'
-      fullPath: '/occupational-safety/medical-care/tips'
-      preLoaderRoute: typeof OccupationalSafetyMedicalCareTipsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/occupational-safety/medical-care/vaccinations': {
-      id: '/occupational-safety/medical-care/vaccinations'
-      path: '/medical-care/vaccinations'
-      fullPath: '/occupational-safety/medical-care/vaccinations'
-      preLoaderRoute: typeof OccupationalSafetyMedicalCareVaccinationsRouteImport
-      parentRoute: typeof OccupationalSafetyRouteRoute
-    }
-    '/parent-forum/admission-policy/grade-1': {
-      id: '/parent-forum/admission-policy/grade-1'
-      path: '/admission-policy/grade-1'
-      fullPath: '/parent-forum/admission-policy/grade-1'
-      preLoaderRoute: typeof ParentForumAdmissionPolicyGrade1RouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/parent-forum/admission-policy/grade-2-9': {
-      id: '/parent-forum/admission-policy/grade-2-9'
-      path: '/admission-policy/grade-2-9'
-      fullPath: '/parent-forum/admission-policy/grade-2-9'
-      preLoaderRoute: typeof ParentForumAdmissionPolicyGrade29RouteImport
-      parentRoute: typeof ParentForumRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/': {
-      id: '/social-and-psychological-service/practical-psychologist/'
-      path: '/practical-psychologist'
-      fullPath: '/social-and-psychological-service/practical-psychologist/'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistIndexRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/annual-work-plan': {
-      id: '/social-and-psychological-service/practical-psychologist/annual-work-plan'
-      path: '/practical-psychologist/annual-work-plan'
-      fullPath: '/social-and-psychological-service/practical-psychologist/annual-work-plan'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/hotline-numbers': {
-      id: '/social-and-psychological-service/practical-psychologist/hotline-numbers'
-      path: '/practical-psychologist/hotline-numbers'
-      fullPath: '/social-and-psychological-service/practical-psychologist/hotline-numbers'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/regulatory-documents': {
-      id: '/social-and-psychological-service/practical-psychologist/regulatory-documents'
-      path: '/practical-psychologist/regulatory-documents'
-      fullPath: '/social-and-psychological-service/practical-psychologist/regulatory-documents'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/resilience-center': {
-      id: '/social-and-psychological-service/practical-psychologist/resilience-center'
-      path: '/practical-psychologist/resilience-center'
-      fullPath: '/social-and-psychological-service/practical-psychologist/resilience-center'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/tips-for-parents': {
-      id: '/social-and-psychological-service/practical-psychologist/tips-for-parents'
-      path: '/practical-psychologist/tips-for-parents'
-      fullPath: '/social-and-psychological-service/practical-psychologist/tips-for-parents'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/tips-for-pupils': {
-      id: '/social-and-psychological-service/practical-psychologist/tips-for-pupils'
-      path: '/practical-psychologist/tips-for-pupils'
-      fullPath: '/social-and-psychological-service/practical-psychologist/tips-for-pupils'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/practical-psychologist/tips-for-teachers': {
-      id: '/social-and-psychological-service/practical-psychologist/tips-for-teachers'
-      path: '/practical-psychologist/tips-for-teachers'
-      fullPath: '/social-and-psychological-service/practical-psychologist/tips-for-teachers'
-      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/': {
-      id: '/social-and-psychological-service/social-pedagogue/'
-      path: '/social-pedagogue'
-      fullPath: '/social-and-psychological-service/social-pedagogue/'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueIndexRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/annual-work-plan': {
-      id: '/social-and-psychological-service/social-pedagogue/annual-work-plan'
-      path: '/social-pedagogue/annual-work-plan'
-      fullPath: '/social-and-psychological-service/social-pedagogue/annual-work-plan'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/hotline-numbers': {
-      id: '/social-and-psychological-service/social-pedagogue/hotline-numbers'
-      path: '/social-pedagogue/hotline-numbers'
-      fullPath: '/social-and-psychological-service/social-pedagogue/hotline-numbers'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/information-asc': {
-      id: '/social-and-psychological-service/social-pedagogue/information-asc'
-      path: '/social-pedagogue/information-asc'
-      fullPath: '/social-and-psychological-service/social-pedagogue/information-asc'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/regulatory-documents': {
-      id: '/social-and-psychological-service/social-pedagogue/regulatory-documents'
-      path: '/social-pedagogue/regulatory-documents'
-      fullPath: '/social-and-psychological-service/social-pedagogue/regulatory-documents'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/safe-internet': {
-      id: '/social-and-psychological-service/social-pedagogue/safe-internet'
-      path: '/social-pedagogue/safe-internet'
-      fullPath: '/social-and-psychological-service/social-pedagogue/safe-internet'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/tips-for-parents': {
-      id: '/social-and-psychological-service/social-pedagogue/tips-for-parents'
-      path: '/social-pedagogue/tips-for-parents'
-      fullPath: '/social-and-psychological-service/social-pedagogue/tips-for-parents'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/tips-for-teachers': {
-      id: '/social-and-psychological-service/social-pedagogue/tips-for-teachers'
-      path: '/social-pedagogue/tips-for-teachers'
-      fullPath: '/social-and-psychological-service/social-pedagogue/tips-for-teachers'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families': {
-      id: '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families'
-      path: '/social-pedagogue/tips-for-teachers-on-working-with-families'
-      fullPath: '/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood': {
-      id: '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood'
-      path: '/social-pedagogue/work-in-the-neighborhood'
-      fullPath: '/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/speech-therapist/': {
-      id: '/social-and-psychological-service/speech-therapist/'
-      path: '/speech-therapist'
-      fullPath: '/social-and-psychological-service/speech-therapist/'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistIndexRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/speech-therapist/annual-work-plan': {
-      id: '/social-and-psychological-service/speech-therapist/annual-work-plan'
-      path: '/speech-therapist/annual-work-plan'
-      fullPath: '/social-and-psychological-service/speech-therapist/annual-work-plan'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/speech-therapist/institution-assignments': {
-      id: '/social-and-psychological-service/speech-therapist/institution-assignments'
-      path: '/speech-therapist/institution-assignments'
-      fullPath: '/social-and-psychological-service/speech-therapist/institution-assignments'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/speech-therapist/regulatory-documents': {
-      id: '/social-and-psychological-service/speech-therapist/regulatory-documents'
-      path: '/speech-therapist/regulatory-documents'
-      fullPath: '/social-and-psychological-service/speech-therapist/regulatory-documents'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/speech-therapist/tips-for-parents': {
-      id: '/social-and-psychological-service/speech-therapist/tips-for-parents'
-      path: '/speech-therapist/tips-for-parents'
-      fullPath: '/social-and-psychological-service/speech-therapist/tips-for-parents'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/social-and-psychological-service/speech-therapist/tips-for-pupils': {
-      id: '/social-and-psychological-service/speech-therapist/tips-for-pupils'
-      path: '/speech-therapist/tips-for-pupils'
-      fullPath: '/social-and-psychological-service/speech-therapist/tips-for-pupils'
-      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRouteImport
-      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute
-    }
-    '/(main)/posts/$type/': {
-      id: '/(main)/posts/$type/'
-      path: '/'
-      fullPath: '/posts/$type/'
-      preLoaderRoute: typeof mainPostsTypeIndexRouteImport
-      parentRoute: typeof mainPostsTypeRoute
-    }
-    '/(main)/posts/$type/$id': {
-      id: '/(main)/posts/$type/$id'
-      path: '/$id'
-      fullPath: '/posts/$type/$id'
-      preLoaderRoute: typeof mainPostsTypeIdRouteImport
-      parentRoute: typeof mainPostsTypeRoute
-    }
-    '/educational-work/ca-primrose/news/': {
-      id: '/educational-work/ca-primrose/news/'
-      path: '/'
-      fullPath: '/educational-work/ca-primrose/news/'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsIndexRouteImport
-      parentRoute: typeof EducationalWorkCaPrimroseNewsRoute
-    }
-    '/educational-work/ca-primrose/news/$id': {
-      id: '/educational-work/ca-primrose/news/$id'
-      path: '/$id'
-      fullPath: '/educational-work/ca-primrose/news/$id'
-      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsIdRouteImport
-      parentRoute: typeof EducationalWorkCaPrimroseNewsRoute
-    }
-    '/educational-work/career-guidance/news/': {
-      id: '/educational-work/career-guidance/news/'
-      path: '/'
-      fullPath: '/educational-work/career-guidance/news/'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewsIndexRouteImport
-      parentRoute: typeof EducationalWorkCareerGuidanceNewsRoute
-    }
-    '/educational-work/career-guidance/news/$id': {
-      id: '/educational-work/career-guidance/news/$id'
-      path: '/$id'
-      fullPath: '/educational-work/career-guidance/news/$id'
-      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewsIdRouteImport
-      parentRoute: typeof EducationalWorkCareerGuidanceNewsRoute
-    }
-    '/educational-work/falcon-dzhura/news/': {
-      id: '/educational-work/falcon-dzhura/news/'
-      path: '/'
-      fullPath: '/educational-work/falcon-dzhura/news/'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraNewsIndexRouteImport
-      parentRoute: typeof EducationalWorkFalconDzhuraNewsRoute
-    }
-    '/educational-work/falcon-dzhura/news/$id': {
-      id: '/educational-work/falcon-dzhura/news/$id'
-      path: '/$id'
-      fullPath: '/educational-work/falcon-dzhura/news/$id'
-      preLoaderRoute: typeof EducationalWorkFalconDzhuraNewsIdRouteImport
-      parentRoute: typeof EducationalWorkFalconDzhuraNewsRoute
-    }
-    '/api/github/sha/$repo/$sha': {
-      id: '/api/github/sha/$repo/$sha'
-      path: '/api/github/sha/$repo/$sha'
-      fullPath: '/api/github/sha/$repo/$sha'
-      preLoaderRoute: typeof ApiGithubShaRepoShaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
+    "/(main)": {
+      id: "/(main)";
+      path: "";
+      fullPath: "/";
+      preLoaderRoute: typeof mainRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/educational-process": {
+      id: "/educational-process";
+      path: "/educational-process";
+      fullPath: "/educational-process";
+      preLoaderRoute: typeof EducationalProcessRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/educational-work": {
+      id: "/educational-work";
+      path: "/educational-work";
+      fullPath: "/educational-work";
+      preLoaderRoute: typeof EducationalWorkRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/library": {
+      id: "/library";
+      path: "/library";
+      fullPath: "/library";
+      preLoaderRoute: typeof LibraryRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/ma-natural-math": {
+      id: "/ma-natural-math";
+      path: "/ma-natural-math";
+      fullPath: "/ma-natural-math";
+      preLoaderRoute: typeof MaNaturalMathRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/ma-primary": {
+      id: "/ma-primary";
+      path: "/ma-primary";
+      fullPath: "/ma-primary";
+      preLoaderRoute: typeof MaPrimaryRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/ma-social-humanitarian": {
+      id: "/ma-social-humanitarian";
+      path: "/ma-social-humanitarian";
+      fullPath: "/ma-social-humanitarian";
+      preLoaderRoute: typeof MaSocialHumanitarianRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/methodical-office": {
+      id: "/methodical-office";
+      path: "/methodical-office";
+      fullPath: "/methodical-office";
+      preLoaderRoute: typeof MethodicalOfficeRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/occupational-safety": {
+      id: "/occupational-safety";
+      path: "/occupational-safety";
+      fullPath: "/occupational-safety";
+      preLoaderRoute: typeof OccupationalSafetyRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/parent-forum": {
+      id: "/parent-forum";
+      path: "/parent-forum";
+      fullPath: "/parent-forum";
+      preLoaderRoute: typeof ParentForumRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/project-activity": {
+      id: "/project-activity";
+      path: "/project-activity";
+      fullPath: "/project-activity";
+      preLoaderRoute: typeof ProjectActivityRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/social-and-psychological-service": {
+      id: "/social-and-psychological-service";
+      path: "/social-and-psychological-service";
+      fullPath: "/social-and-psychological-service";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceRouteRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
+    "/(main)/": {
+      id: "/(main)/";
+      path: "/";
+      fullPath: "/";
+      preLoaderRoute: typeof mainIndexRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/about": {
+      id: "/(main)/about";
+      path: "/about";
+      fullPath: "/about";
+      preLoaderRoute: typeof mainAboutRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/album": {
+      id: "/(main)/album";
+      path: "/album";
+      fullPath: "/album";
+      preLoaderRoute: typeof mainAlbumRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/budget-funds": {
+      id: "/(main)/budget-funds";
+      path: "/budget-funds";
+      fullPath: "/budget-funds";
+      preLoaderRoute: typeof mainBudgetFundsRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/distance-learning": {
+      id: "/(main)/distance-learning";
+      path: "/distance-learning";
+      fullPath: "/distance-learning";
+      preLoaderRoute: typeof mainDistanceLearningRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/energy-efficiency": {
+      id: "/(main)/energy-efficiency";
+      path: "/energy-efficiency";
+      fullPath: "/energy-efficiency";
+      preLoaderRoute: typeof mainEnergyEfficiencyRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/feedback": {
+      id: "/(main)/feedback";
+      path: "/feedback";
+      fullPath: "/feedback";
+      preLoaderRoute: typeof mainFeedbackRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/graduates": {
+      id: "/(main)/graduates";
+      path: "/graduates";
+      fullPath: "/graduates";
+      preLoaderRoute: typeof mainGraduatesRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/history": {
+      id: "/(main)/history";
+      path: "/history";
+      fullPath: "/history";
+      preLoaderRoute: typeof mainHistoryRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/informant-letters": {
+      id: "/(main)/informant-letters";
+      path: "/informant-letters";
+      fullPath: "/informant-letters";
+      preLoaderRoute: typeof mainInformantLettersRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/meetings-with-director": {
+      id: "/(main)/meetings-with-director";
+      path: "/meetings-with-director";
+      fullPath: "/meetings-with-director";
+      preLoaderRoute: typeof mainMeetingsWithDirectorRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/methodological-organizational-meetings": {
+      id: "/(main)/methodological-organizational-meetings";
+      path: "/methodological-organizational-meetings";
+      fullPath: "/methodological-organizational-meetings";
+      preLoaderRoute: typeof mainMethodologicalOrganizationalMeetingsRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/needs": {
+      id: "/(main)/needs";
+      path: "/needs";
+      fullPath: "/needs";
+      preLoaderRoute: typeof mainNeedsRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/non-budget-funds": {
+      id: "/(main)/non-budget-funds";
+      path: "/non-budget-funds";
+      fullPath: "/non-budget-funds";
+      preLoaderRoute: typeof mainNonBudgetFundsRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/parent-committee": {
+      id: "/(main)/parent-committee";
+      path: "/parent-committee";
+      fullPath: "/parent-committee";
+      preLoaderRoute: typeof mainParentCommitteeRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/pedagogical-councils": {
+      id: "/(main)/pedagogical-councils";
+      path: "/pedagogical-councils";
+      fullPath: "/pedagogical-councils";
+      preLoaderRoute: typeof mainPedagogicalCouncilsRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/public-info": {
+      id: "/(main)/public-info";
+      path: "/public-info";
+      fullPath: "/public-info";
+      preLoaderRoute: typeof mainPublicInfoRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/regulatory-documents": {
+      id: "/(main)/regulatory-documents";
+      path: "/regulatory-documents";
+      fullPath: "/regulatory-documents";
+      preLoaderRoute: typeof mainRegulatoryDocumentsRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/sitemap": {
+      id: "/(main)/sitemap";
+      path: "/sitemap";
+      fullPath: "/sitemap";
+      preLoaderRoute: typeof mainSitemapRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/staff": {
+      id: "/(main)/staff";
+      path: "/staff";
+      fullPath: "/staff";
+      preLoaderRoute: typeof mainStaffRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/textbooks": {
+      id: "/(main)/textbooks";
+      path: "/textbooks";
+      fullPath: "/textbooks";
+      preLoaderRoute: typeof mainTextbooksRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/educational-process/": {
+      id: "/educational-process/";
+      path: "/";
+      fullPath: "/educational-process/";
+      preLoaderRoute: typeof EducationalProcessIndexRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/class-distribution": {
+      id: "/educational-process/class-distribution";
+      path: "/class-distribution";
+      fullPath: "/educational-process/class-distribution";
+      preLoaderRoute: typeof EducationalProcessClassDistributionRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/class-period": {
+      id: "/educational-process/class-period";
+      path: "/class-period";
+      fullPath: "/educational-process/class-period";
+      preLoaderRoute: typeof EducationalProcessClassPeriodRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/competition-regulations": {
+      id: "/educational-process/competition-regulations";
+      path: "/competition-regulations";
+      fullPath: "/educational-process/competition-regulations";
+      preLoaderRoute: typeof EducationalProcessCompetitionRegulationsRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/educational-programs": {
+      id: "/educational-process/educational-programs";
+      path: "/educational-programs";
+      fullPath: "/educational-process/educational-programs";
+      preLoaderRoute: typeof EducationalProcessEducationalProgramsRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/enrollment-transfers-graduation": {
+      id: "/educational-process/enrollment-transfers-graduation";
+      path: "/enrollment-transfers-graduation";
+      fullPath: "/educational-process/enrollment-transfers-graduation";
+      preLoaderRoute: typeof EducationalProcessEnrollmentTransfersGraduationRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/evaluation-criteria": {
+      id: "/educational-process/evaluation-criteria";
+      path: "/evaluation-criteria";
+      fullPath: "/educational-process/evaluation-criteria";
+      preLoaderRoute: typeof EducationalProcessEvaluationCriteriaRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/instructional-methodological-recommendations": {
+      id: "/educational-process/instructional-methodological-recommendations";
+      path: "/instructional-methodological-recommendations";
+      fullPath: "/educational-process/instructional-methodological-recommendations";
+      preLoaderRoute: typeof EducationalProcessInstructionalMethodologicalRecommendationsRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/pupils-performance-monitoring": {
+      id: "/educational-process/pupils-performance-monitoring";
+      path: "/pupils-performance-monitoring";
+      fullPath: "/educational-process/pupils-performance-monitoring";
+      preLoaderRoute: typeof EducationalProcessPupilsPerformanceMonitoringRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/results-of-textbook-selection": {
+      id: "/educational-process/results-of-textbook-selection";
+      path: "/results-of-textbook-selection";
+      fullPath: "/educational-process/results-of-textbook-selection";
+      preLoaderRoute: typeof EducationalProcessResultsOfTextbookSelectionRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/sitemap": {
+      id: "/educational-process/sitemap";
+      path: "/sitemap";
+      fullPath: "/educational-process/sitemap";
+      preLoaderRoute: typeof EducationalProcessSitemapRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/subject-weeks": {
+      id: "/educational-process/subject-weeks";
+      path: "/subject-weeks";
+      fullPath: "/educational-process/subject-weeks";
+      preLoaderRoute: typeof EducationalProcessSubjectWeeksRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/work-plan": {
+      id: "/educational-process/work-plan";
+      path: "/work-plan";
+      fullPath: "/educational-process/work-plan";
+      preLoaderRoute: typeof EducationalProcessWorkPlanRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-work/": {
+      id: "/educational-work/";
+      path: "/";
+      fullPath: "/educational-work/";
+      preLoaderRoute: typeof EducationalWorkIndexRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/annual-summary": {
+      id: "/educational-work/annual-summary";
+      path: "/annual-summary";
+      fullPath: "/educational-work/annual-summary";
+      preLoaderRoute: typeof EducationalWorkAnnualSummaryRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ma-class-teachers": {
+      id: "/educational-work/ma-class-teachers";
+      path: "/ma-class-teachers";
+      fullPath: "/educational-work/ma-class-teachers";
+      preLoaderRoute: typeof EducationalWorkMaClassTeachersRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/memorandum-of-cooperation": {
+      id: "/educational-work/memorandum-of-cooperation";
+      path: "/memorandum-of-cooperation";
+      fullPath: "/educational-work/memorandum-of-cooperation";
+      preLoaderRoute: typeof EducationalWorkMemorandumOfCooperationRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/parental-responsibility": {
+      id: "/educational-work/parental-responsibility";
+      path: "/parental-responsibility";
+      fullPath: "/educational-work/parental-responsibility";
+      preLoaderRoute: typeof EducationalWorkParentalResponsibilityRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/plan": {
+      id: "/educational-work/plan";
+      path: "/plan";
+      fullPath: "/educational-work/plan";
+      preLoaderRoute: typeof EducationalWorkPlanRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/rainbow": {
+      id: "/educational-work/rainbow";
+      path: "/rainbow";
+      fullPath: "/educational-work/rainbow";
+      preLoaderRoute: typeof EducationalWorkRainbowRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/regulatory-documents": {
+      id: "/educational-work/regulatory-documents";
+      path: "/regulatory-documents";
+      fullPath: "/educational-work/regulatory-documents";
+      preLoaderRoute: typeof EducationalWorkRegulatoryDocumentsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/safety-class": {
+      id: "/educational-work/safety-class";
+      path: "/safety-class";
+      fullPath: "/educational-work/safety-class";
+      preLoaderRoute: typeof EducationalWorkSafetyClassRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/sitemap": {
+      id: "/educational-work/sitemap";
+      path: "/sitemap";
+      fullPath: "/educational-work/sitemap";
+      preLoaderRoute: typeof EducationalWorkSitemapRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/year-of-statehood-in-key-dates": {
+      id: "/educational-work/year-of-statehood-in-key-dates";
+      path: "/year-of-statehood-in-key-dates";
+      fullPath: "/educational-work/year-of-statehood-in-key-dates";
+      preLoaderRoute: typeof EducationalWorkYearOfStatehoodInKeyDatesRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/library/": {
+      id: "/library/";
+      path: "/";
+      fullPath: "/library/";
+      preLoaderRoute: typeof LibraryIndexRouteImport;
+      parentRoute: typeof LibraryRouteRoute;
+    };
+    "/library/annual-plan": {
+      id: "/library/annual-plan";
+      path: "/annual-plan";
+      fullPath: "/library/annual-plan";
+      preLoaderRoute: typeof LibraryAnnualPlanRouteImport;
+      parentRoute: typeof LibraryRouteRoute;
+    };
+    "/library/portfolio": {
+      id: "/library/portfolio";
+      path: "/portfolio";
+      fullPath: "/library/portfolio";
+      preLoaderRoute: typeof LibraryPortfolioRouteImport;
+      parentRoute: typeof LibraryRouteRoute;
+    };
+    "/ma-natural-math/": {
+      id: "/ma-natural-math/";
+      path: "/";
+      fullPath: "/ma-natural-math/";
+      preLoaderRoute: typeof MaNaturalMathIndexRouteImport;
+      parentRoute: typeof MaNaturalMathRouteRoute;
+    };
+    "/ma-natural-math/internet-safety": {
+      id: "/ma-natural-math/internet-safety";
+      path: "/internet-safety";
+      fullPath: "/ma-natural-math/internet-safety";
+      preLoaderRoute: typeof MaNaturalMathInternetSafetyRouteImport;
+      parentRoute: typeof MaNaturalMathRouteRoute;
+    };
+    "/ma-natural-math/meeting-minutes": {
+      id: "/ma-natural-math/meeting-minutes";
+      path: "/meeting-minutes";
+      fullPath: "/ma-natural-math/meeting-minutes";
+      preLoaderRoute: typeof MaNaturalMathMeetingMinutesRouteImport;
+      parentRoute: typeof MaNaturalMathRouteRoute;
+    };
+    "/ma-natural-math/meeting-topics": {
+      id: "/ma-natural-math/meeting-topics";
+      path: "/meeting-topics";
+      fullPath: "/ma-natural-math/meeting-topics";
+      preLoaderRoute: typeof MaNaturalMathMeetingTopicsRouteImport;
+      parentRoute: typeof MaNaturalMathRouteRoute;
+    };
+    "/ma-natural-math/members": {
+      id: "/ma-natural-math/members";
+      path: "/members";
+      fullPath: "/ma-natural-math/members";
+      preLoaderRoute: typeof MaNaturalMathMembersRouteImport;
+      parentRoute: typeof MaNaturalMathRouteRoute;
+    };
+    "/ma-natural-math/work-report": {
+      id: "/ma-natural-math/work-report";
+      path: "/work-report";
+      fullPath: "/ma-natural-math/work-report";
+      preLoaderRoute: typeof MaNaturalMathWorkReportRouteImport;
+      parentRoute: typeof MaNaturalMathRouteRoute;
+    };
+    "/ma-primary/": {
+      id: "/ma-primary/";
+      path: "/";
+      fullPath: "/ma-primary/";
+      preLoaderRoute: typeof MaPrimaryIndexRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-primary/calendar-plan": {
+      id: "/ma-primary/calendar-plan";
+      path: "/calendar-plan";
+      fullPath: "/ma-primary/calendar-plan";
+      preLoaderRoute: typeof MaPrimaryCalendarPlanRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-primary/meeting-minutes": {
+      id: "/ma-primary/meeting-minutes";
+      path: "/meeting-minutes";
+      fullPath: "/ma-primary/meeting-minutes";
+      preLoaderRoute: typeof MaPrimaryMeetingMinutesRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-primary/meeting-topics": {
+      id: "/ma-primary/meeting-topics";
+      path: "/meeting-topics";
+      fullPath: "/ma-primary/meeting-topics";
+      preLoaderRoute: typeof MaPrimaryMeetingTopicsRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-primary/members": {
+      id: "/ma-primary/members";
+      path: "/members";
+      fullPath: "/ma-primary/members";
+      preLoaderRoute: typeof MaPrimaryMembersRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-primary/work-report": {
+      id: "/ma-primary/work-report";
+      path: "/work-report";
+      fullPath: "/ma-primary/work-report";
+      preLoaderRoute: typeof MaPrimaryWorkReportRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-social-humanitarian/": {
+      id: "/ma-social-humanitarian/";
+      path: "/";
+      fullPath: "/ma-social-humanitarian/";
+      preLoaderRoute: typeof MaSocialHumanitarianIndexRouteImport;
+      parentRoute: typeof MaSocialHumanitarianRouteRoute;
+    };
+    "/ma-social-humanitarian/meeting-minutes": {
+      id: "/ma-social-humanitarian/meeting-minutes";
+      path: "/meeting-minutes";
+      fullPath: "/ma-social-humanitarian/meeting-minutes";
+      preLoaderRoute: typeof MaSocialHumanitarianMeetingMinutesRouteImport;
+      parentRoute: typeof MaSocialHumanitarianRouteRoute;
+    };
+    "/ma-social-humanitarian/members": {
+      id: "/ma-social-humanitarian/members";
+      path: "/members";
+      fullPath: "/ma-social-humanitarian/members";
+      preLoaderRoute: typeof MaSocialHumanitarianMembersRouteImport;
+      parentRoute: typeof MaSocialHumanitarianRouteRoute;
+    };
+    "/ma-social-humanitarian/work-report": {
+      id: "/ma-social-humanitarian/work-report";
+      path: "/work-report";
+      fullPath: "/ma-social-humanitarian/work-report";
+      preLoaderRoute: typeof MaSocialHumanitarianWorkReportRouteImport;
+      parentRoute: typeof MaSocialHumanitarianRouteRoute;
+    };
+    "/methodical-office/": {
+      id: "/methodical-office/";
+      path: "/";
+      fullPath: "/methodical-office/";
+      preLoaderRoute: typeof MethodicalOfficeIndexRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/methodical-work": {
+      id: "/methodical-office/methodical-work";
+      path: "/methodical-work";
+      fullPath: "/methodical-office/methodical-work";
+      preLoaderRoute: typeof MethodicalOfficeMethodicalWorkRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/organization-of-methodical-work": {
+      id: "/methodical-office/organization-of-methodical-work";
+      path: "/organization-of-methodical-work";
+      fullPath: "/methodical-office/organization-of-methodical-work";
+      preLoaderRoute: typeof MethodicalOfficeOrganizationOfMethodicalWorkRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/recommendations": {
+      id: "/methodical-office/recommendations";
+      path: "/recommendations";
+      fullPath: "/methodical-office/recommendations";
+      preLoaderRoute: typeof MethodicalOfficeRecommendationsRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/teachers-methodological-achievements": {
+      id: "/methodical-office/teachers-methodological-achievements";
+      path: "/teachers-methodological-achievements";
+      fullPath: "/methodical-office/teachers-methodological-achievements";
+      preLoaderRoute: typeof MethodicalOfficeTeachersMethodologicalAchievementsRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/occupational-safety/": {
+      id: "/occupational-safety/";
+      path: "/";
+      fullPath: "/occupational-safety/";
+      preLoaderRoute: typeof OccupationalSafetyIndexRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/documentation": {
+      id: "/occupational-safety/documentation";
+      path: "/documentation";
+      fullPath: "/occupational-safety/documentation";
+      preLoaderRoute: typeof OccupationalSafetyDocumentationRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/health-and-hygiene-standards": {
+      id: "/occupational-safety/health-and-hygiene-standards";
+      path: "/health-and-hygiene-standards";
+      fullPath: "/occupational-safety/health-and-hygiene-standards";
+      preLoaderRoute: typeof OccupationalSafetyHealthAndHygieneStandardsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/health-and-safety-action-plan": {
+      id: "/occupational-safety/health-and-safety-action-plan";
+      path: "/health-and-safety-action-plan";
+      fullPath: "/occupational-safety/health-and-safety-action-plan";
+      preLoaderRoute: typeof OccupationalSafetyHealthAndSafetyActionPlanRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/procedure-for-educational-staff-and-participants-accident": {
+      id: "/occupational-safety/procedure-for-educational-staff-and-participants-accident";
+      path: "/procedure-for-educational-staff-and-participants-accident";
+      fullPath: "/occupational-safety/procedure-for-educational-staff-and-participants-accident";
+      preLoaderRoute: typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/regulatory-documents": {
+      id: "/occupational-safety/regulatory-documents";
+      path: "/regulatory-documents";
+      fullPath: "/occupational-safety/regulatory-documents";
+      preLoaderRoute: typeof OccupationalSafetyRegulatoryDocumentsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/rules-of-conduct": {
+      id: "/occupational-safety/rules-of-conduct";
+      path: "/rules-of-conduct";
+      fullPath: "/occupational-safety/rules-of-conduct";
+      preLoaderRoute: typeof OccupationalSafetyRulesOfConductRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/safety-guide": {
+      id: "/occupational-safety/safety-guide";
+      path: "/safety-guide";
+      fullPath: "/occupational-safety/safety-guide";
+      preLoaderRoute: typeof OccupationalSafetySafetyGuideRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/sanitary-regulations": {
+      id: "/occupational-safety/sanitary-regulations";
+      path: "/sanitary-regulations";
+      fullPath: "/occupational-safety/sanitary-regulations";
+      preLoaderRoute: typeof OccupationalSafetySanitaryRegulationsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/shelter": {
+      id: "/occupational-safety/shelter";
+      path: "/shelter";
+      fullPath: "/occupational-safety/shelter";
+      preLoaderRoute: typeof OccupationalSafetyShelterRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/sitemap": {
+      id: "/occupational-safety/sitemap";
+      path: "/sitemap";
+      fullPath: "/occupational-safety/sitemap";
+      preLoaderRoute: typeof OccupationalSafetySitemapRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/parent-forum/": {
+      id: "/parent-forum/";
+      path: "/";
+      fullPath: "/parent-forum/";
+      preLoaderRoute: typeof ParentForumIndexRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/50-essential-tasks-for-school-preparation": {
+      id: "/parent-forum/50-essential-tasks-for-school-preparation";
+      path: "/50-essential-tasks-for-school-preparation";
+      fullPath: "/parent-forum/50-essential-tasks-for-school-preparation";
+      preLoaderRoute: typeof ParentForum50EssentialTasksForSchoolPreparationRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/about-personal-data-protection": {
+      id: "/parent-forum/about-personal-data-protection";
+      path: "/about-personal-data-protection";
+      fullPath: "/parent-forum/about-personal-data-protection";
+      preLoaderRoute: typeof ParentForumAboutPersonalDataProtectionRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/access-control": {
+      id: "/parent-forum/access-control";
+      path: "/access-control";
+      fullPath: "/parent-forum/access-control";
+      preLoaderRoute: typeof ParentForumAccessControlRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/access-rules": {
+      id: "/parent-forum/access-rules";
+      path: "/access-rules";
+      fullPath: "/parent-forum/access-rules";
+      preLoaderRoute: typeof ParentForumAccessRulesRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/developmental-age-norms": {
+      id: "/parent-forum/developmental-age-norms";
+      path: "/developmental-age-norms";
+      fullPath: "/parent-forum/developmental-age-norms";
+      preLoaderRoute: typeof ParentForumDevelopmentalAgeNormsRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/preparing-5-year-olds-for-school": {
+      id: "/parent-forum/preparing-5-year-olds-for-school";
+      path: "/preparing-5-year-olds-for-school";
+      fullPath: "/parent-forum/preparing-5-year-olds-for-school";
+      preLoaderRoute: typeof ParentForumPreparing5YearOldsForSchoolRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/sitemap": {
+      id: "/parent-forum/sitemap";
+      path: "/sitemap";
+      fullPath: "/parent-forum/sitemap";
+      preLoaderRoute: typeof ParentForumSitemapRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/tips-for-parents": {
+      id: "/parent-forum/tips-for-parents";
+      path: "/tips-for-parents";
+      fullPath: "/parent-forum/tips-for-parents";
+      preLoaderRoute: typeof ParentForumTipsForParentsRouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/social-and-psychological-service/": {
+      id: "/social-and-psychological-service/";
+      path: "/";
+      fullPath: "/social-and-psychological-service/";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceIndexRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/sitemap": {
+      id: "/social-and-psychological-service/sitemap";
+      path: "/sitemap";
+      fullPath: "/social-and-psychological-service/sitemap";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSitemapRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/(main)/achievements/pupil": {
+      id: "/(main)/achievements/pupil";
+      path: "/achievements/pupil";
+      fullPath: "/achievements/pupil";
+      preLoaderRoute: typeof mainAchievementsPupilRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/achievements/school": {
+      id: "/(main)/achievements/school";
+      path: "/achievements/school";
+      fullPath: "/achievements/school";
+      preLoaderRoute: typeof mainAchievementsSchoolRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/achievements/school-pride": {
+      id: "/(main)/achievements/school-pride";
+      path: "/achievements/school-pride";
+      fullPath: "/achievements/school-pride";
+      preLoaderRoute: typeof mainAchievementsSchoolPrideRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/achievements/teacher": {
+      id: "/(main)/achievements/teacher";
+      path: "/achievements/teacher";
+      fullPath: "/achievements/teacher";
+      preLoaderRoute: typeof mainAchievementsTeacherRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/(main)/album/": {
+      id: "/(main)/album/";
+      path: "/";
+      fullPath: "/album/";
+      preLoaderRoute: typeof mainAlbumIndexRouteImport;
+      parentRoute: typeof mainAlbumRoute;
+    };
+    "/(main)/album/$id": {
+      id: "/(main)/album/$id";
+      path: "/$id";
+      fullPath: "/album/$id";
+      preLoaderRoute: typeof mainAlbumIdRouteImport;
+      parentRoute: typeof mainAlbumRoute;
+    };
+    "/(main)/posts/$type": {
+      id: "/(main)/posts/$type";
+      path: "/posts/$type";
+      fullPath: "/posts/$type";
+      preLoaderRoute: typeof mainPostsTypeRouteImport;
+      parentRoute: typeof mainRouteRoute;
+    };
+    "/educational-process/gifted-pupils/": {
+      id: "/educational-process/gifted-pupils/";
+      path: "/gifted-pupils";
+      fullPath: "/educational-process/gifted-pupils/";
+      preLoaderRoute: typeof EducationalProcessGiftedPupilsIndexRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-process/gifted-pupils/scientific-research-work": {
+      id: "/educational-process/gifted-pupils/scientific-research-work";
+      path: "/gifted-pupils/scientific-research-work";
+      fullPath: "/educational-process/gifted-pupils/scientific-research-work";
+      preLoaderRoute: typeof EducationalProcessGiftedPupilsScientificResearchWorkRouteImport;
+      parentRoute: typeof EducationalProcessRouteRoute;
+    };
+    "/educational-work/ca-primrose/": {
+      id: "/educational-work/ca-primrose/";
+      path: "/ca-primrose";
+      fullPath: "/educational-work/ca-primrose/";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseIndexRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ca-primrose/charter": {
+      id: "/educational-work/ca-primrose/charter";
+      path: "/ca-primrose/charter";
+      fullPath: "/educational-work/ca-primrose/charter";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseCharterRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ca-primrose/conditions-for-effectiveness": {
+      id: "/educational-work/ca-primrose/conditions-for-effectiveness";
+      path: "/ca-primrose/conditions-for-effectiveness";
+      fullPath: "/educational-work/ca-primrose/conditions-for-effectiveness";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseConditionsForEffectivenessRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ca-primrose/directions": {
+      id: "/educational-work/ca-primrose/directions";
+      path: "/ca-primrose/directions";
+      fullPath: "/educational-work/ca-primrose/directions";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseDirectionsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ca-primrose/news": {
+      id: "/educational-work/ca-primrose/news";
+      path: "/ca-primrose/news";
+      fullPath: "/educational-work/ca-primrose/news";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ca-primrose/presentations": {
+      id: "/educational-work/ca-primrose/presentations";
+      path: "/ca-primrose/presentations";
+      fullPath: "/educational-work/ca-primrose/presentations";
+      preLoaderRoute: typeof EducationalWorkCaPrimrosePresentationsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ca-primrose/rules": {
+      id: "/educational-work/ca-primrose/rules";
+      path: "/ca-primrose/rules";
+      fullPath: "/educational-work/ca-primrose/rules";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseRulesRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/ca-primrose/structure": {
+      id: "/educational-work/ca-primrose/structure";
+      path: "/ca-primrose/structure";
+      fullPath: "/educational-work/ca-primrose/structure";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseStructureRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/career-guidance/": {
+      id: "/educational-work/career-guidance/";
+      path: "/career-guidance";
+      fullPath: "/educational-work/career-guidance/";
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceIndexRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/career-guidance/new-challenges-and-prospects": {
+      id: "/educational-work/career-guidance/new-challenges-and-prospects";
+      path: "/career-guidance/new-challenges-and-prospects";
+      fullPath: "/educational-work/career-guidance/new-challenges-and-prospects";
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/career-guidance/news": {
+      id: "/educational-work/career-guidance/news";
+      path: "/career-guidance/news";
+      fullPath: "/educational-work/career-guidance/news";
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/career-guidance/student-career-guidance-card": {
+      id: "/educational-work/career-guidance/student-career-guidance-card";
+      path: "/career-guidance/student-career-guidance-card";
+      fullPath: "/educational-work/career-guidance/student-career-guidance-card";
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/career-guidance/useful-information": {
+      id: "/educational-work/career-guidance/useful-information";
+      path: "/career-guidance/useful-information";
+      fullPath: "/educational-work/career-guidance/useful-information";
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceUsefulInformationRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/falcon-dzhura/": {
+      id: "/educational-work/falcon-dzhura/";
+      path: "/falcon-dzhura";
+      fullPath: "/educational-work/falcon-dzhura/";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraIndexRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/falcon-dzhura/guidelines": {
+      id: "/educational-work/falcon-dzhura/guidelines";
+      path: "/falcon-dzhura/guidelines";
+      fullPath: "/educational-work/falcon-dzhura/guidelines";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraGuidelinesRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/falcon-dzhura/news": {
+      id: "/educational-work/falcon-dzhura/news";
+      path: "/falcon-dzhura/news";
+      fullPath: "/educational-work/falcon-dzhura/news";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraNewsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/falcon-dzhura/patrols": {
+      id: "/educational-work/falcon-dzhura/patrols";
+      path: "/falcon-dzhura/patrols";
+      fullPath: "/educational-work/falcon-dzhura/patrols";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraPatrolsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/falcon-dzhura/regulation": {
+      id: "/educational-work/falcon-dzhura/regulation";
+      path: "/falcon-dzhura/regulation";
+      fullPath: "/educational-work/falcon-dzhura/regulation";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraRegulationRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/falcon-dzhura/terms": {
+      id: "/educational-work/falcon-dzhura/terms";
+      path: "/falcon-dzhura/terms";
+      fullPath: "/educational-work/falcon-dzhura/terms";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraTermsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/national-and-patriotic-education/": {
+      id: "/educational-work/national-and-patriotic-education/";
+      path: "/national-and-patriotic-education";
+      fullPath: "/educational-work/national-and-patriotic-education/";
+      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationIndexRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/national-and-patriotic-education/action-plans": {
+      id: "/educational-work/national-and-patriotic-education/action-plans";
+      path: "/national-and-patriotic-education/action-plans";
+      fullPath: "/educational-work/national-and-patriotic-education/action-plans";
+      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationActionPlansRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/national-and-patriotic-education/heroes-live-forever": {
+      id: "/educational-work/national-and-patriotic-education/heroes-live-forever";
+      path: "/national-and-patriotic-education/heroes-live-forever";
+      fullPath: "/educational-work/national-and-patriotic-education/heroes-live-forever";
+      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/national-and-patriotic-education/regulatory-documents": {
+      id: "/educational-work/national-and-patriotic-education/regulatory-documents";
+      path: "/national-and-patriotic-education/regulatory-documents";
+      fullPath: "/educational-work/national-and-patriotic-education/regulatory-documents";
+      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/national-and-patriotic-education/report": {
+      id: "/educational-work/national-and-patriotic-education/report";
+      path: "/national-and-patriotic-education/report";
+      fullPath: "/educational-work/national-and-patriotic-education/report";
+      preLoaderRoute: typeof EducationalWorkNationalAndPatrioticEducationReportRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/safe-educational-environment/": {
+      id: "/educational-work/safe-educational-environment/";
+      path: "/safe-educational-environment";
+      fullPath: "/educational-work/safe-educational-environment/";
+      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentIndexRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/safe-educational-environment/bullying-prevention-and-response": {
+      id: "/educational-work/safe-educational-environment/bullying-prevention-and-response";
+      path: "/safe-educational-environment/bullying-prevention-and-response";
+      fullPath: "/educational-work/safe-educational-environment/bullying-prevention-and-response";
+      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/safe-educational-environment/information-digest": {
+      id: "/educational-work/safe-educational-environment/information-digest";
+      path: "/safe-educational-environment/information-digest";
+      fullPath: "/educational-work/safe-educational-environment/information-digest";
+      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/educational-work/safe-educational-environment/regulatory-documents": {
+      id: "/educational-work/safe-educational-environment/regulatory-documents";
+      path: "/safe-educational-environment/regulatory-documents";
+      fullPath: "/educational-work/safe-educational-environment/regulatory-documents";
+      preLoaderRoute: typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRouteImport;
+      parentRoute: typeof EducationalWorkRouteRoute;
+    };
+    "/ma-primary/methodological-achievements/certificates": {
+      id: "/ma-primary/methodological-achievements/certificates";
+      path: "/methodological-achievements/certificates";
+      fullPath: "/ma-primary/methodological-achievements/certificates";
+      preLoaderRoute: typeof MaPrimaryMethodologicalAchievementsCertificatesRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-primary/methodological-achievements/educational-activities": {
+      id: "/ma-primary/methodological-achievements/educational-activities";
+      path: "/methodological-achievements/educational-activities";
+      fullPath: "/ma-primary/methodological-achievements/educational-activities";
+      preLoaderRoute: typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/ma-primary/methodological-achievements/pupils-work": {
+      id: "/ma-primary/methodological-achievements/pupils-work";
+      path: "/methodological-achievements/pupils-work";
+      fullPath: "/ma-primary/methodological-achievements/pupils-work";
+      preLoaderRoute: typeof MaPrimaryMethodologicalAchievementsPupilsWorkRouteImport;
+      parentRoute: typeof MaPrimaryRouteRoute;
+    };
+    "/methodical-office/methodical-council/committee-members": {
+      id: "/methodical-office/methodical-council/committee-members";
+      path: "/methodical-council/committee-members";
+      fullPath: "/methodical-office/methodical-council/committee-members";
+      preLoaderRoute: typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/methodical-council/regulatory-documents": {
+      id: "/methodical-office/methodical-council/regulatory-documents";
+      path: "/methodical-council/regulatory-documents";
+      fullPath: "/methodical-office/methodical-council/regulatory-documents";
+      preLoaderRoute: typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/methodical-council/work-plan": {
+      id: "/methodical-office/methodical-council/work-plan";
+      path: "/methodical-council/work-plan";
+      fullPath: "/methodical-office/methodical-council/work-plan";
+      preLoaderRoute: typeof MethodicalOfficeMethodicalCouncilWorkPlanRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/teacher-certification/indicative-professional-development-plan": {
+      id: "/methodical-office/teacher-certification/indicative-professional-development-plan";
+      path: "/teacher-certification/indicative-professional-development-plan";
+      fullPath: "/methodical-office/teacher-certification/indicative-professional-development-plan";
+      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/teacher-certification/lists-of-teachers-under-certification": {
+      id: "/methodical-office/teacher-certification/lists-of-teachers-under-certification";
+      path: "/teacher-certification/lists-of-teachers-under-certification";
+      fullPath: "/methodical-office/teacher-certification/lists-of-teachers-under-certification";
+      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/teacher-certification/long-term-plan": {
+      id: "/methodical-office/teacher-certification/long-term-plan";
+      path: "/teacher-certification/long-term-plan";
+      fullPath: "/methodical-office/teacher-certification/long-term-plan";
+      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationLongTermPlanRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff": {
+      id: "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff";
+      path: "/teacher-certification/qualitative-composition-of-teaching-staff";
+      fullPath: "/methodical-office/teacher-certification/qualitative-composition-of-teaching-staff";
+      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/methodical-office/teacher-certification/regulatory-documents": {
+      id: "/methodical-office/teacher-certification/regulatory-documents";
+      path: "/teacher-certification/regulatory-documents";
+      fullPath: "/methodical-office/teacher-certification/regulatory-documents";
+      preLoaderRoute: typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRouteImport;
+      parentRoute: typeof MethodicalOfficeRouteRoute;
+    };
+    "/occupational-safety/civil-protection/access-control": {
+      id: "/occupational-safety/civil-protection/access-control";
+      path: "/civil-protection/access-control";
+      fullPath: "/occupational-safety/civil-protection/access-control";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionAccessControlRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/access-rules": {
+      id: "/occupational-safety/civil-protection/access-rules";
+      path: "/civil-protection/access-rules";
+      fullPath: "/occupational-safety/civil-protection/access-rules";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionAccessRulesRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/evacuation": {
+      id: "/occupational-safety/civil-protection/evacuation";
+      path: "/civil-protection/evacuation";
+      fullPath: "/occupational-safety/civil-protection/evacuation";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionEvacuationRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/hostage-taking": {
+      id: "/occupational-safety/civil-protection/hostage-taking";
+      path: "/civil-protection/hostage-taking";
+      fullPath: "/occupational-safety/civil-protection/hostage-taking";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionHostageTakingRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/learn-to-survive": {
+      id: "/occupational-safety/civil-protection/learn-to-survive";
+      path: "/civil-protection/learn-to-survive";
+      fullPath: "/occupational-safety/civil-protection/learn-to-survive";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionLearnToSurviveRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/mine-safety": {
+      id: "/occupational-safety/civil-protection/mine-safety";
+      path: "/civil-protection/mine-safety";
+      fullPath: "/occupational-safety/civil-protection/mine-safety";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionMineSafetyRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/population-actions-during-evacuation": {
+      id: "/occupational-safety/civil-protection/population-actions-during-evacuation";
+      path: "/civil-protection/population-actions-during-evacuation";
+      fullPath: "/occupational-safety/civil-protection/population-actions-during-evacuation";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/regulatory-documents": {
+      id: "/occupational-safety/civil-protection/regulatory-documents";
+      path: "/civil-protection/regulatory-documents";
+      fullPath: "/occupational-safety/civil-protection/regulatory-documents";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/safety-abc": {
+      id: "/occupational-safety/civil-protection/safety-abc";
+      path: "/civil-protection/safety-abc";
+      fullPath: "/occupational-safety/civil-protection/safety-abc";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionSafetyAbcRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/safety-guide": {
+      id: "/occupational-safety/civil-protection/safety-guide";
+      path: "/civil-protection/safety-guide";
+      fullPath: "/occupational-safety/civil-protection/safety-guide";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionSafetyGuideRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/civil-protection/sesu": {
+      id: "/occupational-safety/civil-protection/sesu";
+      path: "/civil-protection/sesu";
+      fullPath: "/occupational-safety/civil-protection/sesu";
+      preLoaderRoute: typeof OccupationalSafetyCivilProtectionSesuRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/covid-19/": {
+      id: "/occupational-safety/covid-19/";
+      path: "/covid-19";
+      fullPath: "/occupational-safety/covid-19/";
+      preLoaderRoute: typeof OccupationalSafetyCovid19IndexRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/covid-19/algorithm-of-actions": {
+      id: "/occupational-safety/covid-19/algorithm-of-actions";
+      path: "/covid-19/algorithm-of-actions";
+      fullPath: "/occupational-safety/covid-19/algorithm-of-actions";
+      preLoaderRoute: typeof OccupationalSafetyCovid19AlgorithmOfActionsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/covid-19/prevention": {
+      id: "/occupational-safety/covid-19/prevention";
+      path: "/covid-19/prevention";
+      fullPath: "/occupational-safety/covid-19/prevention";
+      preLoaderRoute: typeof OccupationalSafetyCovid19PreventionRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/covid-19/reminder-for-parents": {
+      id: "/occupational-safety/covid-19/reminder-for-parents";
+      path: "/covid-19/reminder-for-parents";
+      fullPath: "/occupational-safety/covid-19/reminder-for-parents";
+      preLoaderRoute: typeof OccupationalSafetyCovid19ReminderForParentsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/covid-19/reminder-for-school-staff": {
+      id: "/occupational-safety/covid-19/reminder-for-school-staff";
+      path: "/covid-19/reminder-for-school-staff";
+      fullPath: "/occupational-safety/covid-19/reminder-for-school-staff";
+      preLoaderRoute: typeof OccupationalSafetyCovid19ReminderForSchoolStaffRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/meals/": {
+      id: "/occupational-safety/meals/";
+      path: "/meals";
+      fullPath: "/occupational-safety/meals/";
+      preLoaderRoute: typeof OccupationalSafetyMealsIndexRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/meals/regulatory-documents": {
+      id: "/occupational-safety/meals/regulatory-documents";
+      path: "/meals/regulatory-documents";
+      fullPath: "/occupational-safety/meals/regulatory-documents";
+      preLoaderRoute: typeof OccupationalSafetyMealsRegulatoryDocumentsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/meals/useful-tips": {
+      id: "/occupational-safety/meals/useful-tips";
+      path: "/meals/useful-tips";
+      fullPath: "/occupational-safety/meals/useful-tips";
+      preLoaderRoute: typeof OccupationalSafetyMealsUsefulTipsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/medical-care/": {
+      id: "/occupational-safety/medical-care/";
+      path: "/medical-care";
+      fullPath: "/occupational-safety/medical-care/";
+      preLoaderRoute: typeof OccupationalSafetyMedicalCareIndexRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/medical-care/medical-examination-of-employees": {
+      id: "/occupational-safety/medical-care/medical-examination-of-employees";
+      path: "/medical-care/medical-examination-of-employees";
+      fullPath: "/occupational-safety/medical-care/medical-examination-of-employees";
+      preLoaderRoute: typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/medical-care/tips": {
+      id: "/occupational-safety/medical-care/tips";
+      path: "/medical-care/tips";
+      fullPath: "/occupational-safety/medical-care/tips";
+      preLoaderRoute: typeof OccupationalSafetyMedicalCareTipsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/occupational-safety/medical-care/vaccinations": {
+      id: "/occupational-safety/medical-care/vaccinations";
+      path: "/medical-care/vaccinations";
+      fullPath: "/occupational-safety/medical-care/vaccinations";
+      preLoaderRoute: typeof OccupationalSafetyMedicalCareVaccinationsRouteImport;
+      parentRoute: typeof OccupationalSafetyRouteRoute;
+    };
+    "/parent-forum/admission-policy/grade-1": {
+      id: "/parent-forum/admission-policy/grade-1";
+      path: "/admission-policy/grade-1";
+      fullPath: "/parent-forum/admission-policy/grade-1";
+      preLoaderRoute: typeof ParentForumAdmissionPolicyGrade1RouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/parent-forum/admission-policy/grade-2-9": {
+      id: "/parent-forum/admission-policy/grade-2-9";
+      path: "/admission-policy/grade-2-9";
+      fullPath: "/parent-forum/admission-policy/grade-2-9";
+      preLoaderRoute: typeof ParentForumAdmissionPolicyGrade29RouteImport;
+      parentRoute: typeof ParentForumRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/": {
+      id: "/social-and-psychological-service/practical-psychologist/";
+      path: "/practical-psychologist";
+      fullPath: "/social-and-psychological-service/practical-psychologist/";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistIndexRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/annual-work-plan": {
+      id: "/social-and-psychological-service/practical-psychologist/annual-work-plan";
+      path: "/practical-psychologist/annual-work-plan";
+      fullPath: "/social-and-psychological-service/practical-psychologist/annual-work-plan";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/hotline-numbers": {
+      id: "/social-and-psychological-service/practical-psychologist/hotline-numbers";
+      path: "/practical-psychologist/hotline-numbers";
+      fullPath: "/social-and-psychological-service/practical-psychologist/hotline-numbers";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/regulatory-documents": {
+      id: "/social-and-psychological-service/practical-psychologist/regulatory-documents";
+      path: "/practical-psychologist/regulatory-documents";
+      fullPath: "/social-and-psychological-service/practical-psychologist/regulatory-documents";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/resilience-center": {
+      id: "/social-and-psychological-service/practical-psychologist/resilience-center";
+      path: "/practical-psychologist/resilience-center";
+      fullPath: "/social-and-psychological-service/practical-psychologist/resilience-center";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/tips-for-parents": {
+      id: "/social-and-psychological-service/practical-psychologist/tips-for-parents";
+      path: "/practical-psychologist/tips-for-parents";
+      fullPath: "/social-and-psychological-service/practical-psychologist/tips-for-parents";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/tips-for-pupils": {
+      id: "/social-and-psychological-service/practical-psychologist/tips-for-pupils";
+      path: "/practical-psychologist/tips-for-pupils";
+      fullPath: "/social-and-psychological-service/practical-psychologist/tips-for-pupils";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/practical-psychologist/tips-for-teachers": {
+      id: "/social-and-psychological-service/practical-psychologist/tips-for-teachers";
+      path: "/practical-psychologist/tips-for-teachers";
+      fullPath: "/social-and-psychological-service/practical-psychologist/tips-for-teachers";
+      preLoaderRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/": {
+      id: "/social-and-psychological-service/social-pedagogue/";
+      path: "/social-pedagogue";
+      fullPath: "/social-and-psychological-service/social-pedagogue/";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueIndexRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/annual-work-plan": {
+      id: "/social-and-psychological-service/social-pedagogue/annual-work-plan";
+      path: "/social-pedagogue/annual-work-plan";
+      fullPath: "/social-and-psychological-service/social-pedagogue/annual-work-plan";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/hotline-numbers": {
+      id: "/social-and-psychological-service/social-pedagogue/hotline-numbers";
+      path: "/social-pedagogue/hotline-numbers";
+      fullPath: "/social-and-psychological-service/social-pedagogue/hotline-numbers";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/information-asc": {
+      id: "/social-and-psychological-service/social-pedagogue/information-asc";
+      path: "/social-pedagogue/information-asc";
+      fullPath: "/social-and-psychological-service/social-pedagogue/information-asc";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/regulatory-documents": {
+      id: "/social-and-psychological-service/social-pedagogue/regulatory-documents";
+      path: "/social-pedagogue/regulatory-documents";
+      fullPath: "/social-and-psychological-service/social-pedagogue/regulatory-documents";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/safe-internet": {
+      id: "/social-and-psychological-service/social-pedagogue/safe-internet";
+      path: "/social-pedagogue/safe-internet";
+      fullPath: "/social-and-psychological-service/social-pedagogue/safe-internet";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/tips-for-parents": {
+      id: "/social-and-psychological-service/social-pedagogue/tips-for-parents";
+      path: "/social-pedagogue/tips-for-parents";
+      fullPath: "/social-and-psychological-service/social-pedagogue/tips-for-parents";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/tips-for-teachers": {
+      id: "/social-and-psychological-service/social-pedagogue/tips-for-teachers";
+      path: "/social-pedagogue/tips-for-teachers";
+      fullPath: "/social-and-psychological-service/social-pedagogue/tips-for-teachers";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families": {
+      id: "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families";
+      path: "/social-pedagogue/tips-for-teachers-on-working-with-families";
+      fullPath: "/social-and-psychological-service/social-pedagogue/tips-for-teachers-on-working-with-families";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood": {
+      id: "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood";
+      path: "/social-pedagogue/work-in-the-neighborhood";
+      fullPath: "/social-and-psychological-service/social-pedagogue/work-in-the-neighborhood";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/speech-therapist/": {
+      id: "/social-and-psychological-service/speech-therapist/";
+      path: "/speech-therapist";
+      fullPath: "/social-and-psychological-service/speech-therapist/";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistIndexRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/speech-therapist/annual-work-plan": {
+      id: "/social-and-psychological-service/speech-therapist/annual-work-plan";
+      path: "/speech-therapist/annual-work-plan";
+      fullPath: "/social-and-psychological-service/speech-therapist/annual-work-plan";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/speech-therapist/institution-assignments": {
+      id: "/social-and-psychological-service/speech-therapist/institution-assignments";
+      path: "/speech-therapist/institution-assignments";
+      fullPath: "/social-and-psychological-service/speech-therapist/institution-assignments";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/speech-therapist/regulatory-documents": {
+      id: "/social-and-psychological-service/speech-therapist/regulatory-documents";
+      path: "/speech-therapist/regulatory-documents";
+      fullPath: "/social-and-psychological-service/speech-therapist/regulatory-documents";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/speech-therapist/tips-for-parents": {
+      id: "/social-and-psychological-service/speech-therapist/tips-for-parents";
+      path: "/speech-therapist/tips-for-parents";
+      fullPath: "/social-and-psychological-service/speech-therapist/tips-for-parents";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/social-and-psychological-service/speech-therapist/tips-for-pupils": {
+      id: "/social-and-psychological-service/speech-therapist/tips-for-pupils";
+      path: "/speech-therapist/tips-for-pupils";
+      fullPath: "/social-and-psychological-service/speech-therapist/tips-for-pupils";
+      preLoaderRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRouteImport;
+      parentRoute: typeof SocialAndPsychologicalServiceRouteRoute;
+    };
+    "/(main)/posts/$type/": {
+      id: "/(main)/posts/$type/";
+      path: "/";
+      fullPath: "/posts/$type/";
+      preLoaderRoute: typeof mainPostsTypeIndexRouteImport;
+      parentRoute: typeof mainPostsTypeRoute;
+    };
+    "/(main)/posts/$type/$id": {
+      id: "/(main)/posts/$type/$id";
+      path: "/$id";
+      fullPath: "/posts/$type/$id";
+      preLoaderRoute: typeof mainPostsTypeIdRouteImport;
+      parentRoute: typeof mainPostsTypeRoute;
+    };
+    "/educational-work/ca-primrose/news/": {
+      id: "/educational-work/ca-primrose/news/";
+      path: "/";
+      fullPath: "/educational-work/ca-primrose/news/";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsIndexRouteImport;
+      parentRoute: typeof EducationalWorkCaPrimroseNewsRoute;
+    };
+    "/educational-work/ca-primrose/news/$id": {
+      id: "/educational-work/ca-primrose/news/$id";
+      path: "/$id";
+      fullPath: "/educational-work/ca-primrose/news/$id";
+      preLoaderRoute: typeof EducationalWorkCaPrimroseNewsIdRouteImport;
+      parentRoute: typeof EducationalWorkCaPrimroseNewsRoute;
+    };
+    "/educational-work/career-guidance/news/": {
+      id: "/educational-work/career-guidance/news/";
+      path: "/";
+      fullPath: "/educational-work/career-guidance/news/";
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewsIndexRouteImport;
+      parentRoute: typeof EducationalWorkCareerGuidanceNewsRoute;
+    };
+    "/educational-work/career-guidance/news/$id": {
+      id: "/educational-work/career-guidance/news/$id";
+      path: "/$id";
+      fullPath: "/educational-work/career-guidance/news/$id";
+      preLoaderRoute: typeof EducationalWorkCareerGuidanceNewsIdRouteImport;
+      parentRoute: typeof EducationalWorkCareerGuidanceNewsRoute;
+    };
+    "/educational-work/falcon-dzhura/news/": {
+      id: "/educational-work/falcon-dzhura/news/";
+      path: "/";
+      fullPath: "/educational-work/falcon-dzhura/news/";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraNewsIndexRouteImport;
+      parentRoute: typeof EducationalWorkFalconDzhuraNewsRoute;
+    };
+    "/educational-work/falcon-dzhura/news/$id": {
+      id: "/educational-work/falcon-dzhura/news/$id";
+      path: "/$id";
+      fullPath: "/educational-work/falcon-dzhura/news/$id";
+      preLoaderRoute: typeof EducationalWorkFalconDzhuraNewsIdRouteImport;
+      parentRoute: typeof EducationalWorkFalconDzhuraNewsRoute;
+    };
+    "/api/github/sha/$repo/$sha": {
+      id: "/api/github/sha/$repo/$sha";
+      path: "/api/github/sha/$repo/$sha";
+      fullPath: "/api/github/sha/$repo/$sha";
+      preLoaderRoute: typeof ApiGithubShaRepoShaRouteImport;
+      parentRoute: typeof rootRouteImport;
+    };
   }
 }
 
 interface mainAlbumRouteChildren {
-  mainAlbumIdRoute: typeof mainAlbumIdRoute
-  mainAlbumIndexRoute: typeof mainAlbumIndexRoute
+  mainAlbumIdRoute: typeof mainAlbumIdRoute;
+  mainAlbumIndexRoute: typeof mainAlbumIndexRoute;
 }
 
 const mainAlbumRouteChildren: mainAlbumRouteChildren = {
   mainAlbumIdRoute: mainAlbumIdRoute,
   mainAlbumIndexRoute: mainAlbumIndexRoute,
-}
+};
 
-const mainAlbumRouteWithChildren = mainAlbumRoute._addFileChildren(
-  mainAlbumRouteChildren,
-)
+const mainAlbumRouteWithChildren = mainAlbumRoute._addFileChildren(mainAlbumRouteChildren);
 
 interface mainPostsTypeRouteChildren {
-  mainPostsTypeIdRoute: typeof mainPostsTypeIdRoute
-  mainPostsTypeIndexRoute: typeof mainPostsTypeIndexRoute
+  mainPostsTypeIdRoute: typeof mainPostsTypeIdRoute;
+  mainPostsTypeIndexRoute: typeof mainPostsTypeIndexRoute;
 }
 
 const mainPostsTypeRouteChildren: mainPostsTypeRouteChildren = {
   mainPostsTypeIdRoute: mainPostsTypeIdRoute,
   mainPostsTypeIndexRoute: mainPostsTypeIndexRoute,
-}
+};
 
 const mainPostsTypeRouteWithChildren = mainPostsTypeRoute._addFileChildren(
   mainPostsTypeRouteChildren,
-)
+);
 
 interface mainRouteRouteChildren {
-  mainAboutRoute: typeof mainAboutRoute
-  mainAlbumRoute: typeof mainAlbumRouteWithChildren
-  mainBudgetFundsRoute: typeof mainBudgetFundsRoute
-  mainDistanceLearningRoute: typeof mainDistanceLearningRoute
-  mainEnergyEfficiencyRoute: typeof mainEnergyEfficiencyRoute
-  mainFeedbackRoute: typeof mainFeedbackRoute
-  mainGraduatesRoute: typeof mainGraduatesRoute
-  mainHistoryRoute: typeof mainHistoryRoute
-  mainInformantLettersRoute: typeof mainInformantLettersRoute
-  mainMeetingsWithDirectorRoute: typeof mainMeetingsWithDirectorRoute
-  mainMethodologicalOrganizationalMeetingsRoute: typeof mainMethodologicalOrganizationalMeetingsRoute
-  mainNeedsRoute: typeof mainNeedsRoute
-  mainNonBudgetFundsRoute: typeof mainNonBudgetFundsRoute
-  mainParentCommitteeRoute: typeof mainParentCommitteeRoute
-  mainPedagogicalCouncilsRoute: typeof mainPedagogicalCouncilsRoute
-  mainPublicInfoRoute: typeof mainPublicInfoRoute
-  mainRegulatoryDocumentsRoute: typeof mainRegulatoryDocumentsRoute
-  mainSitemapRoute: typeof mainSitemapRoute
-  mainStaffRoute: typeof mainStaffRoute
-  mainTextbooksRoute: typeof mainTextbooksRoute
-  mainIndexRoute: typeof mainIndexRoute
-  mainAchievementsPupilRoute: typeof mainAchievementsPupilRoute
-  mainAchievementsSchoolRoute: typeof mainAchievementsSchoolRoute
-  mainAchievementsSchoolPrideRoute: typeof mainAchievementsSchoolPrideRoute
-  mainAchievementsTeacherRoute: typeof mainAchievementsTeacherRoute
-  mainPostsTypeRoute: typeof mainPostsTypeRouteWithChildren
+  mainAboutRoute: typeof mainAboutRoute;
+  mainAlbumRoute: typeof mainAlbumRouteWithChildren;
+  mainBudgetFundsRoute: typeof mainBudgetFundsRoute;
+  mainDistanceLearningRoute: typeof mainDistanceLearningRoute;
+  mainEnergyEfficiencyRoute: typeof mainEnergyEfficiencyRoute;
+  mainFeedbackRoute: typeof mainFeedbackRoute;
+  mainGraduatesRoute: typeof mainGraduatesRoute;
+  mainHistoryRoute: typeof mainHistoryRoute;
+  mainInformantLettersRoute: typeof mainInformantLettersRoute;
+  mainMeetingsWithDirectorRoute: typeof mainMeetingsWithDirectorRoute;
+  mainMethodologicalOrganizationalMeetingsRoute: typeof mainMethodologicalOrganizationalMeetingsRoute;
+  mainNeedsRoute: typeof mainNeedsRoute;
+  mainNonBudgetFundsRoute: typeof mainNonBudgetFundsRoute;
+  mainParentCommitteeRoute: typeof mainParentCommitteeRoute;
+  mainPedagogicalCouncilsRoute: typeof mainPedagogicalCouncilsRoute;
+  mainPublicInfoRoute: typeof mainPublicInfoRoute;
+  mainRegulatoryDocumentsRoute: typeof mainRegulatoryDocumentsRoute;
+  mainSitemapRoute: typeof mainSitemapRoute;
+  mainStaffRoute: typeof mainStaffRoute;
+  mainTextbooksRoute: typeof mainTextbooksRoute;
+  mainIndexRoute: typeof mainIndexRoute;
+  mainAchievementsPupilRoute: typeof mainAchievementsPupilRoute;
+  mainAchievementsSchoolRoute: typeof mainAchievementsSchoolRoute;
+  mainAchievementsSchoolPrideRoute: typeof mainAchievementsSchoolPrideRoute;
+  mainAchievementsTeacherRoute: typeof mainAchievementsTeacherRoute;
+  mainPostsTypeRoute: typeof mainPostsTypeRouteWithChildren;
 }
 
 const mainRouteRouteChildren: mainRouteRouteChildren = {
@@ -4247,8 +4159,7 @@ const mainRouteRouteChildren: mainRouteRouteChildren = {
   mainHistoryRoute: mainHistoryRoute,
   mainInformantLettersRoute: mainInformantLettersRoute,
   mainMeetingsWithDirectorRoute: mainMeetingsWithDirectorRoute,
-  mainMethodologicalOrganizationalMeetingsRoute:
-    mainMethodologicalOrganizationalMeetingsRoute,
+  mainMethodologicalOrganizationalMeetingsRoute: mainMethodologicalOrganizationalMeetingsRoute,
   mainNeedsRoute: mainNeedsRoute,
   mainNonBudgetFundsRoute: mainNonBudgetFundsRoute,
   mainParentCommitteeRoute: mainParentCommitteeRoute,
@@ -4264,203 +4175,172 @@ const mainRouteRouteChildren: mainRouteRouteChildren = {
   mainAchievementsSchoolPrideRoute: mainAchievementsSchoolPrideRoute,
   mainAchievementsTeacherRoute: mainAchievementsTeacherRoute,
   mainPostsTypeRoute: mainPostsTypeRouteWithChildren,
-}
+};
 
-const mainRouteRouteWithChildren = mainRouteRoute._addFileChildren(
-  mainRouteRouteChildren,
-)
+const mainRouteRouteWithChildren = mainRouteRoute._addFileChildren(mainRouteRouteChildren);
 
 interface EducationalProcessRouteRouteChildren {
-  EducationalProcessClassDistributionRoute: typeof EducationalProcessClassDistributionRoute
-  EducationalProcessClassPeriodRoute: typeof EducationalProcessClassPeriodRoute
-  EducationalProcessCompetitionRegulationsRoute: typeof EducationalProcessCompetitionRegulationsRoute
-  EducationalProcessEducationalProgramsRoute: typeof EducationalProcessEducationalProgramsRoute
-  EducationalProcessEnrollmentTransfersGraduationRoute: typeof EducationalProcessEnrollmentTransfersGraduationRoute
-  EducationalProcessEvaluationCriteriaRoute: typeof EducationalProcessEvaluationCriteriaRoute
-  EducationalProcessInstructionalMethodologicalRecommendationsRoute: typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute
-  EducationalProcessPupilsPerformanceMonitoringRoute: typeof EducationalProcessPupilsPerformanceMonitoringRoute
-  EducationalProcessResultsOfTextbookSelectionRoute: typeof EducationalProcessResultsOfTextbookSelectionRoute
-  EducationalProcessSitemapRoute: typeof EducationalProcessSitemapRoute
-  EducationalProcessSubjectWeeksRoute: typeof EducationalProcessSubjectWeeksRoute
-  EducationalProcessWorkPlanRoute: typeof EducationalProcessWorkPlanRoute
-  EducationalProcessIndexRoute: typeof EducationalProcessIndexRoute
-  EducationalProcessGiftedPupilsScientificResearchWorkRoute: typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute
-  EducationalProcessGiftedPupilsIndexRoute: typeof EducationalProcessGiftedPupilsIndexRoute
+  EducationalProcessClassDistributionRoute: typeof EducationalProcessClassDistributionRoute;
+  EducationalProcessClassPeriodRoute: typeof EducationalProcessClassPeriodRoute;
+  EducationalProcessCompetitionRegulationsRoute: typeof EducationalProcessCompetitionRegulationsRoute;
+  EducationalProcessEducationalProgramsRoute: typeof EducationalProcessEducationalProgramsRoute;
+  EducationalProcessEnrollmentTransfersGraduationRoute: typeof EducationalProcessEnrollmentTransfersGraduationRoute;
+  EducationalProcessEvaluationCriteriaRoute: typeof EducationalProcessEvaluationCriteriaRoute;
+  EducationalProcessInstructionalMethodologicalRecommendationsRoute: typeof EducationalProcessInstructionalMethodologicalRecommendationsRoute;
+  EducationalProcessPupilsPerformanceMonitoringRoute: typeof EducationalProcessPupilsPerformanceMonitoringRoute;
+  EducationalProcessResultsOfTextbookSelectionRoute: typeof EducationalProcessResultsOfTextbookSelectionRoute;
+  EducationalProcessSitemapRoute: typeof EducationalProcessSitemapRoute;
+  EducationalProcessSubjectWeeksRoute: typeof EducationalProcessSubjectWeeksRoute;
+  EducationalProcessWorkPlanRoute: typeof EducationalProcessWorkPlanRoute;
+  EducationalProcessIndexRoute: typeof EducationalProcessIndexRoute;
+  EducationalProcessGiftedPupilsScientificResearchWorkRoute: typeof EducationalProcessGiftedPupilsScientificResearchWorkRoute;
+  EducationalProcessGiftedPupilsIndexRoute: typeof EducationalProcessGiftedPupilsIndexRoute;
 }
 
-const EducationalProcessRouteRouteChildren: EducationalProcessRouteRouteChildren =
-  {
-    EducationalProcessClassDistributionRoute:
-      EducationalProcessClassDistributionRoute,
-    EducationalProcessClassPeriodRoute: EducationalProcessClassPeriodRoute,
-    EducationalProcessCompetitionRegulationsRoute:
-      EducationalProcessCompetitionRegulationsRoute,
-    EducationalProcessEducationalProgramsRoute:
-      EducationalProcessEducationalProgramsRoute,
-    EducationalProcessEnrollmentTransfersGraduationRoute:
-      EducationalProcessEnrollmentTransfersGraduationRoute,
-    EducationalProcessEvaluationCriteriaRoute:
-      EducationalProcessEvaluationCriteriaRoute,
-    EducationalProcessInstructionalMethodologicalRecommendationsRoute:
-      EducationalProcessInstructionalMethodologicalRecommendationsRoute,
-    EducationalProcessPupilsPerformanceMonitoringRoute:
-      EducationalProcessPupilsPerformanceMonitoringRoute,
-    EducationalProcessResultsOfTextbookSelectionRoute:
-      EducationalProcessResultsOfTextbookSelectionRoute,
-    EducationalProcessSitemapRoute: EducationalProcessSitemapRoute,
-    EducationalProcessSubjectWeeksRoute: EducationalProcessSubjectWeeksRoute,
-    EducationalProcessWorkPlanRoute: EducationalProcessWorkPlanRoute,
-    EducationalProcessIndexRoute: EducationalProcessIndexRoute,
-    EducationalProcessGiftedPupilsScientificResearchWorkRoute:
-      EducationalProcessGiftedPupilsScientificResearchWorkRoute,
-    EducationalProcessGiftedPupilsIndexRoute:
-      EducationalProcessGiftedPupilsIndexRoute,
-  }
+const EducationalProcessRouteRouteChildren: EducationalProcessRouteRouteChildren = {
+  EducationalProcessClassDistributionRoute: EducationalProcessClassDistributionRoute,
+  EducationalProcessClassPeriodRoute: EducationalProcessClassPeriodRoute,
+  EducationalProcessCompetitionRegulationsRoute: EducationalProcessCompetitionRegulationsRoute,
+  EducationalProcessEducationalProgramsRoute: EducationalProcessEducationalProgramsRoute,
+  EducationalProcessEnrollmentTransfersGraduationRoute:
+    EducationalProcessEnrollmentTransfersGraduationRoute,
+  EducationalProcessEvaluationCriteriaRoute: EducationalProcessEvaluationCriteriaRoute,
+  EducationalProcessInstructionalMethodologicalRecommendationsRoute:
+    EducationalProcessInstructionalMethodologicalRecommendationsRoute,
+  EducationalProcessPupilsPerformanceMonitoringRoute:
+    EducationalProcessPupilsPerformanceMonitoringRoute,
+  EducationalProcessResultsOfTextbookSelectionRoute:
+    EducationalProcessResultsOfTextbookSelectionRoute,
+  EducationalProcessSitemapRoute: EducationalProcessSitemapRoute,
+  EducationalProcessSubjectWeeksRoute: EducationalProcessSubjectWeeksRoute,
+  EducationalProcessWorkPlanRoute: EducationalProcessWorkPlanRoute,
+  EducationalProcessIndexRoute: EducationalProcessIndexRoute,
+  EducationalProcessGiftedPupilsScientificResearchWorkRoute:
+    EducationalProcessGiftedPupilsScientificResearchWorkRoute,
+  EducationalProcessGiftedPupilsIndexRoute: EducationalProcessGiftedPupilsIndexRoute,
+};
 
-const EducationalProcessRouteRouteWithChildren =
-  EducationalProcessRouteRoute._addFileChildren(
-    EducationalProcessRouteRouteChildren,
-  )
+const EducationalProcessRouteRouteWithChildren = EducationalProcessRouteRoute._addFileChildren(
+  EducationalProcessRouteRouteChildren,
+);
 
 interface EducationalWorkCaPrimroseNewsRouteChildren {
-  EducationalWorkCaPrimroseNewsIdRoute: typeof EducationalWorkCaPrimroseNewsIdRoute
-  EducationalWorkCaPrimroseNewsIndexRoute: typeof EducationalWorkCaPrimroseNewsIndexRoute
+  EducationalWorkCaPrimroseNewsIdRoute: typeof EducationalWorkCaPrimroseNewsIdRoute;
+  EducationalWorkCaPrimroseNewsIndexRoute: typeof EducationalWorkCaPrimroseNewsIndexRoute;
 }
 
-const EducationalWorkCaPrimroseNewsRouteChildren: EducationalWorkCaPrimroseNewsRouteChildren =
-  {
-    EducationalWorkCaPrimroseNewsIdRoute: EducationalWorkCaPrimroseNewsIdRoute,
-    EducationalWorkCaPrimroseNewsIndexRoute:
-      EducationalWorkCaPrimroseNewsIndexRoute,
-  }
+const EducationalWorkCaPrimroseNewsRouteChildren: EducationalWorkCaPrimroseNewsRouteChildren = {
+  EducationalWorkCaPrimroseNewsIdRoute: EducationalWorkCaPrimroseNewsIdRoute,
+  EducationalWorkCaPrimroseNewsIndexRoute: EducationalWorkCaPrimroseNewsIndexRoute,
+};
 
 const EducationalWorkCaPrimroseNewsRouteWithChildren =
-  EducationalWorkCaPrimroseNewsRoute._addFileChildren(
-    EducationalWorkCaPrimroseNewsRouteChildren,
-  )
+  EducationalWorkCaPrimroseNewsRoute._addFileChildren(EducationalWorkCaPrimroseNewsRouteChildren);
 
 interface EducationalWorkCareerGuidanceNewsRouteChildren {
-  EducationalWorkCareerGuidanceNewsIdRoute: typeof EducationalWorkCareerGuidanceNewsIdRoute
-  EducationalWorkCareerGuidanceNewsIndexRoute: typeof EducationalWorkCareerGuidanceNewsIndexRoute
+  EducationalWorkCareerGuidanceNewsIdRoute: typeof EducationalWorkCareerGuidanceNewsIdRoute;
+  EducationalWorkCareerGuidanceNewsIndexRoute: typeof EducationalWorkCareerGuidanceNewsIndexRoute;
 }
 
 const EducationalWorkCareerGuidanceNewsRouteChildren: EducationalWorkCareerGuidanceNewsRouteChildren =
   {
-    EducationalWorkCareerGuidanceNewsIdRoute:
-      EducationalWorkCareerGuidanceNewsIdRoute,
-    EducationalWorkCareerGuidanceNewsIndexRoute:
-      EducationalWorkCareerGuidanceNewsIndexRoute,
-  }
+    EducationalWorkCareerGuidanceNewsIdRoute: EducationalWorkCareerGuidanceNewsIdRoute,
+    EducationalWorkCareerGuidanceNewsIndexRoute: EducationalWorkCareerGuidanceNewsIndexRoute,
+  };
 
 const EducationalWorkCareerGuidanceNewsRouteWithChildren =
   EducationalWorkCareerGuidanceNewsRoute._addFileChildren(
     EducationalWorkCareerGuidanceNewsRouteChildren,
-  )
+  );
 
 interface EducationalWorkFalconDzhuraNewsRouteChildren {
-  EducationalWorkFalconDzhuraNewsIdRoute: typeof EducationalWorkFalconDzhuraNewsIdRoute
-  EducationalWorkFalconDzhuraNewsIndexRoute: typeof EducationalWorkFalconDzhuraNewsIndexRoute
+  EducationalWorkFalconDzhuraNewsIdRoute: typeof EducationalWorkFalconDzhuraNewsIdRoute;
+  EducationalWorkFalconDzhuraNewsIndexRoute: typeof EducationalWorkFalconDzhuraNewsIndexRoute;
 }
 
-const EducationalWorkFalconDzhuraNewsRouteChildren: EducationalWorkFalconDzhuraNewsRouteChildren =
-  {
-    EducationalWorkFalconDzhuraNewsIdRoute:
-      EducationalWorkFalconDzhuraNewsIdRoute,
-    EducationalWorkFalconDzhuraNewsIndexRoute:
-      EducationalWorkFalconDzhuraNewsIndexRoute,
-  }
+const EducationalWorkFalconDzhuraNewsRouteChildren: EducationalWorkFalconDzhuraNewsRouteChildren = {
+  EducationalWorkFalconDzhuraNewsIdRoute: EducationalWorkFalconDzhuraNewsIdRoute,
+  EducationalWorkFalconDzhuraNewsIndexRoute: EducationalWorkFalconDzhuraNewsIndexRoute,
+};
 
 const EducationalWorkFalconDzhuraNewsRouteWithChildren =
   EducationalWorkFalconDzhuraNewsRoute._addFileChildren(
     EducationalWorkFalconDzhuraNewsRouteChildren,
-  )
+  );
 
 interface EducationalWorkRouteRouteChildren {
-  EducationalWorkAnnualSummaryRoute: typeof EducationalWorkAnnualSummaryRoute
-  EducationalWorkMaClassTeachersRoute: typeof EducationalWorkMaClassTeachersRoute
-  EducationalWorkMemorandumOfCooperationRoute: typeof EducationalWorkMemorandumOfCooperationRoute
-  EducationalWorkParentalResponsibilityRoute: typeof EducationalWorkParentalResponsibilityRoute
-  EducationalWorkPlanRoute: typeof EducationalWorkPlanRoute
-  EducationalWorkRainbowRoute: typeof EducationalWorkRainbowRoute
-  EducationalWorkRegulatoryDocumentsRoute: typeof EducationalWorkRegulatoryDocumentsRoute
-  EducationalWorkSafetyClassRoute: typeof EducationalWorkSafetyClassRoute
-  EducationalWorkSitemapRoute: typeof EducationalWorkSitemapRoute
-  EducationalWorkYearOfStatehoodInKeyDatesRoute: typeof EducationalWorkYearOfStatehoodInKeyDatesRoute
-  EducationalWorkIndexRoute: typeof EducationalWorkIndexRoute
-  EducationalWorkCaPrimroseCharterRoute: typeof EducationalWorkCaPrimroseCharterRoute
-  EducationalWorkCaPrimroseConditionsForEffectivenessRoute: typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute
-  EducationalWorkCaPrimroseDirectionsRoute: typeof EducationalWorkCaPrimroseDirectionsRoute
-  EducationalWorkCaPrimroseNewsRoute: typeof EducationalWorkCaPrimroseNewsRouteWithChildren
-  EducationalWorkCaPrimrosePresentationsRoute: typeof EducationalWorkCaPrimrosePresentationsRoute
-  EducationalWorkCaPrimroseRulesRoute: typeof EducationalWorkCaPrimroseRulesRoute
-  EducationalWorkCaPrimroseStructureRoute: typeof EducationalWorkCaPrimroseStructureRoute
-  EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute: typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute
-  EducationalWorkCareerGuidanceNewsRoute: typeof EducationalWorkCareerGuidanceNewsRouteWithChildren
-  EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute: typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute
-  EducationalWorkCareerGuidanceUsefulInformationRoute: typeof EducationalWorkCareerGuidanceUsefulInformationRoute
-  EducationalWorkFalconDzhuraGuidelinesRoute: typeof EducationalWorkFalconDzhuraGuidelinesRoute
-  EducationalWorkFalconDzhuraNewsRoute: typeof EducationalWorkFalconDzhuraNewsRouteWithChildren
-  EducationalWorkFalconDzhuraPatrolsRoute: typeof EducationalWorkFalconDzhuraPatrolsRoute
-  EducationalWorkFalconDzhuraRegulationRoute: typeof EducationalWorkFalconDzhuraRegulationRoute
-  EducationalWorkFalconDzhuraTermsRoute: typeof EducationalWorkFalconDzhuraTermsRoute
-  EducationalWorkNationalAndPatrioticEducationActionPlansRoute: typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute
-  EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute: typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute
-  EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute: typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute
-  EducationalWorkNationalAndPatrioticEducationReportRoute: typeof EducationalWorkNationalAndPatrioticEducationReportRoute
-  EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute: typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute
-  EducationalWorkSafeEducationalEnvironmentInformationDigestRoute: typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute
-  EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute: typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute
-  EducationalWorkCaPrimroseIndexRoute: typeof EducationalWorkCaPrimroseIndexRoute
-  EducationalWorkCareerGuidanceIndexRoute: typeof EducationalWorkCareerGuidanceIndexRoute
-  EducationalWorkFalconDzhuraIndexRoute: typeof EducationalWorkFalconDzhuraIndexRoute
-  EducationalWorkNationalAndPatrioticEducationIndexRoute: typeof EducationalWorkNationalAndPatrioticEducationIndexRoute
-  EducationalWorkSafeEducationalEnvironmentIndexRoute: typeof EducationalWorkSafeEducationalEnvironmentIndexRoute
+  EducationalWorkAnnualSummaryRoute: typeof EducationalWorkAnnualSummaryRoute;
+  EducationalWorkMaClassTeachersRoute: typeof EducationalWorkMaClassTeachersRoute;
+  EducationalWorkMemorandumOfCooperationRoute: typeof EducationalWorkMemorandumOfCooperationRoute;
+  EducationalWorkParentalResponsibilityRoute: typeof EducationalWorkParentalResponsibilityRoute;
+  EducationalWorkPlanRoute: typeof EducationalWorkPlanRoute;
+  EducationalWorkRainbowRoute: typeof EducationalWorkRainbowRoute;
+  EducationalWorkRegulatoryDocumentsRoute: typeof EducationalWorkRegulatoryDocumentsRoute;
+  EducationalWorkSafetyClassRoute: typeof EducationalWorkSafetyClassRoute;
+  EducationalWorkSitemapRoute: typeof EducationalWorkSitemapRoute;
+  EducationalWorkYearOfStatehoodInKeyDatesRoute: typeof EducationalWorkYearOfStatehoodInKeyDatesRoute;
+  EducationalWorkIndexRoute: typeof EducationalWorkIndexRoute;
+  EducationalWorkCaPrimroseCharterRoute: typeof EducationalWorkCaPrimroseCharterRoute;
+  EducationalWorkCaPrimroseConditionsForEffectivenessRoute: typeof EducationalWorkCaPrimroseConditionsForEffectivenessRoute;
+  EducationalWorkCaPrimroseDirectionsRoute: typeof EducationalWorkCaPrimroseDirectionsRoute;
+  EducationalWorkCaPrimroseNewsRoute: typeof EducationalWorkCaPrimroseNewsRouteWithChildren;
+  EducationalWorkCaPrimrosePresentationsRoute: typeof EducationalWorkCaPrimrosePresentationsRoute;
+  EducationalWorkCaPrimroseRulesRoute: typeof EducationalWorkCaPrimroseRulesRoute;
+  EducationalWorkCaPrimroseStructureRoute: typeof EducationalWorkCaPrimroseStructureRoute;
+  EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute: typeof EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute;
+  EducationalWorkCareerGuidanceNewsRoute: typeof EducationalWorkCareerGuidanceNewsRouteWithChildren;
+  EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute: typeof EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute;
+  EducationalWorkCareerGuidanceUsefulInformationRoute: typeof EducationalWorkCareerGuidanceUsefulInformationRoute;
+  EducationalWorkFalconDzhuraGuidelinesRoute: typeof EducationalWorkFalconDzhuraGuidelinesRoute;
+  EducationalWorkFalconDzhuraNewsRoute: typeof EducationalWorkFalconDzhuraNewsRouteWithChildren;
+  EducationalWorkFalconDzhuraPatrolsRoute: typeof EducationalWorkFalconDzhuraPatrolsRoute;
+  EducationalWorkFalconDzhuraRegulationRoute: typeof EducationalWorkFalconDzhuraRegulationRoute;
+  EducationalWorkFalconDzhuraTermsRoute: typeof EducationalWorkFalconDzhuraTermsRoute;
+  EducationalWorkNationalAndPatrioticEducationActionPlansRoute: typeof EducationalWorkNationalAndPatrioticEducationActionPlansRoute;
+  EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute: typeof EducationalWorkNationalAndPatrioticEducationHeroesLiveForeverRoute;
+  EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute: typeof EducationalWorkNationalAndPatrioticEducationRegulatoryDocumentsRoute;
+  EducationalWorkNationalAndPatrioticEducationReportRoute: typeof EducationalWorkNationalAndPatrioticEducationReportRoute;
+  EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute: typeof EducationalWorkSafeEducationalEnvironmentBullyingPreventionAndResponseRoute;
+  EducationalWorkSafeEducationalEnvironmentInformationDigestRoute: typeof EducationalWorkSafeEducationalEnvironmentInformationDigestRoute;
+  EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute: typeof EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute;
+  EducationalWorkCaPrimroseIndexRoute: typeof EducationalWorkCaPrimroseIndexRoute;
+  EducationalWorkCareerGuidanceIndexRoute: typeof EducationalWorkCareerGuidanceIndexRoute;
+  EducationalWorkFalconDzhuraIndexRoute: typeof EducationalWorkFalconDzhuraIndexRoute;
+  EducationalWorkNationalAndPatrioticEducationIndexRoute: typeof EducationalWorkNationalAndPatrioticEducationIndexRoute;
+  EducationalWorkSafeEducationalEnvironmentIndexRoute: typeof EducationalWorkSafeEducationalEnvironmentIndexRoute;
 }
 
 const EducationalWorkRouteRouteChildren: EducationalWorkRouteRouteChildren = {
   EducationalWorkAnnualSummaryRoute: EducationalWorkAnnualSummaryRoute,
   EducationalWorkMaClassTeachersRoute: EducationalWorkMaClassTeachersRoute,
-  EducationalWorkMemorandumOfCooperationRoute:
-    EducationalWorkMemorandumOfCooperationRoute,
-  EducationalWorkParentalResponsibilityRoute:
-    EducationalWorkParentalResponsibilityRoute,
+  EducationalWorkMemorandumOfCooperationRoute: EducationalWorkMemorandumOfCooperationRoute,
+  EducationalWorkParentalResponsibilityRoute: EducationalWorkParentalResponsibilityRoute,
   EducationalWorkPlanRoute: EducationalWorkPlanRoute,
   EducationalWorkRainbowRoute: EducationalWorkRainbowRoute,
-  EducationalWorkRegulatoryDocumentsRoute:
-    EducationalWorkRegulatoryDocumentsRoute,
+  EducationalWorkRegulatoryDocumentsRoute: EducationalWorkRegulatoryDocumentsRoute,
   EducationalWorkSafetyClassRoute: EducationalWorkSafetyClassRoute,
   EducationalWorkSitemapRoute: EducationalWorkSitemapRoute,
-  EducationalWorkYearOfStatehoodInKeyDatesRoute:
-    EducationalWorkYearOfStatehoodInKeyDatesRoute,
+  EducationalWorkYearOfStatehoodInKeyDatesRoute: EducationalWorkYearOfStatehoodInKeyDatesRoute,
   EducationalWorkIndexRoute: EducationalWorkIndexRoute,
   EducationalWorkCaPrimroseCharterRoute: EducationalWorkCaPrimroseCharterRoute,
   EducationalWorkCaPrimroseConditionsForEffectivenessRoute:
     EducationalWorkCaPrimroseConditionsForEffectivenessRoute,
-  EducationalWorkCaPrimroseDirectionsRoute:
-    EducationalWorkCaPrimroseDirectionsRoute,
-  EducationalWorkCaPrimroseNewsRoute:
-    EducationalWorkCaPrimroseNewsRouteWithChildren,
-  EducationalWorkCaPrimrosePresentationsRoute:
-    EducationalWorkCaPrimrosePresentationsRoute,
+  EducationalWorkCaPrimroseDirectionsRoute: EducationalWorkCaPrimroseDirectionsRoute,
+  EducationalWorkCaPrimroseNewsRoute: EducationalWorkCaPrimroseNewsRouteWithChildren,
+  EducationalWorkCaPrimrosePresentationsRoute: EducationalWorkCaPrimrosePresentationsRoute,
   EducationalWorkCaPrimroseRulesRoute: EducationalWorkCaPrimroseRulesRoute,
-  EducationalWorkCaPrimroseStructureRoute:
-    EducationalWorkCaPrimroseStructureRoute,
+  EducationalWorkCaPrimroseStructureRoute: EducationalWorkCaPrimroseStructureRoute,
   EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute:
     EducationalWorkCareerGuidanceNewChallengesAndProspectsRoute,
-  EducationalWorkCareerGuidanceNewsRoute:
-    EducationalWorkCareerGuidanceNewsRouteWithChildren,
+  EducationalWorkCareerGuidanceNewsRoute: EducationalWorkCareerGuidanceNewsRouteWithChildren,
   EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute:
     EducationalWorkCareerGuidanceStudentCareerGuidanceCardRoute,
   EducationalWorkCareerGuidanceUsefulInformationRoute:
     EducationalWorkCareerGuidanceUsefulInformationRoute,
-  EducationalWorkFalconDzhuraGuidelinesRoute:
-    EducationalWorkFalconDzhuraGuidelinesRoute,
-  EducationalWorkFalconDzhuraNewsRoute:
-    EducationalWorkFalconDzhuraNewsRouteWithChildren,
-  EducationalWorkFalconDzhuraPatrolsRoute:
-    EducationalWorkFalconDzhuraPatrolsRoute,
-  EducationalWorkFalconDzhuraRegulationRoute:
-    EducationalWorkFalconDzhuraRegulationRoute,
+  EducationalWorkFalconDzhuraGuidelinesRoute: EducationalWorkFalconDzhuraGuidelinesRoute,
+  EducationalWorkFalconDzhuraNewsRoute: EducationalWorkFalconDzhuraNewsRouteWithChildren,
+  EducationalWorkFalconDzhuraPatrolsRoute: EducationalWorkFalconDzhuraPatrolsRoute,
+  EducationalWorkFalconDzhuraRegulationRoute: EducationalWorkFalconDzhuraRegulationRoute,
   EducationalWorkFalconDzhuraTermsRoute: EducationalWorkFalconDzhuraTermsRoute,
   EducationalWorkNationalAndPatrioticEducationActionPlansRoute:
     EducationalWorkNationalAndPatrioticEducationActionPlansRoute,
@@ -4477,41 +4357,39 @@ const EducationalWorkRouteRouteChildren: EducationalWorkRouteRouteChildren = {
   EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute:
     EducationalWorkSafeEducationalEnvironmentRegulatoryDocumentsRoute,
   EducationalWorkCaPrimroseIndexRoute: EducationalWorkCaPrimroseIndexRoute,
-  EducationalWorkCareerGuidanceIndexRoute:
-    EducationalWorkCareerGuidanceIndexRoute,
+  EducationalWorkCareerGuidanceIndexRoute: EducationalWorkCareerGuidanceIndexRoute,
   EducationalWorkFalconDzhuraIndexRoute: EducationalWorkFalconDzhuraIndexRoute,
   EducationalWorkNationalAndPatrioticEducationIndexRoute:
     EducationalWorkNationalAndPatrioticEducationIndexRoute,
   EducationalWorkSafeEducationalEnvironmentIndexRoute:
     EducationalWorkSafeEducationalEnvironmentIndexRoute,
-}
+};
 
-const EducationalWorkRouteRouteWithChildren =
-  EducationalWorkRouteRoute._addFileChildren(EducationalWorkRouteRouteChildren)
+const EducationalWorkRouteRouteWithChildren = EducationalWorkRouteRoute._addFileChildren(
+  EducationalWorkRouteRouteChildren,
+);
 
 interface LibraryRouteRouteChildren {
-  LibraryAnnualPlanRoute: typeof LibraryAnnualPlanRoute
-  LibraryPortfolioRoute: typeof LibraryPortfolioRoute
-  LibraryIndexRoute: typeof LibraryIndexRoute
+  LibraryAnnualPlanRoute: typeof LibraryAnnualPlanRoute;
+  LibraryPortfolioRoute: typeof LibraryPortfolioRoute;
+  LibraryIndexRoute: typeof LibraryIndexRoute;
 }
 
 const LibraryRouteRouteChildren: LibraryRouteRouteChildren = {
   LibraryAnnualPlanRoute: LibraryAnnualPlanRoute,
   LibraryPortfolioRoute: LibraryPortfolioRoute,
   LibraryIndexRoute: LibraryIndexRoute,
-}
+};
 
-const LibraryRouteRouteWithChildren = LibraryRouteRoute._addFileChildren(
-  LibraryRouteRouteChildren,
-)
+const LibraryRouteRouteWithChildren = LibraryRouteRoute._addFileChildren(LibraryRouteRouteChildren);
 
 interface MaNaturalMathRouteRouteChildren {
-  MaNaturalMathInternetSafetyRoute: typeof MaNaturalMathInternetSafetyRoute
-  MaNaturalMathMeetingMinutesRoute: typeof MaNaturalMathMeetingMinutesRoute
-  MaNaturalMathMeetingTopicsRoute: typeof MaNaturalMathMeetingTopicsRoute
-  MaNaturalMathMembersRoute: typeof MaNaturalMathMembersRoute
-  MaNaturalMathWorkReportRoute: typeof MaNaturalMathWorkReportRoute
-  MaNaturalMathIndexRoute: typeof MaNaturalMathIndexRoute
+  MaNaturalMathInternetSafetyRoute: typeof MaNaturalMathInternetSafetyRoute;
+  MaNaturalMathMeetingMinutesRoute: typeof MaNaturalMathMeetingMinutesRoute;
+  MaNaturalMathMeetingTopicsRoute: typeof MaNaturalMathMeetingTopicsRoute;
+  MaNaturalMathMembersRoute: typeof MaNaturalMathMembersRoute;
+  MaNaturalMathWorkReportRoute: typeof MaNaturalMathWorkReportRoute;
+  MaNaturalMathIndexRoute: typeof MaNaturalMathIndexRoute;
 }
 
 const MaNaturalMathRouteRouteChildren: MaNaturalMathRouteRouteChildren = {
@@ -4521,21 +4399,22 @@ const MaNaturalMathRouteRouteChildren: MaNaturalMathRouteRouteChildren = {
   MaNaturalMathMembersRoute: MaNaturalMathMembersRoute,
   MaNaturalMathWorkReportRoute: MaNaturalMathWorkReportRoute,
   MaNaturalMathIndexRoute: MaNaturalMathIndexRoute,
-}
+};
 
-const MaNaturalMathRouteRouteWithChildren =
-  MaNaturalMathRouteRoute._addFileChildren(MaNaturalMathRouteRouteChildren)
+const MaNaturalMathRouteRouteWithChildren = MaNaturalMathRouteRoute._addFileChildren(
+  MaNaturalMathRouteRouteChildren,
+);
 
 interface MaPrimaryRouteRouteChildren {
-  MaPrimaryCalendarPlanRoute: typeof MaPrimaryCalendarPlanRoute
-  MaPrimaryMeetingMinutesRoute: typeof MaPrimaryMeetingMinutesRoute
-  MaPrimaryMeetingTopicsRoute: typeof MaPrimaryMeetingTopicsRoute
-  MaPrimaryMembersRoute: typeof MaPrimaryMembersRoute
-  MaPrimaryWorkReportRoute: typeof MaPrimaryWorkReportRoute
-  MaPrimaryIndexRoute: typeof MaPrimaryIndexRoute
-  MaPrimaryMethodologicalAchievementsCertificatesRoute: typeof MaPrimaryMethodologicalAchievementsCertificatesRoute
-  MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute: typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute
-  MaPrimaryMethodologicalAchievementsPupilsWorkRoute: typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute
+  MaPrimaryCalendarPlanRoute: typeof MaPrimaryCalendarPlanRoute;
+  MaPrimaryMeetingMinutesRoute: typeof MaPrimaryMeetingMinutesRoute;
+  MaPrimaryMeetingTopicsRoute: typeof MaPrimaryMeetingTopicsRoute;
+  MaPrimaryMembersRoute: typeof MaPrimaryMembersRoute;
+  MaPrimaryWorkReportRoute: typeof MaPrimaryWorkReportRoute;
+  MaPrimaryIndexRoute: typeof MaPrimaryIndexRoute;
+  MaPrimaryMethodologicalAchievementsCertificatesRoute: typeof MaPrimaryMethodologicalAchievementsCertificatesRoute;
+  MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute: typeof MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute;
+  MaPrimaryMethodologicalAchievementsPupilsWorkRoute: typeof MaPrimaryMethodologicalAchievementsPupilsWorkRoute;
 }
 
 const MaPrimaryRouteRouteChildren: MaPrimaryRouteRouteChildren = {
@@ -4551,47 +4430,44 @@ const MaPrimaryRouteRouteChildren: MaPrimaryRouteRouteChildren = {
     MaPrimaryMethodologicalAchievementsEducationalActivitiesRoute,
   MaPrimaryMethodologicalAchievementsPupilsWorkRoute:
     MaPrimaryMethodologicalAchievementsPupilsWorkRoute,
-}
+};
 
 const MaPrimaryRouteRouteWithChildren = MaPrimaryRouteRoute._addFileChildren(
   MaPrimaryRouteRouteChildren,
-)
+);
 
 interface MaSocialHumanitarianRouteRouteChildren {
-  MaSocialHumanitarianMeetingMinutesRoute: typeof MaSocialHumanitarianMeetingMinutesRoute
-  MaSocialHumanitarianMembersRoute: typeof MaSocialHumanitarianMembersRoute
-  MaSocialHumanitarianWorkReportRoute: typeof MaSocialHumanitarianWorkReportRoute
-  MaSocialHumanitarianIndexRoute: typeof MaSocialHumanitarianIndexRoute
+  MaSocialHumanitarianMeetingMinutesRoute: typeof MaSocialHumanitarianMeetingMinutesRoute;
+  MaSocialHumanitarianMembersRoute: typeof MaSocialHumanitarianMembersRoute;
+  MaSocialHumanitarianWorkReportRoute: typeof MaSocialHumanitarianWorkReportRoute;
+  MaSocialHumanitarianIndexRoute: typeof MaSocialHumanitarianIndexRoute;
 }
 
-const MaSocialHumanitarianRouteRouteChildren: MaSocialHumanitarianRouteRouteChildren =
-  {
-    MaSocialHumanitarianMeetingMinutesRoute:
-      MaSocialHumanitarianMeetingMinutesRoute,
-    MaSocialHumanitarianMembersRoute: MaSocialHumanitarianMembersRoute,
-    MaSocialHumanitarianWorkReportRoute: MaSocialHumanitarianWorkReportRoute,
-    MaSocialHumanitarianIndexRoute: MaSocialHumanitarianIndexRoute,
-  }
+const MaSocialHumanitarianRouteRouteChildren: MaSocialHumanitarianRouteRouteChildren = {
+  MaSocialHumanitarianMeetingMinutesRoute: MaSocialHumanitarianMeetingMinutesRoute,
+  MaSocialHumanitarianMembersRoute: MaSocialHumanitarianMembersRoute,
+  MaSocialHumanitarianWorkReportRoute: MaSocialHumanitarianWorkReportRoute,
+  MaSocialHumanitarianIndexRoute: MaSocialHumanitarianIndexRoute,
+};
 
-const MaSocialHumanitarianRouteRouteWithChildren =
-  MaSocialHumanitarianRouteRoute._addFileChildren(
-    MaSocialHumanitarianRouteRouteChildren,
-  )
+const MaSocialHumanitarianRouteRouteWithChildren = MaSocialHumanitarianRouteRoute._addFileChildren(
+  MaSocialHumanitarianRouteRouteChildren,
+);
 
 interface MethodicalOfficeRouteRouteChildren {
-  MethodicalOfficeMethodicalWorkRoute: typeof MethodicalOfficeMethodicalWorkRoute
-  MethodicalOfficeOrganizationOfMethodicalWorkRoute: typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute
-  MethodicalOfficeRecommendationsRoute: typeof MethodicalOfficeRecommendationsRoute
-  MethodicalOfficeTeachersMethodologicalAchievementsRoute: typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute
-  MethodicalOfficeIndexRoute: typeof MethodicalOfficeIndexRoute
-  MethodicalOfficeMethodicalCouncilCommitteeMembersRoute: typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute
-  MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute: typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute
-  MethodicalOfficeMethodicalCouncilWorkPlanRoute: typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute
-  MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute: typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute
-  MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute: typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute
-  MethodicalOfficeTeacherCertificationLongTermPlanRoute: typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute
-  MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute: typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute
-  MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute: typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute
+  MethodicalOfficeMethodicalWorkRoute: typeof MethodicalOfficeMethodicalWorkRoute;
+  MethodicalOfficeOrganizationOfMethodicalWorkRoute: typeof MethodicalOfficeOrganizationOfMethodicalWorkRoute;
+  MethodicalOfficeRecommendationsRoute: typeof MethodicalOfficeRecommendationsRoute;
+  MethodicalOfficeTeachersMethodologicalAchievementsRoute: typeof MethodicalOfficeTeachersMethodologicalAchievementsRoute;
+  MethodicalOfficeIndexRoute: typeof MethodicalOfficeIndexRoute;
+  MethodicalOfficeMethodicalCouncilCommitteeMembersRoute: typeof MethodicalOfficeMethodicalCouncilCommitteeMembersRoute;
+  MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute: typeof MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute;
+  MethodicalOfficeMethodicalCouncilWorkPlanRoute: typeof MethodicalOfficeMethodicalCouncilWorkPlanRoute;
+  MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute: typeof MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute;
+  MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute: typeof MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute;
+  MethodicalOfficeTeacherCertificationLongTermPlanRoute: typeof MethodicalOfficeTeacherCertificationLongTermPlanRoute;
+  MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute: typeof MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute;
+  MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute: typeof MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute;
 }
 
 const MethodicalOfficeRouteRouteChildren: MethodicalOfficeRouteRouteChildren = {
@@ -4606,8 +4482,7 @@ const MethodicalOfficeRouteRouteChildren: MethodicalOfficeRouteRouteChildren = {
     MethodicalOfficeMethodicalCouncilCommitteeMembersRoute,
   MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute:
     MethodicalOfficeMethodicalCouncilRegulatoryDocumentsRoute,
-  MethodicalOfficeMethodicalCouncilWorkPlanRoute:
-    MethodicalOfficeMethodicalCouncilWorkPlanRoute,
+  MethodicalOfficeMethodicalCouncilWorkPlanRoute: MethodicalOfficeMethodicalCouncilWorkPlanRoute,
   MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute:
     MethodicalOfficeTeacherCertificationIndicativeProfessionalDevelopmentPlanRoute,
   MethodicalOfficeTeacherCertificationListsOfTeachersUnderCertificationRoute:
@@ -4618,190 +4493,172 @@ const MethodicalOfficeRouteRouteChildren: MethodicalOfficeRouteRouteChildren = {
     MethodicalOfficeTeacherCertificationQualitativeCompositionOfTeachingStaffRoute,
   MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute:
     MethodicalOfficeTeacherCertificationRegulatoryDocumentsRoute,
-}
+};
 
-const MethodicalOfficeRouteRouteWithChildren =
-  MethodicalOfficeRouteRoute._addFileChildren(
-    MethodicalOfficeRouteRouteChildren,
-  )
+const MethodicalOfficeRouteRouteWithChildren = MethodicalOfficeRouteRoute._addFileChildren(
+  MethodicalOfficeRouteRouteChildren,
+);
 
 interface OccupationalSafetyRouteRouteChildren {
-  OccupationalSafetyDocumentationRoute: typeof OccupationalSafetyDocumentationRoute
-  OccupationalSafetyHealthAndHygieneStandardsRoute: typeof OccupationalSafetyHealthAndHygieneStandardsRoute
-  OccupationalSafetyHealthAndSafetyActionPlanRoute: typeof OccupationalSafetyHealthAndSafetyActionPlanRoute
-  OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute: typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute
-  OccupationalSafetyRegulatoryDocumentsRoute: typeof OccupationalSafetyRegulatoryDocumentsRoute
-  OccupationalSafetyRulesOfConductRoute: typeof OccupationalSafetyRulesOfConductRoute
-  OccupationalSafetySafetyGuideRoute: typeof OccupationalSafetySafetyGuideRoute
-  OccupationalSafetySanitaryRegulationsRoute: typeof OccupationalSafetySanitaryRegulationsRoute
-  OccupationalSafetyShelterRoute: typeof OccupationalSafetyShelterRoute
-  OccupationalSafetySitemapRoute: typeof OccupationalSafetySitemapRoute
-  OccupationalSafetyIndexRoute: typeof OccupationalSafetyIndexRoute
-  OccupationalSafetyCivilProtectionAccessControlRoute: typeof OccupationalSafetyCivilProtectionAccessControlRoute
-  OccupationalSafetyCivilProtectionAccessRulesRoute: typeof OccupationalSafetyCivilProtectionAccessRulesRoute
-  OccupationalSafetyCivilProtectionEvacuationRoute: typeof OccupationalSafetyCivilProtectionEvacuationRoute
-  OccupationalSafetyCivilProtectionHostageTakingRoute: typeof OccupationalSafetyCivilProtectionHostageTakingRoute
-  OccupationalSafetyCivilProtectionLearnToSurviveRoute: typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute
-  OccupationalSafetyCivilProtectionMineSafetyRoute: typeof OccupationalSafetyCivilProtectionMineSafetyRoute
-  OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute: typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute
-  OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute: typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute
-  OccupationalSafetyCivilProtectionSafetyAbcRoute: typeof OccupationalSafetyCivilProtectionSafetyAbcRoute
-  OccupationalSafetyCivilProtectionSafetyGuideRoute: typeof OccupationalSafetyCivilProtectionSafetyGuideRoute
-  OccupationalSafetyCivilProtectionSesuRoute: typeof OccupationalSafetyCivilProtectionSesuRoute
-  OccupationalSafetyCovid19AlgorithmOfActionsRoute: typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute
-  OccupationalSafetyCovid19PreventionRoute: typeof OccupationalSafetyCovid19PreventionRoute
-  OccupationalSafetyCovid19ReminderForParentsRoute: typeof OccupationalSafetyCovid19ReminderForParentsRoute
-  OccupationalSafetyCovid19ReminderForSchoolStaffRoute: typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute
-  OccupationalSafetyMealsRegulatoryDocumentsRoute: typeof OccupationalSafetyMealsRegulatoryDocumentsRoute
-  OccupationalSafetyMealsUsefulTipsRoute: typeof OccupationalSafetyMealsUsefulTipsRoute
-  OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute: typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute
-  OccupationalSafetyMedicalCareTipsRoute: typeof OccupationalSafetyMedicalCareTipsRoute
-  OccupationalSafetyMedicalCareVaccinationsRoute: typeof OccupationalSafetyMedicalCareVaccinationsRoute
-  OccupationalSafetyCovid19IndexRoute: typeof OccupationalSafetyCovid19IndexRoute
-  OccupationalSafetyMealsIndexRoute: typeof OccupationalSafetyMealsIndexRoute
-  OccupationalSafetyMedicalCareIndexRoute: typeof OccupationalSafetyMedicalCareIndexRoute
+  OccupationalSafetyDocumentationRoute: typeof OccupationalSafetyDocumentationRoute;
+  OccupationalSafetyHealthAndHygieneStandardsRoute: typeof OccupationalSafetyHealthAndHygieneStandardsRoute;
+  OccupationalSafetyHealthAndSafetyActionPlanRoute: typeof OccupationalSafetyHealthAndSafetyActionPlanRoute;
+  OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute: typeof OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute;
+  OccupationalSafetyRegulatoryDocumentsRoute: typeof OccupationalSafetyRegulatoryDocumentsRoute;
+  OccupationalSafetyRulesOfConductRoute: typeof OccupationalSafetyRulesOfConductRoute;
+  OccupationalSafetySafetyGuideRoute: typeof OccupationalSafetySafetyGuideRoute;
+  OccupationalSafetySanitaryRegulationsRoute: typeof OccupationalSafetySanitaryRegulationsRoute;
+  OccupationalSafetyShelterRoute: typeof OccupationalSafetyShelterRoute;
+  OccupationalSafetySitemapRoute: typeof OccupationalSafetySitemapRoute;
+  OccupationalSafetyIndexRoute: typeof OccupationalSafetyIndexRoute;
+  OccupationalSafetyCivilProtectionAccessControlRoute: typeof OccupationalSafetyCivilProtectionAccessControlRoute;
+  OccupationalSafetyCivilProtectionAccessRulesRoute: typeof OccupationalSafetyCivilProtectionAccessRulesRoute;
+  OccupationalSafetyCivilProtectionEvacuationRoute: typeof OccupationalSafetyCivilProtectionEvacuationRoute;
+  OccupationalSafetyCivilProtectionHostageTakingRoute: typeof OccupationalSafetyCivilProtectionHostageTakingRoute;
+  OccupationalSafetyCivilProtectionLearnToSurviveRoute: typeof OccupationalSafetyCivilProtectionLearnToSurviveRoute;
+  OccupationalSafetyCivilProtectionMineSafetyRoute: typeof OccupationalSafetyCivilProtectionMineSafetyRoute;
+  OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute: typeof OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute;
+  OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute: typeof OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute;
+  OccupationalSafetyCivilProtectionSafetyAbcRoute: typeof OccupationalSafetyCivilProtectionSafetyAbcRoute;
+  OccupationalSafetyCivilProtectionSafetyGuideRoute: typeof OccupationalSafetyCivilProtectionSafetyGuideRoute;
+  OccupationalSafetyCivilProtectionSesuRoute: typeof OccupationalSafetyCivilProtectionSesuRoute;
+  OccupationalSafetyCovid19AlgorithmOfActionsRoute: typeof OccupationalSafetyCovid19AlgorithmOfActionsRoute;
+  OccupationalSafetyCovid19PreventionRoute: typeof OccupationalSafetyCovid19PreventionRoute;
+  OccupationalSafetyCovid19ReminderForParentsRoute: typeof OccupationalSafetyCovid19ReminderForParentsRoute;
+  OccupationalSafetyCovid19ReminderForSchoolStaffRoute: typeof OccupationalSafetyCovid19ReminderForSchoolStaffRoute;
+  OccupationalSafetyMealsRegulatoryDocumentsRoute: typeof OccupationalSafetyMealsRegulatoryDocumentsRoute;
+  OccupationalSafetyMealsUsefulTipsRoute: typeof OccupationalSafetyMealsUsefulTipsRoute;
+  OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute: typeof OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute;
+  OccupationalSafetyMedicalCareTipsRoute: typeof OccupationalSafetyMedicalCareTipsRoute;
+  OccupationalSafetyMedicalCareVaccinationsRoute: typeof OccupationalSafetyMedicalCareVaccinationsRoute;
+  OccupationalSafetyCovid19IndexRoute: typeof OccupationalSafetyCovid19IndexRoute;
+  OccupationalSafetyMealsIndexRoute: typeof OccupationalSafetyMealsIndexRoute;
+  OccupationalSafetyMedicalCareIndexRoute: typeof OccupationalSafetyMedicalCareIndexRoute;
 }
 
-const OccupationalSafetyRouteRouteChildren: OccupationalSafetyRouteRouteChildren =
-  {
-    OccupationalSafetyDocumentationRoute: OccupationalSafetyDocumentationRoute,
-    OccupationalSafetyHealthAndHygieneStandardsRoute:
-      OccupationalSafetyHealthAndHygieneStandardsRoute,
-    OccupationalSafetyHealthAndSafetyActionPlanRoute:
-      OccupationalSafetyHealthAndSafetyActionPlanRoute,
-    OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute:
-      OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute,
-    OccupationalSafetyRegulatoryDocumentsRoute:
-      OccupationalSafetyRegulatoryDocumentsRoute,
-    OccupationalSafetyRulesOfConductRoute:
-      OccupationalSafetyRulesOfConductRoute,
-    OccupationalSafetySafetyGuideRoute: OccupationalSafetySafetyGuideRoute,
-    OccupationalSafetySanitaryRegulationsRoute:
-      OccupationalSafetySanitaryRegulationsRoute,
-    OccupationalSafetyShelterRoute: OccupationalSafetyShelterRoute,
-    OccupationalSafetySitemapRoute: OccupationalSafetySitemapRoute,
-    OccupationalSafetyIndexRoute: OccupationalSafetyIndexRoute,
-    OccupationalSafetyCivilProtectionAccessControlRoute:
-      OccupationalSafetyCivilProtectionAccessControlRoute,
-    OccupationalSafetyCivilProtectionAccessRulesRoute:
-      OccupationalSafetyCivilProtectionAccessRulesRoute,
-    OccupationalSafetyCivilProtectionEvacuationRoute:
-      OccupationalSafetyCivilProtectionEvacuationRoute,
-    OccupationalSafetyCivilProtectionHostageTakingRoute:
-      OccupationalSafetyCivilProtectionHostageTakingRoute,
-    OccupationalSafetyCivilProtectionLearnToSurviveRoute:
-      OccupationalSafetyCivilProtectionLearnToSurviveRoute,
-    OccupationalSafetyCivilProtectionMineSafetyRoute:
-      OccupationalSafetyCivilProtectionMineSafetyRoute,
-    OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute:
-      OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute,
-    OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute:
-      OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute,
-    OccupationalSafetyCivilProtectionSafetyAbcRoute:
-      OccupationalSafetyCivilProtectionSafetyAbcRoute,
-    OccupationalSafetyCivilProtectionSafetyGuideRoute:
-      OccupationalSafetyCivilProtectionSafetyGuideRoute,
-    OccupationalSafetyCivilProtectionSesuRoute:
-      OccupationalSafetyCivilProtectionSesuRoute,
-    OccupationalSafetyCovid19AlgorithmOfActionsRoute:
-      OccupationalSafetyCovid19AlgorithmOfActionsRoute,
-    OccupationalSafetyCovid19PreventionRoute:
-      OccupationalSafetyCovid19PreventionRoute,
-    OccupationalSafetyCovid19ReminderForParentsRoute:
-      OccupationalSafetyCovid19ReminderForParentsRoute,
-    OccupationalSafetyCovid19ReminderForSchoolStaffRoute:
-      OccupationalSafetyCovid19ReminderForSchoolStaffRoute,
-    OccupationalSafetyMealsRegulatoryDocumentsRoute:
-      OccupationalSafetyMealsRegulatoryDocumentsRoute,
-    OccupationalSafetyMealsUsefulTipsRoute:
-      OccupationalSafetyMealsUsefulTipsRoute,
-    OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute:
-      OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute,
-    OccupationalSafetyMedicalCareTipsRoute:
-      OccupationalSafetyMedicalCareTipsRoute,
-    OccupationalSafetyMedicalCareVaccinationsRoute:
-      OccupationalSafetyMedicalCareVaccinationsRoute,
-    OccupationalSafetyCovid19IndexRoute: OccupationalSafetyCovid19IndexRoute,
-    OccupationalSafetyMealsIndexRoute: OccupationalSafetyMealsIndexRoute,
-    OccupationalSafetyMedicalCareIndexRoute:
-      OccupationalSafetyMedicalCareIndexRoute,
-  }
+const OccupationalSafetyRouteRouteChildren: OccupationalSafetyRouteRouteChildren = {
+  OccupationalSafetyDocumentationRoute: OccupationalSafetyDocumentationRoute,
+  OccupationalSafetyHealthAndHygieneStandardsRoute:
+    OccupationalSafetyHealthAndHygieneStandardsRoute,
+  OccupationalSafetyHealthAndSafetyActionPlanRoute:
+    OccupationalSafetyHealthAndSafetyActionPlanRoute,
+  OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute:
+    OccupationalSafetyProcedureForEducationalStaffAndParticipantsAccidentRoute,
+  OccupationalSafetyRegulatoryDocumentsRoute: OccupationalSafetyRegulatoryDocumentsRoute,
+  OccupationalSafetyRulesOfConductRoute: OccupationalSafetyRulesOfConductRoute,
+  OccupationalSafetySafetyGuideRoute: OccupationalSafetySafetyGuideRoute,
+  OccupationalSafetySanitaryRegulationsRoute: OccupationalSafetySanitaryRegulationsRoute,
+  OccupationalSafetyShelterRoute: OccupationalSafetyShelterRoute,
+  OccupationalSafetySitemapRoute: OccupationalSafetySitemapRoute,
+  OccupationalSafetyIndexRoute: OccupationalSafetyIndexRoute,
+  OccupationalSafetyCivilProtectionAccessControlRoute:
+    OccupationalSafetyCivilProtectionAccessControlRoute,
+  OccupationalSafetyCivilProtectionAccessRulesRoute:
+    OccupationalSafetyCivilProtectionAccessRulesRoute,
+  OccupationalSafetyCivilProtectionEvacuationRoute:
+    OccupationalSafetyCivilProtectionEvacuationRoute,
+  OccupationalSafetyCivilProtectionHostageTakingRoute:
+    OccupationalSafetyCivilProtectionHostageTakingRoute,
+  OccupationalSafetyCivilProtectionLearnToSurviveRoute:
+    OccupationalSafetyCivilProtectionLearnToSurviveRoute,
+  OccupationalSafetyCivilProtectionMineSafetyRoute:
+    OccupationalSafetyCivilProtectionMineSafetyRoute,
+  OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute:
+    OccupationalSafetyCivilProtectionPopulationActionsDuringEvacuationRoute,
+  OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute:
+    OccupationalSafetyCivilProtectionRegulatoryDocumentsRoute,
+  OccupationalSafetyCivilProtectionSafetyAbcRoute: OccupationalSafetyCivilProtectionSafetyAbcRoute,
+  OccupationalSafetyCivilProtectionSafetyGuideRoute:
+    OccupationalSafetyCivilProtectionSafetyGuideRoute,
+  OccupationalSafetyCivilProtectionSesuRoute: OccupationalSafetyCivilProtectionSesuRoute,
+  OccupationalSafetyCovid19AlgorithmOfActionsRoute:
+    OccupationalSafetyCovid19AlgorithmOfActionsRoute,
+  OccupationalSafetyCovid19PreventionRoute: OccupationalSafetyCovid19PreventionRoute,
+  OccupationalSafetyCovid19ReminderForParentsRoute:
+    OccupationalSafetyCovid19ReminderForParentsRoute,
+  OccupationalSafetyCovid19ReminderForSchoolStaffRoute:
+    OccupationalSafetyCovid19ReminderForSchoolStaffRoute,
+  OccupationalSafetyMealsRegulatoryDocumentsRoute: OccupationalSafetyMealsRegulatoryDocumentsRoute,
+  OccupationalSafetyMealsUsefulTipsRoute: OccupationalSafetyMealsUsefulTipsRoute,
+  OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute:
+    OccupationalSafetyMedicalCareMedicalExaminationOfEmployeesRoute,
+  OccupationalSafetyMedicalCareTipsRoute: OccupationalSafetyMedicalCareTipsRoute,
+  OccupationalSafetyMedicalCareVaccinationsRoute: OccupationalSafetyMedicalCareVaccinationsRoute,
+  OccupationalSafetyCovid19IndexRoute: OccupationalSafetyCovid19IndexRoute,
+  OccupationalSafetyMealsIndexRoute: OccupationalSafetyMealsIndexRoute,
+  OccupationalSafetyMedicalCareIndexRoute: OccupationalSafetyMedicalCareIndexRoute,
+};
 
-const OccupationalSafetyRouteRouteWithChildren =
-  OccupationalSafetyRouteRoute._addFileChildren(
-    OccupationalSafetyRouteRouteChildren,
-  )
+const OccupationalSafetyRouteRouteWithChildren = OccupationalSafetyRouteRoute._addFileChildren(
+  OccupationalSafetyRouteRouteChildren,
+);
 
 interface ParentForumRouteRouteChildren {
-  ParentForum50EssentialTasksForSchoolPreparationRoute: typeof ParentForum50EssentialTasksForSchoolPreparationRoute
-  ParentForumAboutPersonalDataProtectionRoute: typeof ParentForumAboutPersonalDataProtectionRoute
-  ParentForumAccessControlRoute: typeof ParentForumAccessControlRoute
-  ParentForumAccessRulesRoute: typeof ParentForumAccessRulesRoute
-  ParentForumDevelopmentalAgeNormsRoute: typeof ParentForumDevelopmentalAgeNormsRoute
-  ParentForumPreparing5YearOldsForSchoolRoute: typeof ParentForumPreparing5YearOldsForSchoolRoute
-  ParentForumSitemapRoute: typeof ParentForumSitemapRoute
-  ParentForumTipsForParentsRoute: typeof ParentForumTipsForParentsRoute
-  ParentForumIndexRoute: typeof ParentForumIndexRoute
-  ParentForumAdmissionPolicyGrade1Route: typeof ParentForumAdmissionPolicyGrade1Route
-  ParentForumAdmissionPolicyGrade29Route: typeof ParentForumAdmissionPolicyGrade29Route
+  ParentForum50EssentialTasksForSchoolPreparationRoute: typeof ParentForum50EssentialTasksForSchoolPreparationRoute;
+  ParentForumAboutPersonalDataProtectionRoute: typeof ParentForumAboutPersonalDataProtectionRoute;
+  ParentForumAccessControlRoute: typeof ParentForumAccessControlRoute;
+  ParentForumAccessRulesRoute: typeof ParentForumAccessRulesRoute;
+  ParentForumDevelopmentalAgeNormsRoute: typeof ParentForumDevelopmentalAgeNormsRoute;
+  ParentForumPreparing5YearOldsForSchoolRoute: typeof ParentForumPreparing5YearOldsForSchoolRoute;
+  ParentForumSitemapRoute: typeof ParentForumSitemapRoute;
+  ParentForumTipsForParentsRoute: typeof ParentForumTipsForParentsRoute;
+  ParentForumIndexRoute: typeof ParentForumIndexRoute;
+  ParentForumAdmissionPolicyGrade1Route: typeof ParentForumAdmissionPolicyGrade1Route;
+  ParentForumAdmissionPolicyGrade29Route: typeof ParentForumAdmissionPolicyGrade29Route;
 }
 
 const ParentForumRouteRouteChildren: ParentForumRouteRouteChildren = {
   ParentForum50EssentialTasksForSchoolPreparationRoute:
     ParentForum50EssentialTasksForSchoolPreparationRoute,
-  ParentForumAboutPersonalDataProtectionRoute:
-    ParentForumAboutPersonalDataProtectionRoute,
+  ParentForumAboutPersonalDataProtectionRoute: ParentForumAboutPersonalDataProtectionRoute,
   ParentForumAccessControlRoute: ParentForumAccessControlRoute,
   ParentForumAccessRulesRoute: ParentForumAccessRulesRoute,
   ParentForumDevelopmentalAgeNormsRoute: ParentForumDevelopmentalAgeNormsRoute,
-  ParentForumPreparing5YearOldsForSchoolRoute:
-    ParentForumPreparing5YearOldsForSchoolRoute,
+  ParentForumPreparing5YearOldsForSchoolRoute: ParentForumPreparing5YearOldsForSchoolRoute,
   ParentForumSitemapRoute: ParentForumSitemapRoute,
   ParentForumTipsForParentsRoute: ParentForumTipsForParentsRoute,
   ParentForumIndexRoute: ParentForumIndexRoute,
   ParentForumAdmissionPolicyGrade1Route: ParentForumAdmissionPolicyGrade1Route,
-  ParentForumAdmissionPolicyGrade29Route:
-    ParentForumAdmissionPolicyGrade29Route,
-}
+  ParentForumAdmissionPolicyGrade29Route: ParentForumAdmissionPolicyGrade29Route,
+};
 
-const ParentForumRouteRouteWithChildren =
-  ParentForumRouteRoute._addFileChildren(ParentForumRouteRouteChildren)
+const ParentForumRouteRouteWithChildren = ParentForumRouteRoute._addFileChildren(
+  ParentForumRouteRouteChildren,
+);
 
 interface SocialAndPsychologicalServiceRouteRouteChildren {
-  SocialAndPsychologicalServiceSitemapRoute: typeof SocialAndPsychologicalServiceSitemapRoute
-  SocialAndPsychologicalServiceIndexRoute: typeof SocialAndPsychologicalServiceIndexRoute
-  SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute: typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute
-  SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute: typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute
-  SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute: typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute
-  SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute: typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute
-  SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute
-  SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute
-  SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute
-  SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute: typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute
-  SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute: typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute
-  SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute: typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute
-  SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute: typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute
-  SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute: typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute
-  SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute
-  SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute
-  SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute
-  SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute: typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute
-  SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute: typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute
-  SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute
-  SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute
-  SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute
-  SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute
-  SocialAndPsychologicalServicePracticalPsychologistIndexRoute: typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute
-  SocialAndPsychologicalServiceSocialPedagogueIndexRoute: typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute
-  SocialAndPsychologicalServiceSpeechTherapistIndexRoute: typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute
+  SocialAndPsychologicalServiceSitemapRoute: typeof SocialAndPsychologicalServiceSitemapRoute;
+  SocialAndPsychologicalServiceIndexRoute: typeof SocialAndPsychologicalServiceIndexRoute;
+  SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute: typeof SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute;
+  SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute: typeof SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute;
+  SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute: typeof SocialAndPsychologicalServicePracticalPsychologistRegulatoryDocumentsRoute;
+  SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute: typeof SocialAndPsychologicalServicePracticalPsychologistResilienceCenterRoute;
+  SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForParentsRoute;
+  SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForPupilsRoute;
+  SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute: typeof SocialAndPsychologicalServicePracticalPsychologistTipsForTeachersRoute;
+  SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute: typeof SocialAndPsychologicalServiceSocialPedagogueAnnualWorkPlanRoute;
+  SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute: typeof SocialAndPsychologicalServiceSocialPedagogueHotlineNumbersRoute;
+  SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute: typeof SocialAndPsychologicalServiceSocialPedagogueInformationAscRoute;
+  SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute: typeof SocialAndPsychologicalServiceSocialPedagogueRegulatoryDocumentsRoute;
+  SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute: typeof SocialAndPsychologicalServiceSocialPedagogueSafeInternetRoute;
+  SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForParentsRoute;
+  SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersRoute;
+  SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute: typeof SocialAndPsychologicalServiceSocialPedagogueTipsForTeachersOnWorkingWithFamiliesRoute;
+  SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute: typeof SocialAndPsychologicalServiceSocialPedagogueWorkInTheNeighborhoodRoute;
+  SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute: typeof SocialAndPsychologicalServiceSpeechTherapistAnnualWorkPlanRoute;
+  SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistInstitutionAssignmentsRoute;
+  SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistRegulatoryDocumentsRoute;
+  SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForParentsRoute;
+  SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute: typeof SocialAndPsychologicalServiceSpeechTherapistTipsForPupilsRoute;
+  SocialAndPsychologicalServicePracticalPsychologistIndexRoute: typeof SocialAndPsychologicalServicePracticalPsychologistIndexRoute;
+  SocialAndPsychologicalServiceSocialPedagogueIndexRoute: typeof SocialAndPsychologicalServiceSocialPedagogueIndexRoute;
+  SocialAndPsychologicalServiceSpeechTherapistIndexRoute: typeof SocialAndPsychologicalServiceSpeechTherapistIndexRoute;
 }
 
 const SocialAndPsychologicalServiceRouteRouteChildren: SocialAndPsychologicalServiceRouteRouteChildren =
   {
-    SocialAndPsychologicalServiceSitemapRoute:
-      SocialAndPsychologicalServiceSitemapRoute,
-    SocialAndPsychologicalServiceIndexRoute:
-      SocialAndPsychologicalServiceIndexRoute,
+    SocialAndPsychologicalServiceSitemapRoute: SocialAndPsychologicalServiceSitemapRoute,
+    SocialAndPsychologicalServiceIndexRoute: SocialAndPsychologicalServiceIndexRoute,
     SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute:
       SocialAndPsychologicalServicePracticalPsychologistAnnualWorkPlanRoute,
     SocialAndPsychologicalServicePracticalPsychologistHotlineNumbersRoute:
@@ -4850,12 +4707,12 @@ const SocialAndPsychologicalServiceRouteRouteChildren: SocialAndPsychologicalSer
       SocialAndPsychologicalServiceSocialPedagogueIndexRoute,
     SocialAndPsychologicalServiceSpeechTherapistIndexRoute:
       SocialAndPsychologicalServiceSpeechTherapistIndexRoute,
-  }
+  };
 
 const SocialAndPsychologicalServiceRouteRouteWithChildren =
   SocialAndPsychologicalServiceRouteRoute._addFileChildren(
     SocialAndPsychologicalServiceRouteRouteChildren,
-  )
+  );
 
 const rootRouteChildren: RootRouteChildren = {
   mainRouteRoute: mainRouteRouteWithChildren,
@@ -4869,19 +4726,18 @@ const rootRouteChildren: RootRouteChildren = {
   OccupationalSafetyRouteRoute: OccupationalSafetyRouteRouteWithChildren,
   ParentForumRouteRoute: ParentForumRouteRouteWithChildren,
   ProjectActivityRouteRoute: ProjectActivityRouteRoute,
-  SocialAndPsychologicalServiceRouteRoute:
-    SocialAndPsychologicalServiceRouteRouteWithChildren,
+  SocialAndPsychologicalServiceRouteRoute: SocialAndPsychologicalServiceRouteRouteWithChildren,
   ApiGithubShaRepoShaRoute: ApiGithubShaRepoShaRoute,
-}
+};
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
-  ._addFileTypes<FileRouteTypes>()
+  ._addFileTypes<FileRouteTypes>();
 
-import type { getRouter } from './router.tsx'
-import type { createStart } from '@tanstack/react-start'
-declare module '@tanstack/react-start' {
+import type { getRouter } from "./router.tsx";
+import type { createStart } from "@tanstack/react-start";
+declare module "@tanstack/react-start" {
   interface Register {
-    ssr: true
-    router: Awaited<ReturnType<typeof getRouter>>
+    ssr: true;
+    router: Awaited<ReturnType<typeof getRouter>>;
   }
 }

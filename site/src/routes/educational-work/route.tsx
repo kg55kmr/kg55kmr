@@ -15,10 +15,7 @@ export const Route = createFileRoute("/educational-work")({
 
 function RouteComponent() {
   return (
-    <Layout
-      background={asset("images/розділи/виховна-робота.jpg")}
-      aspectRatio="1408 / 600"
-    >
+    <Layout background={asset("images/розділи/виховна-робота.jpg")} aspectRatio="1408 / 600">
       <Outlet />
     </Layout>
   );

@@ -105,9 +105,7 @@ export function Members(props: { ma: MethodologicalAssociation }) {
   );
 }
 
-export function WorkReport(props: {
-  data: Record<string, { default: string }>;
-}) {
+export function WorkReport(props: { data: Record<string, { default: string }> }) {
   const items = Object.entries(props.data)
     .toReversed()
     .map(([path, { default: url }]) => (

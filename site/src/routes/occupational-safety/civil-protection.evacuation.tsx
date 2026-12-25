@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { dirAsset } from "~/lib/utils";
 
-export const Route = createFileRoute(
-  "/occupational-safety/civil-protection/evacuation",
-)({
+export const Route = createFileRoute("/occupational-safety/civil-protection/evacuation")({
   component: RouteComponent,
   staticData: {
     title: "Евакуація",

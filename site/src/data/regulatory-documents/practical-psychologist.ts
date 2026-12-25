@@ -28,8 +28,7 @@ export const practicalPsychologist: RegulatoryDocumentSection = {
       url: "https://zakon.rada.gov.ua/laws/show/2145-19/ed20230101#n1109",
     },
     {
-      title:
-        "Закон України від 18.12.2025 р. №4742 «Про академічну доброчесність»",
+      title: "Закон України від 18.12.2025 р. №4742 «Про академічну доброчесність»",
       url: "https://zakon.rada.gov.ua/laws/show/4742-20",
     },
     {

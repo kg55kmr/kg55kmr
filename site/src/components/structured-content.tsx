@@ -93,19 +93,14 @@ function Desktop(props: DesktopProps) {
     if (hash === "") return;
     if (!rootRef.current) return;
 
-    const el = rootRef.current.querySelector<HTMLElement>(
-      `[data-section=${withPrefix(hash)}]`,
-    );
+    const el = rootRef.current.querySelector<HTMLElement>(`[data-section=${withPrefix(hash)}]`);
     if (!el || el.offsetTop === 0) return;
 
     scrollTo({ top: el.offsetTop - offset, behavior: "smooth" });
   }, [hash, offset]);
 
   return (
-    <div
-      ref={rootRef}
-      className="items grid grid-cols-[1fr_auto] items-start gap-5"
-    >
+    <div ref={rootRef} className="items grid grid-cols-[1fr_auto] items-start gap-5">
       <div>{props.children}</div>
       <TOC items={props.itemsData} inView={props.inView} TOCTitle={TOCTitle} />
     </div>
@@ -135,11 +130,7 @@ type SectionProps = {
 function Section(props: SectionProps) {
   const { ref } = props;
   return (
-    <div
-      ref={ref}
-      data-section={withPrefix(props.id)}
-      className={props.className}
-    >
+    <div ref={ref} data-section={withPrefix(props.id)} className={props.className}>
       {props.children}
     </div>
   );
@@ -156,14 +147,8 @@ function TOC(props: TOCProps) {
   const offset = useStickyOffset();
 
   return (
-    <nav
-      ref={ref}
-      style={{ maxHeight: `calc(100vh - ${offset}px)` }}
-      className="overflow-y-auto"
-    >
-      <h1 className="sticky top-0 mb-1 bg-white text-center font-bold">
-        {props.TOCTitle}
-      </h1>
+    <nav ref={ref} style={{ maxHeight: `calc(100vh - ${offset}px)` }} className="overflow-y-auto">
+      <h1 className="sticky top-0 mb-1 bg-white text-center font-bold">{props.TOCTitle}</h1>
       <ol className="list-decimal border-l border-gray-400 pl-8">
         {props.items.map((s) => (
           <li key={s.id}>

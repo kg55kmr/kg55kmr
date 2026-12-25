@@ -11,7 +11,5 @@ export const Route = createFileRoute(
 });
 
 function RouteComponent() {
-  return (
-    <Embed src="https://drive.google.com/file/d/1Nbco2l1TpT5CCeBhgKVnKQWfkAnxOevz/preview" />
-  );
+  return <Embed src="https://drive.google.com/file/d/1Nbco2l1TpT5CCeBhgKVnKQWfkAnxOevz/preview" />;
 }

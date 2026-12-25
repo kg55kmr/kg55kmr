@@ -10,7 +10,5 @@ export const Route = createFileRoute("/educational-work/ma-class-teachers")({
 });
 
 function RouteComponent() {
-  return (
-    <Embed src="https://drive.google.com/file/d/1HqTCuTJFtphUuSzY1ppcnb_dhvRkvcyB/preview" />
-  );
+  return <Embed src="https://drive.google.com/file/d/1HqTCuTJFtphUuSzY1ppcnb_dhvRkvcyB/preview" />;
 }

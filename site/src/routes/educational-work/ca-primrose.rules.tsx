@@ -67,10 +67,7 @@ function RouteComponent() {
           <h2 className="mb-4 text-2xl font-bold">Правила:</h2>
           <ol className="m-0 list-none p-0">
             {rules.map((rule, index) => (
-              <li
-                key={rule}
-                className="flex gap-3.5 border-b border-[#dbe3ec] py-3"
-              >
+              <li key={rule} className="flex gap-3.5 border-b border-[#dbe3ec] py-3">
                 <span
                   aria-hidden="true"
                   className="grid h-7.5 w-7.5 shrink-0 place-items-center rounded-full bg-[#103d6b] text-sm font-bold text-white"

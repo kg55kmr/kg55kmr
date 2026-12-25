@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Snowdrop } from "./-components/snowdrop";
 
-export const Route = createFileRoute(
-  "/educational-work/ca-primrose/conditions-for-effectiveness",
-)({
+export const Route = createFileRoute("/educational-work/ca-primrose/conditions-for-effectiveness")({
   component: RouteComponent,
   staticData: {
     title: "Умови ефективності",
@@ -72,9 +70,7 @@ function RouteComponent() {
             >
               <path d={item.icon} />
             </svg>
-            <h2 className="mt-3.5 mb-2 text-xl leading-snug font-bold">
-              {item.title}
-            </h2>
+            <h2 className="mt-3.5 mb-2 text-xl leading-snug font-bold">{item.title}</h2>
             <p>{item.text}</p>
           </li>
         ))}

@@ -41,15 +41,9 @@ export function useDistanceLearning(years: string) {
 
 type UseYouTubeListResult = { date: Date } & YouTubeItem;
 
-export function useYouTubeList(
-  id: string,
-  limit?: number,
-): UseYouTubeListResult[];
+export function useYouTubeList(id: string, limit?: number): UseYouTubeListResult[];
 
-export function useYouTubeList(
-  id: string[],
-  limit?: number,
-): UseYouTubeListResult[][];
+export function useYouTubeList(id: string[], limit?: number): UseYouTubeListResult[][];
 
 export function useYouTubeList(id: string | string[], limit?: number) {
   return useSuspenseQuery({

@@ -1,14 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Tabs } from "~/components/tabs";
 
-export const Route = createFileRoute("/ma-social-humanitarian/meeting-minutes")(
-  {
-    component: RouteComponent,
-    staticData: {
-      title: "Протоколи засідань",
-    },
+export const Route = createFileRoute("/ma-social-humanitarian/meeting-minutes")({
+  component: RouteComponent,
+  staticData: {
+    title: "Протоколи засідань",
   },
-);
+});
 
 // TODO: add protocols
 

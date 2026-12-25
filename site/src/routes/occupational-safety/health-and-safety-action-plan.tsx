@@ -2,9 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Embed } from "~/components/embed";
 import { Tabs } from "~/components/tabs";
 
-export const Route = createFileRoute(
-  "/occupational-safety/health-and-safety-action-plan",
-)({
+export const Route = createFileRoute("/occupational-safety/health-and-safety-action-plan")({
   component: RouteComponent,
   staticData: { title: "Плани заходів з безпеки та охорони праці" },
 });

@@ -69,22 +69,12 @@ function RouteComponent() {
             {highlightItems.map((item) => (
               <tr key={item.id} className="hover:bg-slate-200">
                 <td className="pr-3 align-top font-bold">
-                  <Link
-                    params={{ id: item.id }}
-                    to="/album/$id"
-                    unstyled
-                    className="font-bold"
-                  >
+                  <Link params={{ id: item.id }} to="/album/$id" unstyled className="font-bold">
                     {formatPostDate(item.date)}
                   </Link>
                 </td>
                 <td>
-                  <Link
-                    params={{ id: item.id }}
-                    to="/album/$id"
-                    unstyled
-                    className="block"
-                  >
+                  <Link params={{ id: item.id }} to="/album/$id" unstyled className="block">
                     {item.title}
                   </Link>
                 </td>

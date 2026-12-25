@@ -122,8 +122,7 @@ export const socialPedagogue: RegulatoryDocumentSection[] = [
         url: "https://zakon.rada.gov.ua/laws/show/2109-14",
       },
       {
-        title:
-          'Закон України "Про основи соціальної захищеності осіб з інвалідністю в Україні"',
+        title: 'Закон України "Про основи соціальної захищеності осіб з інвалідністю в Україні"',
         url: "https://zakon.rada.gov.ua/laws/show/875-12",
       },
       {
@@ -206,8 +205,7 @@ export const socialPedagogue: RegulatoryDocumentSection[] = [
     section: "Діти з числа внутрішньо переміщених осіб",
     items: [
       {
-        title:
-          'Закон України "Про забезпечення прав і свобод внутрішньо переміщених осіб"',
+        title: 'Закон України "Про забезпечення прав і свобод внутрішньо переміщених осіб"',
         url: "https://zakon.rada.gov.ua/laws/show/4924-20",
       },
       {
@@ -236,8 +234,7 @@ export const socialPedagogue: RegulatoryDocumentSection[] = [
         url: "https://zakon.rada.gov.ua/laws/show/2402-14",
       },
       {
-        title:
-          'Закон України "Про забезпечення прав і свобод внутрішньо переміщених осіб"',
+        title: 'Закон України "Про забезпечення прав і свобод внутрішньо переміщених осіб"',
         url: "https://zakon.rada.gov.ua/laws/show/4924-20",
       },
       {
@@ -270,8 +267,7 @@ export const socialPedagogue: RegulatoryDocumentSection[] = [
       "Діти військовослужбовців на період їх участі у забезпечені оборони України, захисту безпеки населення та інтересах держави у зв’язку з військовою агресією російської федерації проти України",
     items: [
       {
-        title:
-          "Закон України «Про статус ветеранів війни, гарантії їх соціального захисту»",
+        title: "Закон України «Про статус ветеранів війни, гарантії їх соціального захисту»",
         url: "https://zakon.rada.gov.ua/laws/show/3551-12",
       },
       {
@@ -285,8 +281,7 @@ export const socialPedagogue: RegulatoryDocumentSection[] = [
     section: "Діти, батьки яких перебувають у полоні",
     items: [
       {
-        title:
-          "Закон України «Про статус ветеранів війни, гарантії їх соціального захисту»",
+        title: "Закон України «Про статус ветеранів війни, гарантії їх соціального захисту»",
         url: "https://zakon.rada.gov.ua/laws/show/3551-12",
       },
     ],
@@ -295,8 +290,7 @@ export const socialPedagogue: RegulatoryDocumentSection[] = [
     section: "Діти, батьки яких пропали безвісти в ході бойових дій",
     items: [
       {
-        title:
-          "Закон України «Про статус ветеранів війни, гарантії їх соціального захисту»",
+        title: "Закон України «Про статус ветеранів війни, гарантії їх соціального захисту»",
         url: "https://zakon.rada.gov.ua/laws/show/3551-12",
       },
     ],
@@ -325,8 +319,7 @@ export const socialPedagogue: RegulatoryDocumentSection[] = [
         url: "https://zakon.rada.gov.ua/laws/show/209-2010-%D0%BF",
       },
       {
-        title:
-          'Указ Президента України від 29.06.2001 № 476 "Про почесні звання України"',
+        title: 'Указ Президента України від 29.06.2001 № 476 "Про почесні звання України"',
         url: "https://zakon.rada.gov.ua/laws/show/476/2001",
       },
       {

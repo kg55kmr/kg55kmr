@@ -2,13 +2,8 @@ import type { EmblaCarouselType } from "embla-carousel";
 import { useEffect } from "react";
 import { useMutative } from "use-mutative";
 
-export function useSlidesInView(opts: {
-  emblaApi?: EmblaCarouselType;
-  totalSlides: number;
-}) {
-  const [slidesInView, setSlidesInView] = useMutative(
-    new Set<number>(range(opts.totalSlides)),
-  );
+export function useSlidesInView(opts: { emblaApi?: EmblaCarouselType; totalSlides: number }) {
+  const [slidesInView, setSlidesInView] = useMutative(new Set<number>(range(opts.totalSlides)));
 
   useEffect(() => {
     const update = () =>

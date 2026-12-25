@@ -15,10 +15,7 @@ export const Route = createFileRoute("/parent-forum")({
 
 function RouteComponent() {
   return (
-    <Layout
-      background={asset("images/розділи/батьківський-форум.jpg")}
-      aspectRatio="1500 / 722"
-    >
+    <Layout background={asset("images/розділи/батьківський-форум.jpg")} aspectRatio="1500 / 722">
       <Outlet />
     </Layout>
   );

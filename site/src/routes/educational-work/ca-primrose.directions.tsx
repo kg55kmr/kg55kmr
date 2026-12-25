@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Snowdrop } from "./-components/snowdrop";
 
-export const Route = createFileRoute(
-  "/educational-work/ca-primrose/directions",
-)({
+export const Route = createFileRoute("/educational-work/ca-primrose/directions")({
   component: RouteComponent,
   staticData: {
     title: "Напрями діяльності",
@@ -39,19 +37,14 @@ function RouteComponent() {
         </h2>
         <p className="text-[1.15em]">
           <b className="text-[#f5c65a]">Допомогти</b> кожному члену організації{" "}
-          <b className="text-[#f5c65a]">розкрити та затвердити себе</b>,
-          розвивати здібності дітей та підлітків, спрямовувати на виконання
-          корисних справ, необхідних для суспільства.
+          <b className="text-[#f5c65a]">розкрити та затвердити себе</b>, розвивати здібності дітей
+          та підлітків, спрямовувати на виконання корисних справ, необхідних для суспільства.
         </p>
       </section>
 
       <section className="mt-10">
-        <h2 className="mb-3 text-[clamp(22px,3.5vw,28px)] font-bold">
-          2. Завдання діяльності:
-        </h2>
-        <p>
-          Діяльність ДЮГО «ПЕРВОЦВІТ» спрямована на вирішення таких завдань:
-        </p>
+        <h2 className="mb-3 text-[clamp(22px,3.5vw,28px)] font-bold">2. Завдання діяльності:</h2>
+        <p>Діяльність ДЮГО «ПЕРВОЦВІТ» спрямована на вирішення таких завдань:</p>
         <ul className="mt-5 grid list-none gap-x-8 p-0 sm:grid-cols-2">
           {tasks.map((task) => (
             <li

@@ -3,9 +3,7 @@ import { Embed } from "~/components/embed";
 import { Tabs } from "~/components/tabs";
 import { qualityOfEducation } from "~/data/quality-of-education";
 
-export const Route = createFileRoute(
-  "/educational-process/pupils-performance-monitoring",
-)({
+export const Route = createFileRoute("/educational-process/pupils-performance-monitoring")({
   component: RouteComponent,
   staticData: {
     title: "Моніторинг успішності учнів",

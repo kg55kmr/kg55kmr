@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink } from "~/components/link";
 
-export const Route = createFileRoute(
-  "/occupational-safety/civil-protection/learn-to-survive",
-)({
+export const Route = createFileRoute("/occupational-safety/civil-protection/learn-to-survive")({
   component: RouteComponent,
   staticData: {
     title: "Знати, щоб вижити",
@@ -18,9 +16,7 @@ function RouteComponent() {
         <Links items={items1} />
       </div>
       <div>
-        <h1 className="text-xl">
-          Загальні правила безпеки при загрозі терористичного акту
-        </h1>
+        <h1 className="text-xl">Загальні правила безпеки при загрозі терористичного акту</h1>
         <Links items={items2} />
       </div>
       {/* TODO: embed playlist: https://www.youtube.com/playlist?list=PLUhNavUIrwxx0MI5WTkDMC9MAxGA6gsHl */}

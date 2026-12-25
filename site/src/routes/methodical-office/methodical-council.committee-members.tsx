@@ -2,9 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { employees } from "~/data/employees";
 import { type EmployeeFinal } from "~/data/employees/utils";
 
-export const Route = createFileRoute(
-  "/methodical-office/methodical-council/committee-members",
-)({
+export const Route = createFileRoute("/methodical-office/methodical-council/committee-members")({
   component: RouteComponent,
   staticData: {
     title: "Склад методичної ради",
@@ -51,9 +49,7 @@ function Member({ employee }: { employee: EmployeeFinal }) {
     <>
       <img src={employee.image} className="w-50" />
       <div className="text-center">
-        <div className="font-bold text-red-700 underline underline-offset-4">
-          {employee.name}
-        </div>
+        <div className="font-bold text-red-700 underline underline-offset-4">{employee.name}</div>
         <div className="font-bold">{employee.post}</div>
       </div>
     </>

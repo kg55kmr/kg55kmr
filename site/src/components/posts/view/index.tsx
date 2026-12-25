@@ -31,20 +31,14 @@ export function ViewPost(props: ViewPostProps) {
   return (
     <>
       <PostInfo title={post.title} date={formatPostDate(post.date)} />
-      {!post.noThumbnail && (
-        <Thumbnail src={getPostThumbnailUrl(props.type, props.id)} />
-      )}
+      {!post.noThumbnail && <Thumbnail src={getPostThumbnailUrl(props.type, props.id)} />}
       <PostMarkdown content={post.content} type={props.type} id={props.id} />
       <hr className="my-5 text-slate-300" />
       <div className="flex flex-col gap-2 sm:flex-row sm:justify-between">
         <NavigationButton neighbor={newer} icon={<ArrowLeft />}>
           Новіша публікація
         </NavigationButton>
-        <NavigationButton
-          neighbor={older}
-          icon={<ArrowRight />}
-          iconPosition="end"
-        >
+        <NavigationButton neighbor={older} icon={<ArrowRight />} iconPosition="end">
           Старіша публікація
         </NavigationButton>
       </div>

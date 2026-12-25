@@ -7,10 +7,7 @@ export const Route = createFileRoute("/api/github/sha/$repo/$sha")({
       GET: async ({ params, request }) => {
         const data = await sha({ repo: params.repo, sha: params.sha });
         if (!data.contentType)
-          return Response.json(
-            { error: `Unknown content type: ${request.url}` },
-            { status: 404 },
-          );
+          return Response.json({ error: `Unknown content type: ${request.url}` }, { status: 404 });
 
         return new Response(data.content, {
           headers: {

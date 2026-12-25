@@ -29,9 +29,7 @@ export async function getImageKitImages(path: string) {
       } satisfies ImageKitImage;
     });
 
-  images.sort((a, b) =>
-    a.name.localeCompare(b.name, undefined, { numeric: true }),
-  );
+  images.sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
 
   return images satisfies ImageKitImage[];
 }
@@ -41,8 +39,7 @@ export function getPostImageKitImages(postId: string) {
   const [year, month, day] = date.split("-");
 
   const parsedDate = new Date(Number(year), Number(month) - 1, Number(day));
-  if (parsedDate >= imagekitTimestamp)
-    return getImageKitImages(`posts/${postId}`);
+  if (parsedDate >= imagekitTimestamp) return getImageKitImages(`posts/${postId}`);
 
   const id = type === "_" ? date : `${type}-${date}`;
   return getImageKitImages(`posts/cloudinary/${id}`);

@@ -8,9 +8,7 @@ export const Route = createFileRoute("/occupational-safety")({
     title: "Охорона праці та безпека життєдіяльності",
     section: {
       id: "/occupational-safety",
-      thumbnail: asset(
-        "images/розділи/охорона-праці-та-безпека-життєдіяльності-мініатюра.jpg",
-      ),
+      thumbnail: asset("images/розділи/охорона-праці-та-безпека-життєдіяльності-мініатюра.jpg"),
     },
   },
 });
@@ -18,9 +16,7 @@ export const Route = createFileRoute("/occupational-safety")({
 function RouteComponent() {
   return (
     <Layout
-      background={asset(
-        "images/розділи/охорона-праці-та-безпека-життєдіяльності.jpg",
-      )}
+      background={asset("images/розділи/охорона-праці-та-безпека-життєдіяльності.jpg")}
       aspectRatio="1584 / 597"
     >
       <Outlet />

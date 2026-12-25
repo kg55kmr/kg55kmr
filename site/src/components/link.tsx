@@ -21,13 +21,8 @@ export function ExternalLink({ unstyled, className, ...props }: AnchorProps) {
   );
 }
 
-const BaseLink = createLink(
-  ({ unstyled, className, ...props }: AnchorProps) => (
-    <a
-      {...props}
-      className={unstyled ? className : cn(defaultClassName, className)}
-    />
-  ),
-);
+const BaseLink = createLink(({ unstyled, className, ...props }: AnchorProps) => (
+  <a {...props} className={unstyled ? className : cn(defaultClassName, className)} />
+));
 
 const defaultClassName = "text-blue-700 underline underline-offset-6";

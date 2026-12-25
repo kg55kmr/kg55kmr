@@ -4,9 +4,7 @@ import { cn } from "cn";
 import { Chronology } from "~/components/chronology";
 import { academicYear } from "~/data/common";
 
-export const Route = createFileRoute(
-  "/parent-forum/preparing-5-year-olds-for-school",
-)({
+export const Route = createFileRoute("/parent-forum/preparing-5-year-olds-for-school")({
   component: RouteComponent,
   staticData: {
     title: "Організація роботи по підготовці дітей 5-річного віку до навчання",
@@ -14,9 +12,7 @@ export const Route = createFileRoute(
 });
 
 function RouteComponent() {
-  return (
-    <Chronology items={data} titleComponent={Title} itemsComponent={Items} />
-  );
+  return <Chronology items={data} titleComponent={Title} itemsComponent={Items} />;
 }
 
 function Title(props: { date: string }) {

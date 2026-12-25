@@ -12,9 +12,7 @@ function RouteComponent() {
   return (
     <div className="content">
       <img
-        src={asset(
-          "images/працівники/мо-вчителів-суспільно-гуманітарного-циклу.jpg",
-        )}
+        src={asset("images/працівники/мо-вчителів-суспільно-гуманітарного-циклу.jpg")}
         className="mx-auto w-180"
       />
 

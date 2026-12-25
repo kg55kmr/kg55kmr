@@ -13,11 +13,7 @@ export function StructureAndOrganization() {
         {structureAndOrganization.flatMap((v) => {
           const list = employees.byPosition(v.id);
           return list.map((e) => (
-            <Accordion.Item
-              key={e.name}
-              title={e.name}
-              className="font-roboto-condensed"
-            >
+            <Accordion.Item key={e.name} title={e.name} className="font-roboto-condensed">
               <div>
                 <img src={e.image} className="float-left mr-4 w-52" />
               </div>
@@ -28,9 +24,7 @@ export function StructureAndOrganization() {
                   Контактна інформація:
                   <ul>
                     <li>
-                      <ExternalLink href="mailto:kg55kmr@ukr.net">
-                        kg55kmr@ukr.net
-                      </ExternalLink>
+                      <ExternalLink href="mailto:kg55kmr@ukr.net">kg55kmr@ukr.net</ExternalLink>
                     </li>
                   </ul>
                 </div>
@@ -54,14 +48,9 @@ export function StructureAndOrganization() {
       <h1 className="text-center text-2xl font-bold">
         Структура органів управління відповідно до Статуту закладу
       </h1>
-      <img
-        src={asset("images/структура-органів-управління.jpg")}
-        className="m-auto w-202"
-      />
+      <img src={asset("images/структура-органів-управління.jpg")} className="m-auto w-202" />
       <br />
-      <h1 className="mb-5 text-center text-lg font-bold">
-        Витяг зі статуту КГ №55 КМР
-      </h1>
+      <h1 className="mb-5 text-center text-lg font-bold">Витяг зі статуту КГ №55 КМР</h1>
       <Embed src="https://drive.google.com/file/d/1qfxj5aP4t9g5_EPtMZBSclm0w0_WzSkN/preview" />
     </>
   );

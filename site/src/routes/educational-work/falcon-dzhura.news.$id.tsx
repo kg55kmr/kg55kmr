@@ -4,9 +4,7 @@ import { ViewPost } from "~/components/posts/view";
 import { cacheHeader } from "~/lib/headers";
 import { getPost } from "~/server/server-fn";
 
-export const Route = createFileRoute(
-  "/educational-work/falcon-dzhura/news/$id",
-)({
+export const Route = createFileRoute("/educational-work/falcon-dzhura/news/$id")({
   component: RouteComponent,
   loader: async ({ params }) => ({
     post: await getPost({ data: { id: params.id, type: "news" } }),

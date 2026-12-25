@@ -15,13 +15,11 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/463-20",
       },
       {
-        title:
-          'Закон України "Про безпеку та охорону здоров’я працівників на роботі"',
+        title: 'Закон України "Про безпеку та охорону здоров’я працівників на роботі"',
         url: "https://zakon.rada.gov.ua/laws/show/5007-20",
       },
       {
-        title:
-          'Закон України "Про професійні спілки, їх права та гарантії діяльності"',
+        title: 'Закон України "Про професійні спілки, їх права та гарантії діяльності"',
         url: "https://zakon.rada.gov.ua/laws/show/1045-14",
       },
       {
@@ -46,8 +44,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/40-15",
       },
       {
-        title:
-          'Закон України "Про забезпечення функціонування української мови як державної"',
+        title: 'Закон України "Про забезпечення функціонування української мови як державної"',
         url: "https://zakon.rada.gov.ua/laws/show/2704-19",
       },
       {
@@ -83,8 +80,7 @@ export const mainDocuments: RegulatoryDocuments = [
     section: "Загальнодержавні акти у сфері освіти",
     items: [
       {
-        title:
-          "Про затвердження Порядку ведення обліку дітей шкільного віку та учнів",
+        title: "Про затвердження Порядку ведення обліку дітей шкільного віку та учнів",
         url: "https://zakon.rada.gov.ua/laws/show/684-2017-%D0%BF",
       },
       {
@@ -92,8 +88,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/347/2002",
       },
       {
-        title:
-          "Про затвердження Порядку проведення державної підсумкової атестації",
+        title: "Про затвердження Порядку проведення державної підсумкової атестації",
         url: "https://zakon.rada.gov.ua/laws/show/z0008-19",
       },
       {
@@ -113,8 +108,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/995_021",
       },
       {
-        title:
-          "Основні орієнтири виховання учнів 1-11 класів загальноосвітніх навчальних закладів",
+        title: "Основні орієнтири виховання учнів 1-11 класів загальноосвітніх навчальних закладів",
         url: "https://zakon.rada.gov.ua/rada/show/v1243736-11?lang=ru",
       },
       {
@@ -128,8 +122,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/rada/show/v0312290-09",
       },
       {
-        title:
-          "Про внесення змін до наказу МОН України від 14 липня 2015 року №762",
+        title: "Про внесення змін до наказу МОН України від 14 липня 2015 року №762",
         url: "https://zakon.rada.gov.ua/laws/show/z0555-19",
       },
       {
@@ -169,8 +162,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/rada/show/v0159290-01",
       },
       {
-        title:
-          "Положення про індивідуальну форму навчання в загальноосвітніх навчальних закладах",
+        title: "Положення про індивідуальну форму навчання в загальноосвітніх навчальних закладах",
         url: "https://zakon.rada.gov.ua/laws/show/z0184-16",
       },
       {
@@ -250,8 +242,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/z0865-18",
       },
       {
-        title:
-          "Про затвердження Положення про з'єднаний клас (клас-комплект) початкової школи",
+        title: "Про затвердження Положення про з'єднаний клас (клас-комплект) початкової школи",
         url: "https://zakon.rada.gov.ua/laws/show/z1187-16",
       },
     ],
@@ -260,8 +251,7 @@ export const mainDocuments: RegulatoryDocuments = [
     section: "Інструктивно-методичні матеріали",
     items: [
       {
-        title:
-          "Типові навчальні плани загальноосвітніх навчальних закладів ІІ ступеня",
+        title: "Типові навчальні плани загальноосвітніх навчальних закладів ІІ ступеня",
         url: "https://zakon.rada.gov.ua/rada/show/v0408729-18",
       },
       {
@@ -273,8 +263,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/z0110-93",
       },
       {
-        title:
-          "Про протокол проведення державної підсумкової атестації та форму звітності",
+        title: "Про протокол проведення державної підсумкової атестації та форму звітності",
         url: "https://zakon.rada.gov.ua/laws/show/z0008-19",
       },
       {
@@ -287,8 +276,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/z0924-15",
       },
       {
-        title:
-          "Про обсяг і характер домашніх завдань для учнів початкової школи",
+        title: "Про обсяг і характер домашніх завдань для учнів початкової школи",
         url: "https://zakon.rada.gov.ua/rada/show/v-468290-01",
       },
       {
@@ -296,8 +284,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/z0218-98",
       },
       {
-        title:
-          "Інструкція про розподіл учнів на групи для занять на уроках фізичної культури",
+        title: "Інструкція про розподіл учнів на групи для занять на уроках фізичної культури",
         url: "https://zakon.rada.gov.ua/laws/show/z0773-09",
       },
       {
@@ -311,8 +298,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/z0121-94",
       },
       {
-        title:
-          "Про застосування Типового положення про атестацію педагогічних працівників",
+        title: "Про застосування Типового положення про атестацію педагогічних працівників",
         url: "https://zakon.rada.gov.ua/rada/show/v_9-6736-11",
       },
       {
@@ -479,8 +465,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/195/2020",
       },
       {
-        title:
-          "Про затвердження методичних рекомендацій щодо організації освітнього простору НУШ",
+        title: "Про затвердження методичних рекомендацій щодо організації освітнього простору НУШ",
         url: "https://zakon.rada.gov.ua/rada/show/v0283729-18",
       },
     ],
@@ -708,13 +693,11 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/rada/show/v0423736-11",
       },
       {
-        title:
-          "Типова інструкція з діловодства у ЗНЗ усіх типів і форм власності",
+        title: "Типова інструкція з діловодства у ЗНЗ усіх типів і форм власності",
         url: "https://zakon.rada.gov.ua/laws/show/z1028-18",
       },
       {
-        title:
-          "Про затвердження Інструкції з діловодства у закладах загальної середньої освіти",
+        title: "Про затвердження Інструкції з діловодства у закладах загальної середньої освіти",
         url: "https://zakon.rada.gov.ua/laws/show/z1028-18",
       },
     ],
@@ -723,23 +706,19 @@ export const mainDocuments: RegulatoryDocuments = [
     section: "Навчальні кабінети",
     items: [
       {
-        title:
-          "Про затвердження Примірного Положення про навчальний кабінет з основ здоров’я ЗНЗ",
+        title: "Про затвердження Примірного Положення про навчальний кабінет з основ здоров’я ЗНЗ",
         url: "https://zakon.rada.gov.ua/rada/show/v1114290-09",
       },
       {
-        title:
-          "Положення про навчальні майстерні загальноосвітнього навчального закладу",
+        title: "Положення про навчальні майстерні загальноосвітнього навчального закладу",
         url: "https://zakon.rada.gov.ua/laws/show/z1121-04",
       },
       {
-        title:
-          "Положення про навчальні кабінети загальноосвітніх навчальних закладів",
+        title: "Положення про навчальні кабінети загальноосвітніх навчальних закладів",
         url: "https://zakon.rada.gov.ua/laws/show/z1121-04",
       },
       {
-        title:
-          "Положення про навчальні кабінети з природничо-математичних предметів",
+        title: "Положення про навчальні кабінети з природничо-математичних предметів",
         url: "https://zakon.rada.gov.ua/laws/show/z0044-13",
       },
       {
@@ -758,8 +737,7 @@ export const mainDocuments: RegulatoryDocuments = [
     section: "Фінансово-господарські нормативні документи",
     items: [
       {
-        title:
-          "Інструкція про порядок обчислення заробітної плати працівників освіти",
+        title: "Інструкція про порядок обчислення заробітної плати працівників освіти",
         url: "https://zakon.rada.gov.ua/laws/show/z0056-93",
       },
       {
@@ -767,8 +745,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/z1308-10",
       },
       {
-        title:
-          "Про організацію та порядок оплати праці за заміну тимчасово відсутніх учителів",
+        title: "Про організацію та порядок оплати праці за заміну тимчасово відсутніх учителів",
         url: "https://zakon.rada.gov.ua/rada/show/v-770290-08",
       },
       {
@@ -787,13 +764,11 @@ export const mainDocuments: RegulatoryDocuments = [
     section: "ДПА",
     items: [
       {
-        title:
-          "Про затвердження Порядку проведення державної підсумкової атестації",
+        title: "Про затвердження Порядку проведення державної підсумкової атестації",
         url: "https://zakon.rada.gov.ua/laws/show/z0008-19",
       },
       {
-        title:
-          "Щодо середнього бала документа про повну загальну середню освіту",
+        title: "Щодо середнього бала документа про повну загальну середню освіту",
         url: "https://zakon.rada.gov.ua/rada/show/v0399729-18",
       },
       {
@@ -825,8 +800,7 @@ export const mainDocuments: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/z0499-23#n4",
       },
       {
-        title:
-          "Наказ МОН від 08.09.2020 №1115 «Деякі питання організації дистанційного навчання»",
+        title: "Наказ МОН від 08.09.2020 №1115 «Деякі питання організації дистанційного навчання»",
         url: "https://zakon.rada.gov.ua/laws/show/z0941-20",
       },
       {

@@ -1,9 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LinksContent } from "~/components/teachers";
 
-export const Route = createFileRoute(
-  "/ma-primary/methodological-achievements/pupils-work",
-)({
+export const Route = createFileRoute("/ma-primary/methodological-achievements/pupils-work")({
   component: RouteComponent,
   staticData: {
     title: "Учнівські роботи",
@@ -60,8 +58,7 @@ const data: LinksContent = [
         url: "https://drive.google.com/file/d/1mhUU0MlW95uyJC-Sp1Wi7cMdBQbAAmNs/view",
       },
       {
-        title:
-          "Робота учня 4-Б класу Буйневича Тимофія на тему Північний льодовитий океан",
+        title: "Робота учня 4-Б класу Буйневича Тимофія на тему Північний льодовитий океан",
         url: "https://drive.google.com/file/d/1j89p6tKJVGl-gweHFYjka4iO1OYbAG7n/view",
       },
       {

@@ -2,9 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ExternalLink } from "~/components/link";
 import { asset } from "~/lib/utils";
 
-export const Route = createFileRoute(
-  "/educational-process/evaluation-criteria",
-)({
+export const Route = createFileRoute("/educational-process/evaluation-criteria")({
   component: RouteComponent,
   staticData: {
     title: "Критерії оцінювання",
@@ -14,20 +12,16 @@ export const Route = createFileRoute(
 function RouteComponent() {
   return (
     <div className="content">
-      <img
-        src={asset("images/критерії-оцінювання.jpg")}
-        className="float-right w-140"
-      />
+      <img src={asset("images/критерії-оцінювання.jpg")} className="float-right w-140" />
       <div className="font-bold">
-        Критерії оцінювання навчальних досягнень учнів 1-4 класів Нової
-        української школи складені на основі:
+        Критерії оцінювання навчальних досягнень учнів 1-4 класів Нової української школи складені
+        на основі:
       </div>
       <ul>
         <li>
           <ExternalLink href="https://zakon.rada.gov.ua/rada/show/v0813729-21">
-            Наказу МОН України від 13.07.2021 № 813 "Про затвердження методичних
-            рекомендацій щодо оцінювання результатів навчання учнів 1-4 класів
-            закладів загальної середньої освіти"
+            Наказу МОН України від 13.07.2021 № 813 "Про затвердження методичних рекомендацій щодо
+            оцінювання результатів навчання учнів 1-4 класів закладів загальної середньої освіти"
           </ExternalLink>
         </li>
         <li>
@@ -37,21 +31,20 @@ function RouteComponent() {
         </li>
       </ul>
       <div className="font-bold">
-        Критерії оцінювання навчальних досягнень учнів 5-9 класів складені на
-        основі:
+        Критерії оцінювання навчальних досягнень учнів 5-9 класів складені на основі:
       </div>
       <ul>
         <li>
           <ExternalLink href="https://zakon.rada.gov.ua/rada/show/v1222729-13">
-            Додатка №2 до наказу МОН України від 21.08.2013 №1222 "Про
-            затвердження орієнтовних вимог оцінювання навчальних досягнень учнів
-            із базових дисциплін у системі загальної середньої освіти"
+            Додатка №2 до наказу МОН України від 21.08.2013 №1222 "Про затвердження орієнтовних
+            вимог оцінювання навчальних досягнень учнів із базових дисциплін у системі загальної
+            середньої освіти"
           </ExternalLink>
         </li>
         <li>
           <ExternalLink href="https://drive.google.com/file/d/1jahFqZNj3NNlgROnuUnGbiZnqTw0hn-j/view">
-            Наказа МОН України від 02.08.2024 № 1093 "Про затвердження
-            рекомендацій щодо оцінювання результатів навчання"
+            Наказа МОН України від 02.08.2024 № 1093 "Про затвердження рекомендацій щодо оцінювання
+            результатів навчання"
           </ExternalLink>
         </li>
       </ul>
@@ -64,14 +57,12 @@ function RouteComponent() {
         ))}
       </ul>
       <div className="font-bold">
-        Критерії, правила і процедури оцінювання діяльності педпрацівників
-        закладу
+        Критерії, правила і процедури оцінювання діяльності педпрацівників закладу
       </div>
       <ul>
         {items2.map((v) => (
           <li key={v.url}>
-            <b>{v.preTitle}</b>{" "}
-            <ExternalLink href={v.url}>{v.title}</ExternalLink>
+            <b>{v.preTitle}</b> <ExternalLink href={v.url}>{v.title}</ExternalLink>
           </li>
         ))}
       </ul>
@@ -155,8 +146,7 @@ const items2 = [
   },
   {
     preTitle: "ПРОФЕСІЙНИЙ СТАНДАРТ «ВЧИТЕЛЬ ПОЧАТКОВИХ КЛАСІВ ЗЗСО»",
-    title:
-      "(наказ міністерства соціальної політики України від 10.08.2018 р. №1143)",
+    title: "(наказ міністерства соціальної політики України від 10.08.2018 р. №1143)",
     url: "https://zakon.rada.gov.ua/rada/show/v1143732-18",
   },
 ];

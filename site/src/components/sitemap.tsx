@@ -61,9 +61,7 @@ function TreeItem(props: TreeItemProps) {
   const label = (
     <>
       {item.icon && <item.icon className="size-6 shrink-0 text-slate-500" />}
-      <span className="text-blue-700 underline underline-offset-6">
-        {item.title}
-      </span>
+      <span className="text-blue-700 underline underline-offset-6">{item.title}</span>
     </>
   );
 

@@ -137,8 +137,7 @@ export const educationalWork: RegulatoryDocuments = [
         url: "https://zakon.rada.gov.ua/laws/show/796-2010-%D0%BF",
       },
       {
-        title:
-          "Положення про сертифікацію педагогічних працівників від 27.12.2018 р. № 1190",
+        title: "Положення про сертифікацію педагогічних працівників від 27.12.2018 р. № 1190",
         url: "https://zakon.rada.gov.ua/laws/show/1190-2018-%D0%BF",
       },
     ],

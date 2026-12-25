@@ -74,12 +74,7 @@ export function PostsBrowser(props: PostsBrowserProps) {
         <div className="relative flex flex-col gap-5">
           {highlightItems.length === 0 && <NoResults />}
           {highlightItems.map((post) => (
-            <PostItem
-              key={post.id}
-              type={props.type}
-              post={post}
-              postLink={props.postLink}
-            />
+            <PostItem key={post.id} type={props.type} post={post} postLink={props.postLink} />
           ))}
           {itemsPlaceholder.map((_, i) => (
             <div key={i} />
@@ -141,10 +136,7 @@ function PostItem(props: PostItemProps) {
         )}
 
         <div className="mx-auto w-50 shrink-0 rounded-lg border border-gray-300 md:mx-0">
-          <Thumbnail
-            src={getPostThumbnailUrl(type, post.id)}
-            placeholder={post.noThumbnail}
-          />
+          <Thumbnail src={getPostThumbnailUrl(type, post.id)} placeholder={post.noThumbnail} />
         </div>
         <div className="relative flex flex-col gap-1">
           <div className="md:text-2xl">{post.title}</div>
@@ -161,12 +153,7 @@ function PostItem(props: PostItemProps) {
 
 function Thumbnail(props: { src: string; placeholder?: boolean }) {
   if (props.placeholder) return <div className="aspect-4/3 w-full" />;
-  return (
-    <img
-      src={props.src}
-      className="block aspect-4/3 w-full rounded-lg object-cover"
-    />
-  );
+  return <img src={props.src} className="block aspect-4/3 w-full rounded-lg object-cover" />;
 }
 
 function highlight(posts: MetaPost[], searchText: string) {
@@ -176,10 +163,7 @@ function highlight(posts: MetaPost[], searchText: string) {
   }));
 }
 
-type ArchiveType = Record<
-  string,
-  Record<string, { count: number; monthName: string }>
->;
+type ArchiveType = Record<string, Record<string, { count: number; monthName: string }>>;
 
 type ArchiveProps = {
   posts: MetaPost[];
@@ -208,11 +192,7 @@ function Archive(props: ArchiveProps) {
       <h1 className="mb-4 rounded-t-md border-b border-gray-300 bg-gray-100 py-1 text-center text-2xl">
         Архів
       </h1>
-      <Accordion.Root
-        multiple={false}
-        defaultValue={[startYear]}
-        className="flex w-50 flex-col"
-      >
+      <Accordion.Root multiple={false} defaultValue={[startYear]} className="flex w-50 flex-col">
         {itemsKey.map((year) => (
           <Accordion.Item key={year} value={year} className="group/item">
             <Accordion.Header>
@@ -241,8 +221,7 @@ function Archive(props: ArchiveProps) {
                     <button
                       key={month}
                       onClick={() => {
-                        if (year === props.year && month === props.month)
-                          props.setFilter({});
+                        if (year === props.year && month === props.month) props.setFilter({});
                         else props.setFilter({ year, month });
                       }}
                       className={cn(

@@ -43,8 +43,7 @@ export function useLightbox(opts: {
           e.setAttribute("download", "");
 
           ps.on("change", () => {
-            const downloadUrl =
-              ps.currSlide?.data.element?.dataset["downloadUrl"];
+            const downloadUrl = ps.currSlide?.data.element?.dataset["downloadUrl"];
             if (!downloadUrl) return;
             e.href = downloadUrl;
           });

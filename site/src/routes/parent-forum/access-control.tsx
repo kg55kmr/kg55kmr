@@ -9,7 +9,5 @@ export const Route = createFileRoute("/parent-forum/access-control")({
 });
 
 function RouteComponent() {
-  return (
-    <Embed src="https://drive.google.com/file/d/1pxymNzHtjIa3U3C_HSv4ZNGdPDlKVjW6/preview" />
-  );
+  return <Embed src="https://drive.google.com/file/d/1pxymNzHtjIa3U3C_HSv4ZNGdPDlKVjW6/preview" />;
 }

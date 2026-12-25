@@ -2,12 +2,7 @@ import type { EmblaCarouselType } from "embla-carousel";
 import type { ImageKitImage } from "~/server/imagekit";
 import { cn } from "cn";
 import useEmblaCarousel from "embla-carousel-react";
-import {
-  ChevronLeftCircle,
-  ChevronRightCircle,
-  Circle,
-  Download,
-} from "lucide-react";
+import { ChevronLeftCircle, ChevronRightCircle, Circle, Download } from "lucide-react";
 import { type ComponentPropsWithRef, useEffect, useRef, useState } from "react";
 import { useLightbox } from "~/hooks/use-lightbox";
 import { useImages, usePostImages } from "~/hooks/use-queries";
@@ -47,11 +42,7 @@ export function ImageCarousel(props: Props) {
         <div ref={emblaRef} className="overflow-hidden">
           <div ref={lightboxRef} className="flex items-start">
             {props.images.map((image, i) => (
-              <Image
-                key={image.url}
-                data={image}
-                inView={slidesInView.has(i)}
-              />
+              <Image key={image.url} data={image} inView={slidesInView.has(i)} />
             ))}
           </div>
         </div>
@@ -134,9 +125,7 @@ function Image(props: ImageProps) {
         <img
           src={inView ? data.previewUrl : PLACEHOLDER_SRC}
           style={{ aspectRatio: data.aspectRatio }}
-          className={cn(
-            "h-90 cursor-pointer object-contain transition-all hover:brightness-70",
-          )}
+          className={cn("h-90 cursor-pointer object-contain transition-all hover:brightness-70")}
         />
       </a>
       <a href={data.downloadUrl}>

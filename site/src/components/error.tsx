@@ -17,8 +17,7 @@ export function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 function getError(error: unknown) {
-  if (error instanceof Error)
-    return { message: error.message, stack: error.stack };
+  if (error instanceof Error) return { message: error.message, stack: error.stack };
 
   if (typeof error === "string") return { message: error };
 

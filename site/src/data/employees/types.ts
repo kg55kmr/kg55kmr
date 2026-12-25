@@ -11,10 +11,10 @@ export type Employee<TName extends string, TPos extends Position> = {
   blog?: string;
 };
 
-export type Employee2<
-  TName extends string,
-  TPos extends Position = Position,
-> = Omit<Employee<TName, TPos>, "image" | "image2"> & {
+export type Employee2<TName extends string, TPos extends Position = Position> = Omit<
+  Employee<TName, TPos>,
+  "image" | "image2"
+> & {
   initials: string;
   image: string;
   image2: string | undefined;

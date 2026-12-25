@@ -2,9 +2,7 @@ import type { Post } from "~/components/posts";
 import { createFileRoute } from "@tanstack/react-router";
 import { Tabs } from "~/components/tabs";
 
-export const Route = createFileRoute(
-  "/occupational-safety/civil-protection/safety-abc",
-)({
+export const Route = createFileRoute("/occupational-safety/civil-protection/safety-abc")({
   component: RouteComponent,
   staticData: {
     title: "Абетка безпеки",

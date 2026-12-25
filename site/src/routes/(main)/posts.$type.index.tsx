@@ -1,8 +1,4 @@
-import {
-  createFileRoute,
-  linkOptions,
-  stripSearchParams,
-} from "@tanstack/react-router";
+import { createFileRoute, linkOptions, stripSearchParams } from "@tanstack/react-router";
 import z from "zod";
 import { PostsBrowser } from "~/components/posts/browser";
 import { cacheHeader } from "~/lib/headers";
@@ -40,9 +36,7 @@ function RouteComponent() {
       searchText={searchText}
       year={year}
       month={month}
-      postLink={(id) =>
-        linkOptions({ to: "/posts/$type/$id", params: { type, id } })
-      }
+      postLink={(id) => linkOptions({ to: "/posts/$type/$id", params: { type, id } })}
       onSearch={(value) =>
         navigate({
           search: { search: value },

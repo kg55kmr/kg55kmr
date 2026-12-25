@@ -16,9 +16,7 @@ function DocumentGroup({ group }: { group: Group }) {
   return (
     <section className="flex flex-col gap-3">
       <div>
-        <h1 className="font-roboto-condensed text-lg font-bold">
-          {group.title}
-        </h1>
+        <h1 className="font-roboto-condensed text-lg font-bold">{group.title}</h1>
       </div>
       <ul className="flex flex-col gap-2">
         {group.documents.map((d) => (
@@ -48,4 +46,3 @@ function RouteComponent() {
     </div>
   );
 }
-

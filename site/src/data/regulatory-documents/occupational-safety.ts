@@ -25,11 +25,7 @@ export const occupationalSafety: RegulatoryDocuments = [
         title: "Закон України «Про дорожній рух»",
         url: "https://zakon.rada.gov.ua/laws/show/3353-12",
       },
-      // TODO: додати номер і дату документа
-      {
-        title: "Кодекс цивільного захисту України",
-        url: "https://zakon.rada.gov.ua/laws/show/5403-17",
-      },
+      "Кодекс-ВРУ-02.10.2012-5403-VI",
     ],
   },
   {

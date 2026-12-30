@@ -1,8 +1,7 @@
 import path from "path";
-import babel from "@rolldown/plugin-babel";
 import tailwindcss from "@tailwindcss/vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
-import react, { reactCompilerPreset } from "@vitejs/plugin-react";
+import react from "@vitejs/plugin-react";
 import { nitro } from "nitro/vite";
 import { defineConfig, searchForWorkspaceRoot } from "vite";
 import staticAssets from "vite-static-assets-plugin";
@@ -25,13 +24,6 @@ export default defineConfig(({ mode }) => {
     define: {
       __POSTS__: isDev ? JSON.stringify(postsRoot) : undefined,
     },
-    plugins: [
-      tailwindcss(),
-      staticAssets(),
-      tanstackStart(),
-      nitro(),
-      react(),
-      babel({ presets: [reactCompilerPreset()] }),
-    ],
+    plugins: [tailwindcss(), staticAssets(), tanstackStart(), nitro(), react()],
   };
 });

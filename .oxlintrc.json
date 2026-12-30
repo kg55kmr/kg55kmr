@@ -1,0 +1,77 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react"],
+  "jsPlugins": ["eslint-plugin-perfectionist"],
+  "categories": {
+    "correctness": "error"
+  },
+  "env": {
+    "builtin": true,
+    "browser": true
+  },
+  "ignorePatterns": ["**/node_modules/", "**/dist/", "**/.*/", "backup"],
+  "options": { "typeAware": true, "typeCheck": true },
+  "rules": {
+    "no-unused-vars": [
+      "error",
+      {
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_",
+        "caughtErrorsIgnorePattern": "^_"
+      }
+    ],
+    "react/jsx-key": [
+      "error",
+      {
+        "checkFragmentShorthand": true
+      }
+    ],
+    "perfectionist/sort-jsx-props": [
+      "error",
+      {
+        "type": "unsorted",
+        "newlinesBetween": 0,
+        "groups": ["key", "ref", "unknown", "style", "class"],
+        "customGroups": [
+          {
+            "groupName": "class",
+            "elementNamePattern": "[cC]lassName$",
+            "type": "natural",
+            "order": "desc"
+          },
+          {
+            "groupName": "style",
+            "elementNamePattern": "style$"
+          },
+          {
+            "groupName": "key",
+            "elementNamePattern": "^key$"
+          },
+          {
+            "groupName": "ref",
+            "elementNamePattern": "ref$"
+          }
+        ]
+      }
+    ],
+    "perfectionist/sort-named-imports": [
+      "error",
+      {
+        "type": "natural",
+        "groups": ["type-import", "value-import"]
+      }
+    ],
+    "perfectionist/sort-exports": [
+      "error",
+      {
+        "type": "natural"
+      }
+    ],
+    "perfectionist/sort-named-exports": [
+      "error",
+      {
+        "type": "natural"
+      }
+    ]
+  }
+}

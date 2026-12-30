@@ -13,8 +13,7 @@ const urls = clipboardData.split("\n").filter((v) => v != "");
 let count = urls.length;
 const tempPath = path.resolve(root, "download.data");
 
-const progress = (size: string = "") =>
-  process.stdout.write(`${count}: ${size}         \r`);
+const progress = (size: string = "") => process.stdout.write(`${count}: ${size}         \r`);
 
 const re = /[:?]/g;
 for (const url of urls) {
@@ -27,9 +26,7 @@ for (const url of urls) {
   const resp = await checkIfBigFile(downloadUrl);
 
   const contentLength = resp.headers.get("content-length");
-  const size = contentLength
-    ? `${toMB(contentLength)} MB`
-    : "no content-length";
+  const size = contentLength ? `${toMB(contentLength)} MB` : "no content-length";
 
   progress(size);
 
@@ -93,7 +90,5 @@ async function checkIfBigFile(url: string) {
   const body = await resp.text();
   const p = parse(body);
   const uuid = p.querySelector("input[name='uuid']")?.attrs["value"];
-  return fetch(
-    `https://drive.usercontent.google.com/download?id=${id}&confirm=t&uuid=${uuid}`,
-  );
+  return fetch(`https://drive.usercontent.google.com/download?id=${id}&confirm=t&uuid=${uuid}`);
 }

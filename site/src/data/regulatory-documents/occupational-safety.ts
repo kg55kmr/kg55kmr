@@ -1,5 +1,5 @@
-import type { RegulatoryDocuments } from "./types";
 import { civilProtection } from "./civil-protection";
+import type { RegulatoryDocuments } from "./types";
 
 export const occupationalSafety: RegulatoryDocuments = [
   {

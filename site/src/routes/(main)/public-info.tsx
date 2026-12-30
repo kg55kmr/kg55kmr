@@ -21,7 +21,7 @@ function RouteComponent() {
       scrollIntoView
       value={id.toString()}
       onValueChange={(v) => {
-        navigate({
+        void navigate({
           search: { id: Number(v) },
           resetScroll: false,
         });

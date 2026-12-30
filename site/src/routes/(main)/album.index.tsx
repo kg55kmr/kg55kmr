@@ -1,5 +1,5 @@
-import type { AlbumPost } from "posts";
 import { createFileRoute, stripSearchParams } from "@tanstack/react-router";
+import type { AlbumPost } from "posts";
 import z from "zod";
 import { Highlight } from "~/components/highlight";
 import { Link } from "~/components/link";

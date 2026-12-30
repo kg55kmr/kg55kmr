@@ -1,5 +1,5 @@
-import type { PostType } from "posts";
 import { createFileRoute } from "@tanstack/react-router";
+import type { PostType } from "posts";
 import { postType, postTypes } from "~/lib/posts";
 
 export const Route = createFileRoute("/(main)/posts/$type")({

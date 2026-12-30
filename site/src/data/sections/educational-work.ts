@@ -1,4 +1,3 @@
-import type { Section } from "./types";
 import {
   Baby,
   Book,
@@ -32,6 +31,7 @@ import {
   UsersRound,
   Zap,
 } from "lucide-react";
+import type { Section } from "./types";
 
 export const educationalWork = [
   {

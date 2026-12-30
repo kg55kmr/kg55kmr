@@ -1,5 +1,5 @@
-import type { Post } from "~/components/posts";
 import { createFileRoute } from "@tanstack/react-router";
+import type { Post } from "~/components/posts";
 import { Tabs } from "~/components/tabs";
 
 export const Route = createFileRoute("/occupational-safety/civil-protection/safety-abc")({
@@ -21,7 +21,7 @@ function RouteComponent() {
     <Tabs defaultValue={"0"}>
       {items.map((p, i) => (
         <Tabs.Tab key={i.toString()} title={p.title} value={i.toString()}>
-          {p.content}
+          {typeof p.content === "function" ? <p.content /> : p.content}
         </Tabs.Tab>
       ))}
     </Tabs>

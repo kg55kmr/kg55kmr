@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "yt": "tsx --env-file=../../site/.env.local src/yt.ts"
+    "yt": "oxnode --env-file=../../site/.env.local src/yt.ts"
   },
   "dependencies": {
     "fdir": "^6.5.0",

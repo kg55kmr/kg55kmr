@@ -1,6 +1,6 @@
+import { createFileRoute } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import type { FilesInFolder } from "virtual:static-assets";
-import { createFileRoute } from "@tanstack/react-router";
 
 export const Route = createFileRoute("/educational-work/falcon-dzhura/terms")({
   component: RouteComponent,

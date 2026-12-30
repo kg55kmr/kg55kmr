@@ -86,7 +86,7 @@ export function GalleryWrapper(props: { children: ReactNode }) {
   const items = Children.toArray(props.children)
     .map((item) => {
       if (!isValidElement<ImgHTMLAttributes<HTMLImageElement>>(item))
-        throw new Error(`${item} is not a valid element`);
+        throw new Error(`${JSON.stringify(item)} is not a valid element`);
       return getPostFileUrl(type, id, item.props.src!);
     })
     .filter((v): v is NonNullable<typeof v> => v !== null);

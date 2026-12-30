@@ -10,7 +10,6 @@
     "noImplicitOverride": true,
     "verbatimModuleSyntax": true,
     "isolatedModules": true,
-    "skipLibCheck": true,
-    "sourceMap": true
+    "skipLibCheck": true
   }
 }

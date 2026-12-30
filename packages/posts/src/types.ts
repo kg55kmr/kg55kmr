@@ -25,10 +25,7 @@ export type Post = CachePost &
     pinNeighbors?: Neighbors;
   };
 
-export type AlbumPost = Omit<
-  MetaPost,
-  "id" | "pin" | "noThumbnail" | "tags"
-> & {
+export type AlbumPost = Omit<MetaPost, "id" | "pin" | "noThumbnail" | "tags"> & {
   postIds: string[];
 };
 

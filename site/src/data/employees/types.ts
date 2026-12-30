@@ -1,5 +1,5 @@
-import type { photoAsset } from "./utils";
 import type { InferFilename } from "~/lib/utils";
+import type { photoAsset } from "./utils";
 
 export type Employee<TName extends string, TPos extends Position> = {
   name: TName;

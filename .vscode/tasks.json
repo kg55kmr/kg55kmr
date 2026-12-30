@@ -13,7 +13,7 @@
     },
     {
       "type": "shell",
-      "command": "pnpm --filter site check",
+      "command": "pnpm -r check",
       "label": "check",
       "presentation": {
         "reveal": "always",

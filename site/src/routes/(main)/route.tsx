@@ -1,4 +1,3 @@
-import type { ImageKitImage } from "~/server/imagekit";
 import { createFileRoute, Outlet } from "@tanstack/react-router";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
@@ -6,6 +5,7 @@ import { useMediaMatch } from "rooks";
 import { Layout } from "~/components/layout";
 import headerImages from "~/data/header-images.json";
 import { asset } from "~/lib/utils";
+import type { ImageKitImage } from "~/server/imagekit";
 
 export const Route = createFileRoute("/(main)")({
   component: RouteComponent,

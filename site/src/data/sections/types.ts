@@ -37,14 +37,14 @@ export type SectionType = ExtractUnion<
   | "/(main)"
   | "/educational-process"
   | "/educational-work"
-  | "/methodical-office"
+  // | "/methodical-office"
   | "/social-and-psychological-service"
-  | "/library"
+  // | "/library"
   | "/occupational-safety"
   | "/parent-forum"
-  | "/ma-natural-math"
-  | "/ma-primary"
-  | "/ma-social-humanitarian"
+  // | "/ma-natural-math"
+  // | "/ma-primary"
+  // | "/ma-social-humanitarian"
 >;
 
 type ExtractUnion<T, K extends T> = Extract<T, K>;

@@ -1,4 +1,3 @@
-import type { Section } from "./types";
 import {
   Backpack,
   Biohazard,
@@ -30,6 +29,7 @@ import {
   Utensils,
   Workflow,
 } from "lucide-react";
+import type { Section } from "./types";
 
 export const occupationalSafety = [
   {

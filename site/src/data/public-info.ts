@@ -1,4 +1,3 @@
-import type { ReportItemWithItems } from "./reports-types";
 import { Neighborhood } from "~/components/neighborhood";
 import { AdditionalServices } from "~/routes/(main)/-public-info/additional-services";
 import { Bullying } from "~/routes/(main)/-public-info/bullying";
@@ -10,6 +9,7 @@ import { RulesOfAdmission } from "~/routes/(main)/-public-info/rules-of-admissio
 import { StructureAndOrganization } from "~/routes/(main)/-public-info/structure-and-organization";
 import { Vacancies } from "~/routes/(main)/-public-info/vacancies";
 import { qualityOfEducation } from "./quality-of-education";
+import type { ReportItemWithItems } from "./reports-types";
 
 const items: ReportItemWithItems[] = [
   {

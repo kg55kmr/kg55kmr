@@ -1,10 +1,10 @@
-import type { Class, Lesson } from "./types";
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { toPercent } from "../../common";
 import { getLessonDate } from "./getLessonDate";
 import { glob } from "./glob.js";
+import type { Class, Lesson } from "./types";
 
 type Cache = Record<string, string | undefined>;
 
@@ -26,9 +26,7 @@ export async function parsing(years: string, callback: (n: number) => void) {
 
   const items: LessonExt[] = [];
   for (const file of files) {
-    items.push(
-      await transform(path.join("data", file), cache, () => shaCount++),
-    );
+    items.push(await transform(path.join("data", file), cache, () => shaCount++));
     print(++count);
   }
 
@@ -44,8 +42,7 @@ export async function parsing(years: string, callback: (n: number) => void) {
     const subjects = Object.keys(bySubject)
       .toSorted((a, b) => a.localeCompare(b, "uk"))
       .map((subject) => {
-        if (!bySubject[subject])
-          throw new Error(`No lessons: ${className}: ${subject}`);
+        if (!bySubject[subject]) throw new Error(`No lessons: ${className}: ${subject}`);
         return {
           name: subject,
           lessons: bySubject[subject].toSorted(sortByDate),
@@ -105,9 +102,7 @@ async function transform(file: string, cache: Cache, shaCallback: () => void) {
 
 export function sortLessons(years: string) {
   return (a: Lesson, b: Lesson) => {
-    const date =
-      getLessonDate(b.title, years).getTime() -
-      getLessonDate(a.title, years).getTime();
+    const date = getLessonDate(b.title, years).getTime() - getLessonDate(a.title, years).getTime();
 
     if (date !== 0) return date;
 

@@ -1,3 +1,6 @@
+import path from "path";
+import { fdir } from "fdir";
+import { Cache } from "./cache";
 import type {
   AlbumPost,
   AlbumPosts,
@@ -8,9 +11,6 @@ import type {
   Posts,
   PostsList,
 } from "./types";
-import path from "path";
-import { fdir } from "fdir";
-import { Cache } from "./cache";
 
 type ProcessedPost = {
   full: Post;
@@ -24,27 +24,16 @@ type ProcessedPost = {
 export async function processPosts(root: string): Promise<Posts> {
   const cache = new Cache(root);
 
-  const dirs = await new fdir()
-    .withRelativePaths()
-    .glob("**/index.md")
-    .crawl(root)
-    .withPromise();
+  const dirs = await new fdir().withRelativePaths().glob("**/index.md").crawl(root).withPromise();
 
   const posts = await Promise.all(
     dirs.map(async (item) => {
-      const {
-        post: full,
-        type,
-        id,
-        filePath,
-      } = await cache.get(path.dirname(item));
+      const { post: full, type, id, filePath } = await cache.get(path.dirname(item));
       const { title, date, content, pin, noThumbnail } = full;
 
       const errors = checkHtmlTags(content);
       if (errors.length > 0)
-        throw new Error(
-          `${filePath}: unknown html tags: ${JSON.stringify(errors)}`,
-        );
+        throw new Error(`${filePath}: unknown html tags: ${JSON.stringify(errors)}`);
 
       const meta: MetaPost = { id, title, date, pin, noThumbnail };
 
@@ -78,13 +67,9 @@ export async function processPosts(root: string): Promise<Posts> {
 
   for (let i = 0; i < posts.length; i++) {
     const { full, meta, albumPost, type, id } = posts[i];
-    const newer =
-      i > 0 && posts[i - 1].type === type ? posts[i - 1].id : undefined;
+    const newer = i > 0 && posts[i - 1].type === type ? posts[i - 1].id : undefined;
 
-    const older =
-      i < posts.length - 1 && posts[i + 1].type === type
-        ? posts[i + 1].id
-        : undefined;
+    const older = i < posts.length - 1 && posts[i + 1].type === type ? posts[i + 1].id : undefined;
 
     full.tags?.forEach((tag) => {
       const items = tags.get(tag) ?? [];
@@ -97,9 +82,7 @@ export async function processPosts(root: string): Promise<Posts> {
 
     postsList[type] ??= { items: [], pinItems: [] };
 
-    const targetPostsList = meta.pin
-      ? postsList[type].pinItems
-      : postsList[type].items;
+    const targetPostsList = meta.pin ? postsList[type].pinItems : postsList[type].items;
 
     targetPostsList.push({ ...meta, tags: full.tags });
 

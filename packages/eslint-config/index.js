@@ -87,12 +87,6 @@ export default defineConfig(
     },
   },
   {
-    ignores: [
-      "**/node_modules/",
-      "content",
-      "**/dist/",
-      "**/.*/",
-      "sites/main/*",
-    ],
+    ignores: ["**/node_modules/", "content", "**/dist/", "**/.*/", "sites/main/*"],
   },
 );

@@ -1,11 +1,10 @@
-import type { Sections } from "./types";
 import { educationalProcess } from "./educational-process";
 import { educationalWork } from "./educational-work";
-import { maSocialHumanitarian } from "./ma-social-humanitarian";
 import { main } from "./main";
 import { occupationalSafety } from "./occupational-safety";
 import { parentForum } from "./parent-forum";
 import { socialAndPsychologicalService } from "./social-and-psychological-service";
+import type { Sections } from "./types";
 
 export const sections: Sections = {
   "/(main)": main,
@@ -14,5 +13,5 @@ export const sections: Sections = {
   "/occupational-safety": occupationalSafety,
   "/social-and-psychological-service": socialAndPsychologicalService,
   "/parent-forum": parentForum,
-  "/ma-social-humanitarian": maSocialHumanitarian,
+  // "/ma-social-humanitarian": maSocialHumanitarian,
 };

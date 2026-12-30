@@ -1,4 +1,3 @@
-import type { Section } from "./types";
 import {
   Backpack,
   BookOpen,
@@ -15,6 +14,7 @@ import {
   Table2,
   TrendingUp,
 } from "lucide-react";
+import type { Section } from "./types";
 
 export const educationalProcess = [
   {

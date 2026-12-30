@@ -1,8 +1,8 @@
-import type { Post, PostType } from "posts";
-import type { ReactElement, ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { cn } from "cn";
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import type { Post, PostType } from "posts";
+import type { ReactElement, ReactNode } from "react";
 import { formatPostDate, getPostThumbnailUrl } from "~/lib/posts";
 import { PostMarkdown } from "./markdown";
 import { PostInfo } from "./post-info";

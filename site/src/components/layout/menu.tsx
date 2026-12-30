@@ -56,7 +56,7 @@ function Desktop(props: { data: SectionItem[] }) {
     <>
       <NavigationMenu.List className="flex items-center justify-center">
         {props.data.map((item, i) => (
-          <SectionMenuItem key={`${props.data}-${item.title}-${i}`} item={item} />
+          <SectionMenuItem key={`${JSON.stringify(props.data)}-${item.title}-${i}`} item={item} />
         ))}
       </NavigationMenu.List>
       <NavigationMenu.Portal>

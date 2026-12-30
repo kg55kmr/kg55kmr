@@ -1,6 +1,5 @@
-import type { EmblaCarouselType } from "embla-carousel";
-import type { ImageKitImage } from "~/server/imagekit";
 import { cn } from "cn";
+import type { EmblaCarouselType } from "embla-carousel";
 import useEmblaCarousel from "embla-carousel-react";
 import { ChevronLeftCircle, ChevronRightCircle, Circle, Download } from "lucide-react";
 import { type ComponentPropsWithRef, useEffect, useRef, useState } from "react";
@@ -8,6 +7,7 @@ import { useLightbox } from "~/hooks/use-lightbox";
 import { useImages, usePostImages } from "~/hooks/use-queries";
 import { useSlidesInView } from "~/hooks/use-slides-in-view";
 import { withSuspense } from "~/lib/with";
+import type { ImageKitImage } from "~/server/imagekit";
 
 type Props = {
   images: ImageKitImage[];

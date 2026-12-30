@@ -1,6 +1,6 @@
-import type { PostType } from "posts";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { createFileRoute, linkOptions } from "@tanstack/react-router";
+import type { PostType } from "posts";
 import { type ReactNode, Fragment, Suspense } from "react";
 import { ExternalLink, Link } from "~/components/link";
 import { Loader } from "~/components/loader";

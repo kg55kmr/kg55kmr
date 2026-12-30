@@ -1,7 +1,7 @@
-import type { ReactNode } from "react";
 import { Collapsible as CollapsiblePrimitive } from "@base-ui/react/collapsible";
 import { cn } from "cn";
 import { ChevronRight } from "lucide-react";
+import type { ReactNode } from "react";
 
 type Props = { title: string; className?: string; children: ReactNode };
 

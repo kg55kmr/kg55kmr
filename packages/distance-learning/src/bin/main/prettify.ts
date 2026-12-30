@@ -3,10 +3,7 @@ import path from "node:path";
 import { toPercent } from "../../common";
 import { glob } from "./glob.js";
 
-export async function prettify(
-  root: string = "data",
-  callback: (n: number) => void,
-) {
+export async function prettify(root: string = "data", callback: (n: number) => void) {
   let modifiedCount = 0;
 
   const files = await glob(root);
@@ -23,8 +20,7 @@ export async function prettify(
     const parsedPath = path.parse(file);
     const newName = prettyName(parsedPath.name.trim());
 
-    if (!newName.includes("Тема."))
-      throw new Error(`Missing theme: ${file}: ${newName}`);
+    if (!newName.includes("Тема.")) throw new Error(`Missing theme: ${file}: ${newName}`);
 
     if (newName === parsedPath.name) {
       print(++count);
@@ -68,8 +64,7 @@ export function prettyName(filename: string) {
   filename = filename.replace(/\s+\./g, "."); // remove spaces before dot
   filename = filename.replace(/\s+,/g, ","); // remove spaces before comma
   filename = filename.replace(reDate, "$1.$2");
-  filename =
-    filename.slice(0, 5) + filename.slice(5).replace(/\.([^,\s])/g, ". $1"); // add space after dot (skipping date)
+  filename = filename.slice(0, 5) + filename.slice(5).replace(/\.([^,\s])/g, ". $1"); // add space after dot (skipping date)
   filename = filename.replace(/,(\S)/g, ", $1"); // add space after comma
   filename = filename.replace(/\.+$/g, "");
 

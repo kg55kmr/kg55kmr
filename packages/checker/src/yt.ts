@@ -7,9 +7,7 @@ const ids = [...contentIds, ...sitesIds];
 const idsChunked = R.pipe(ids, R.splitEvery(50));
 
 const videos = await Promise.all(
-  idsChunked.map((ids) =>
-    checkVideoStatus(ids, process.env["GOOGLE_API_KEY"]!),
-  ),
+  idsChunked.map((ids) => checkVideoStatus(ids, process.env["GOOGLE_API_KEY"]!)),
 ).then((r) => r.flat());
 
 console.log(videos.filter((v) => !v.ok));

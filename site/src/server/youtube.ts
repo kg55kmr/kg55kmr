@@ -17,7 +17,7 @@ export async function requestPlaylist(id: string, limit?: number, pageToken?: st
 
   const { items, nextPageToken } = await fetch(base)
     .then((r) => r.json())
-    .then(schema.parse);
+    .then((r) => schema.parse(r));
 
   let result: YouTubeItem[] = [];
 

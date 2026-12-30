@@ -1,5 +1,5 @@
-import type { PostType } from "posts";
 import { type LinkOptions } from "@tanstack/react-router";
+import type { PostType } from "posts";
 
 export const postTypes = {
   news: {

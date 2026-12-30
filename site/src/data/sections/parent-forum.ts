@@ -1,4 +1,3 @@
-import type { Section } from "./types";
 import {
   Backpack,
   Blocks,
@@ -10,6 +9,7 @@ import {
   Map,
   Stars,
 } from "lucide-react";
+import type { Section } from "./types";
 
 export const parentForum = [
   {

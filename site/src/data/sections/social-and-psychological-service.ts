@@ -1,4 +1,3 @@
-import type { Section } from "./types";
 import {
   FileClock,
   FileText,
@@ -13,6 +12,7 @@ import {
   UserRoundCog,
   UserRoundSearch,
 } from "lucide-react";
+import type { Section } from "./types";
 
 export const socialAndPsychologicalService = [
   {

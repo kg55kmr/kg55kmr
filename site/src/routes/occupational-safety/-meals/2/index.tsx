@@ -1,5 +1,5 @@
-import { definePost } from "~/components/posts";
 import { ExternalLink } from "~/components/link";
+import { definePost } from "~/components/posts";
 import image from "./1.jpg";
 
 export default definePost({

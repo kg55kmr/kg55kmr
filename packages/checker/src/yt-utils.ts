@@ -11,7 +11,7 @@ export async function checkVideoStatus(ids: string[], apiKey: string) {
   try {
     const response = await fetch(url)
       .then((r) => r.json())
-      .then(parse.parse);
+      .then((r) => parse.parse(r));
 
     const foundIds = new Set(response.items.map((item) => item.id));
 
@@ -22,7 +22,7 @@ export async function checkVideoStatus(ids: string[], apiKey: string) {
       }))
       .flat();
   } catch (error) {
-    console.error(`Помилка при перевірці: ${error}`);
+    console.error("Помилка при перевірці:", error);
     return [];
   }
 }

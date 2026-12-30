@@ -88,7 +88,7 @@ function useInformantLetters(id: type, selectedYear: number) {
     queryFn: () =>
       fetch(`https://informant-letters.kg55kmr.vercel.app/${id}/${selectedYear}.json`)
         .then((r) => r.json())
-        .then(schema.parse),
+        .then((r) => schema.parse(r)),
   }).data;
 }
 

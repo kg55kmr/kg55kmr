@@ -5,7 +5,7 @@
     "dev": "vite dev --open",
     "build": "vite build",
     "preview": "vite preview",
-    "check": "tsc --noEmit",
+    "check": "tsrs --noEmit",
     "fetch": "oxnode --env-file=.env.local ./scripts/fetch.ts"
   },
   "dependencies": {

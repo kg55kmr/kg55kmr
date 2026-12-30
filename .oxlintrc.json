@@ -9,7 +9,8 @@
     "builtin": true,
     "browser": true
   },
-  "ignorePatterns": ["**/node_modules/", "**/dist/", "**/.*/"],
+  "ignorePatterns": ["**/node_modules/", "**/dist/", "**/.*/", "backup"],
+  "options": { "typeAware": true, "typeCheck": true },
   "rules": {
     "no-unused-vars": [
       "error",

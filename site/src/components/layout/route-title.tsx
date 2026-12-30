@@ -1,5 +1,5 @@
-import type { ReactElement } from "react";
 import { type LinkOptions, useMatches } from "@tanstack/react-router";
+import type { ReactElement } from "react";
 import { useRouteTitle } from "~/hooks/use-sections";
 import { useSticky } from "~/hooks/use-sticky";
 import { Link } from "../link";

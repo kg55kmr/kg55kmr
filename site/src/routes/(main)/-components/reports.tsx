@@ -1,8 +1,8 @@
 import type { SetOptional } from "type-fest";
-import type { ReportItem, ReportItemWithItems } from "~/data/reports-types";
 import { Accordion } from "~/components/accordion";
 import { Embed } from "~/components/embed";
 import { Tabs } from "~/components/tabs";
+import type { ReportItem, ReportItemWithItems } from "~/data/reports-types";
 
 type Props = {
   data: ReportItemWithItems[];

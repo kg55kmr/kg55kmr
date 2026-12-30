@@ -1,7 +1,7 @@
-import type { Employee, Employee2 } from "./types";
 import * as R from "rambda";
 import { dirAsset } from "~/lib/utils";
 import { staff } from "./staff";
+import type { Employee, Employee2 } from "./types";
 import { type Position } from "./types";
 
 export const photoAsset = dirAsset("images/працівники/");

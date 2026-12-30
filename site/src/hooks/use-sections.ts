@@ -1,4 +1,3 @@
-import type { FileRoutesByFullPath, FileRoutesById, FileRouteTypes } from "~/routeTree.gen";
 import {
   type StaticDataRouteOption,
   useChildMatches,
@@ -16,6 +15,7 @@ import {
   type SectionType,
   isLocalItem,
 } from "~/data/sections/types";
+import type { FileRoutesByFullPath, FileRoutesById, FileRouteTypes } from "~/routeTree.gen";
 
 export function useSections() {
   const { routesById } = useRouter();

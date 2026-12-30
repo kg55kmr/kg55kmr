@@ -3,13 +3,9 @@ import { getLessonDate } from "./getLessonDate";
 import { sortLessons } from "./parsing";
 
 test("getLessonDate", () => {
-  expect(getLessonDate("01.09. Test", "2024-2025").getTime()).toBe(
-    new Date(2024, 8, 1).getTime(),
-  );
+  expect(getLessonDate("01.09. Test", "2024-2025").getTime()).toBe(new Date(2024, 8, 1).getTime());
 
-  expect(getLessonDate("15.02. Test", "2024-2025").getTime()).toBe(
-    new Date(2025, 1, 15).getTime(),
-  );
+  expect(getLessonDate("15.02. Test", "2024-2025").getTime()).toBe(new Date(2025, 1, 15).getTime());
 });
 
 test("sortLessons", () => {

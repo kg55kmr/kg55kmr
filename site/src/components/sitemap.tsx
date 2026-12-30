@@ -1,6 +1,6 @@
 import type { LinkOptions } from "@tanstack/react-router";
-import type { FC } from "react";
 import { type LucideProps, Folder } from "lucide-react";
+import type { FC } from "react";
 import { useRouteByPath, useSectionMenu } from "~/hooks/use-sections";
 import { ExternalLink, Link } from "./link";
 

@@ -1,6 +1,6 @@
-import type { RegulatoryDocuments } from "./types";
 import { meals } from "./meals";
 import { occupationalSafety } from "./occupational-safety";
+import type { RegulatoryDocuments } from "./types";
 
 export const mainDocuments: RegulatoryDocuments = [
   {

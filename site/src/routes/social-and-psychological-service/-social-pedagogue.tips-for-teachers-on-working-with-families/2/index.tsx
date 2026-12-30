@@ -1,5 +1,5 @@
-import { definePost } from "~/components/posts";
 import { Pdf } from "~/components/pdf";
+import { definePost } from "~/components/posts";
 import pdf from "./1.pdf";
 
 export default definePost({

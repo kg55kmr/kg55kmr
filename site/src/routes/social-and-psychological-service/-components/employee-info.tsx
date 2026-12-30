@@ -1,6 +1,6 @@
-import type { Employee2 } from "~/data/employees";
 import { ExternalLink as EL } from "lucide-react";
 import { ExternalLink } from "~/components/link";
+import type { Employee2 } from "~/data/employees";
 
 type Props = {
   employee: Employee2<string>;

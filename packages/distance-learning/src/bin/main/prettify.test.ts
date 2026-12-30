@@ -5,9 +5,7 @@ import { prettify, prettyName } from "./prettify";
 import { tmpdirTest } from "./tmpdir";
 
 test("prettyName", () => {
-  const r = prettyName(
-    "01.01 12345.Тема.___123  ¬ ,abc система. копия Копія...",
-  );
+  const r = prettyName("01.01 12345.Тема.___123  ¬ ,abc система. копия Копія...");
   expect(r).toBe("01.01. 12345. Тема. 123, abc система.");
 });
 

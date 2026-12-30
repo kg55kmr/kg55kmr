@@ -1,6 +1,6 @@
+import imageSize from "image-size";
 import type { Image } from "~/components/gallery";
 import type { ImageKitImage } from "~/server/imagekit";
-import imageSize from "image-size";
 
 export function toGalleryImage(image: ImageKitImage): Image {
   return {

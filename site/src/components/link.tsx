@@ -1,6 +1,6 @@
-import type { AnchorHTMLAttributes } from "react";
 import { type LinkComponent, createLink } from "@tanstack/react-router";
 import { cn } from "cn";
+import type { AnchorHTMLAttributes } from "react";
 
 type AnchorProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   unstyled?: boolean;

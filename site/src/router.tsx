@@ -23,10 +23,6 @@ export function getRouter() {
 }
 
 declare module "@tanstack/react-router" {
-  interface Register {
-    router: ReturnType<typeof createRouter>;
-  }
-
   interface StaticDataRouteOption {
     title?: string | TitleFn;
     shortTitle?: string;
@@ -39,6 +35,12 @@ declare module "@tanstack/react-router" {
       thumbnail: string;
       dev?: true;
     };
+  }
+}
+
+declare module "@tanstack/router-core" {
+  interface Register {
+    router: ReturnType<typeof createRouter>;
   }
 }
 

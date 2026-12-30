@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/oxfmt/configuration_schema.json",
   "endOfLine": "crlf",
+  "sortImports": { "newlinesBetween": false },
   "htmlWhitespaceSensitivity": "ignore",
   "sortTailwindcss": true
 }

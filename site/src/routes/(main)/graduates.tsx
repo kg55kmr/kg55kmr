@@ -1,5 +1,5 @@
-import type { InferFilename } from "~/lib/utils";
 import { createFileRoute } from "@tanstack/react-router";
+import type { InferFilename } from "~/lib/utils";
 import { dirAsset } from "~/lib/utils";
 
 export const Route = createFileRoute("/(main)/graduates")({

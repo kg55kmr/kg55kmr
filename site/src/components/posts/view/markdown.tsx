@@ -41,6 +41,7 @@ export function PostMarkdown(props: Props) {
         options={{
           overrides: components,
         }}
+        // oxlint-disable-next-line react/no-children-prop
         children={props.content}
         className="content font-roboto-condensed text-lg sm:text-xl"
       />

@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
 import { useHydrated } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import { useMediaMatch } from "rooks";
 import { type BreakpointType, breakpoints } from "~/lib/breakpoints";
 

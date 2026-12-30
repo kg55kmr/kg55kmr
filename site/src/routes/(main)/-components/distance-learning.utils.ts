@@ -1,5 +1,5 @@
-import type { Ref } from "react";
 import { type Lesson, getLessonDate } from "distance-learning";
+import type { Ref } from "react";
 
 export type LessonData = {
   date: string;

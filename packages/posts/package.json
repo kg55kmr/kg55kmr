@@ -8,8 +8,7 @@
     "./src/dev.ts"
   ],
   "scripts": {
-    "build": "tsx --env-file=../../site/.env.local ./src/main",
-    "format": "oxfmt ../../../posts/**/*.md"
+    "build": "oxnode --env-file=../../site/.env.local ./src/main"
   },
   "dependencies": {
     "@imagekit/nodejs": "^7.15.0",

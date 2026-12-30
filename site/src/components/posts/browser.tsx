@@ -1,8 +1,8 @@
-import type { MetaPost, MetaPostContent, PostType } from "posts";
 import { Accordion } from "@base-ui/react/accordion";
 import { type LinkOptions, Link } from "@tanstack/react-router";
 import { cn } from "cn";
 import { ChevronUp, Search } from "lucide-react";
+import type { MetaPost, MetaPostContent, PostType } from "posts";
 import { type ReactElement, useRef, useState } from "react";
 import { useStickyOffset } from "~/hooks/use-sticky";
 import { monthsNominative } from "~/lib/months";

@@ -1,6 +1,6 @@
-import type { ChronologyEntry, ChronologyGroup } from "~/components/chronology";
 import { createFileRoute } from "@tanstack/react-router";
 import { cn } from "cn";
+import type { ChronologyEntry, ChronologyGroup } from "~/components/chronology";
 import { Chronology } from "~/components/chronology";
 import { academicYear } from "~/data/common";
 

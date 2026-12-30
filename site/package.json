@@ -6,9 +6,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "check": "tsc --noEmit",
-    "lint": "eslint --fix",
-    "format": "oxfmt .",
-    "fetch": "tsx --env-file=.env.local ./scripts/fetch.ts"
+    "fetch": "oxnode --env-file=.env.local ./scripts/fetch.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
@@ -50,8 +48,9 @@
   "devDependencies": {
     "@rolldown/plugin-babel": "^0.3.2",
     "@tailwindcss/vite": "^4.3.5",
+    "@tanstack/eslint-plugin-router": "^1.163.1",
     "@tanstack/react-router-devtools": "^1.167.5",
-    "@types/papaparse": "^5.5.3",
+    "@tanstack/router-core": "^1.173.1",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",

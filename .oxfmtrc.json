@@ -3,5 +3,6 @@
   "endOfLine": "crlf",
   "sortImports": { "newlinesBetween": false },
   "htmlWhitespaceSensitivity": "ignore",
-  "sortTailwindcss": true
+  "sortTailwindcss": true,
+  "ignorePatterns": ["routeTree.gen.ts"]
 }

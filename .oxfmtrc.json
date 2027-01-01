@@ -4,5 +4,5 @@
   "sortImports": { "newlinesBetween": false },
   "htmlWhitespaceSensitivity": "ignore",
   "sortTailwindcss": true,
-  "ignorePatterns": ["routeTree.gen.ts"]
+  "ignorePatterns": ["routeTree.gen.ts", "static-assets.d.ts"]
 }

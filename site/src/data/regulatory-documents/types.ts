@@ -17,6 +17,7 @@ export type RegulatoryDocumentSection = {
 export function isItem(
   items: RegulatoryItem[] | RegulatoryDocumentSection[],
 ): items is RegulatoryItem[] {
+  if (items.length === 0) return true;
   const first = items[0];
   return typeof first === "string" || !("section" in first);
 }

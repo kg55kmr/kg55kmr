@@ -38,10 +38,4 @@ declare module "@tanstack/react-router" {
   }
 }
 
-declare module "@tanstack/router-core" {
-  interface Register {
-    router: ReturnType<typeof createRouter>;
-  }
-}
-
 type TitleFn = (data: { params?: unknown; search?: unknown }) => string;

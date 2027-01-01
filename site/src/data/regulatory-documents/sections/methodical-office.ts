@@ -1,6 +1,6 @@
-import type { RegulatoryDocumentSection } from "./types";
+import type { RegulatoryDocumentSection } from "../types";
 
-export const methodicalOffice: RegulatoryDocumentSection = {
+export const documents: RegulatoryDocumentSection = {
   section: "",
   items: [
     "Закон-ВРУ-05.09.2017-2145-VIII",

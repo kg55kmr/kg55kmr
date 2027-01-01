@@ -14,10 +14,14 @@ export type RegulatoryDocumentSection = {
   items: RegulatoryItem[] | RegulatoryDocumentSection[];
 };
 
-export function isItem(
+export function isItems(
   items: RegulatoryItem[] | RegulatoryDocumentSection[],
 ): items is RegulatoryItem[] {
   if (items.length === 0) return true;
   const first = items[0];
   return typeof first === "string" || !("section" in first);
+}
+
+export function isLegacyItem(item: RegulatoryItem): item is LegacyItem {
+  return typeof item === "object" && "url" in item;
 }

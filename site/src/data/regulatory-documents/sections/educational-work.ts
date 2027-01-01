@@ -1,6 +1,6 @@
-import type { RegulatoryDocuments } from "./types";
+import type { RegulatoryDocuments } from "../types";
 
-export const educationalWork: RegulatoryDocuments = [
+export const documents: RegulatoryDocuments = [
   {
     section: "Основні",
     items: [

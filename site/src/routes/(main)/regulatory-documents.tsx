@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { RegulatoryDocuments } from "~/components/regulatory-documents";
-import { mainDocuments } from "~/data/regulatory-documents";
+import { documents } from "~/data/regulatory-documents/sections/main";
 
 export const Route = createFileRoute("/(main)/regulatory-documents")({
   component: RouteComponent,
@@ -10,5 +10,5 @@ export const Route = createFileRoute("/(main)/regulatory-documents")({
 });
 
 function RouteComponent() {
-  return <RegulatoryDocuments items={mainDocuments} />;
+  return <RegulatoryDocuments items={documents} />;
 }

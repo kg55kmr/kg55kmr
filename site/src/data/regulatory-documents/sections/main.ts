@@ -1,8 +1,8 @@
-import { meals } from "./meals";
-import { occupationalSafety } from "./occupational-safety";
-import type { RegulatoryDocuments } from "./types";
+import type { RegulatoryDocuments } from "../types";
+import { documents as meals } from "./meals";
+import { documents as occupationalSafety } from "./occupational-safety";
 
-export const mainDocuments: RegulatoryDocuments = [
+export const documents: RegulatoryDocuments = [
   {
     section: "Основні нормативні документи, необхідні для роботи школи",
     items: [

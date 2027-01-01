@@ -1,6 +1,6 @@
-import type { RegulatoryDocumentSection } from "./types";
+import type { RegulatoryDocumentSection } from "../types";
 
-export const meals: RegulatoryDocumentSection = {
+export const documents: RegulatoryDocumentSection = {
   section: "Харчування",
   items: [
     "Постанова-КМУ-24.03.2021-305",

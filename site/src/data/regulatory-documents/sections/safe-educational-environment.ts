@@ -1,6 +1,6 @@
-import type { RegulatoryDocuments } from "./types";
+import type { RegulatoryDocuments } from "../types";
 
-export const safeEducationalEnvironment: RegulatoryDocuments = [
+export const documents: RegulatoryDocuments = [
   {
     section: "",
     items: [

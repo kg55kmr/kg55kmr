@@ -1,6 +1,6 @@
-import type { RegulatoryDocumentSection } from "./types";
+import type { RegulatoryDocumentSection } from "../types";
 
-export const socialPedagogue: RegulatoryDocumentSection[] = [
+export const documents: RegulatoryDocumentSection[] = [
   {
     section: "Основні",
     items: [

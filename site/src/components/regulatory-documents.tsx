@@ -1,8 +1,10 @@
 import { Fragment } from "react/jsx-runtime";
+import { toLink } from "~/data/regulatory-documents/links";
 import {
   type RegulatoryDocumentSection,
   type RegulatoryDocuments as RegulatoryDocumentsType,
-  isItem,
+  type RegulatoryItem,
+  isItems,
 } from "~/data/regulatory-documents/types";
 import { ExternalLink } from "./link";
 import { Tabs } from "./tabs";
@@ -24,12 +26,12 @@ export function RegulatoryDocuments(props: { items: RegulatoryDocumentsType }) {
 }
 
 function Items({ section }: { section: RegulatoryDocumentSection }) {
-  if (isItem(section.items))
+  if (isItems(section.items))
     return (
       <ul className="ml-8 list-disc">
-        {section.items.map((v, i) => (
+        {section.items.map((item, i) => (
           <li key={i.toString()}>
-            <ExternalLink href={v.url}>{v.title}</ExternalLink>
+            <Item item={item} />
           </li>
         ))}
       </ul>
@@ -41,4 +43,9 @@ function Items({ section }: { section: RegulatoryDocumentSection }) {
       <Items section={item} />
     </Fragment>
   ));
+}
+
+function Item(props: { item: RegulatoryItem }) {
+  const { text, href } = toLink(props.item);
+  return <ExternalLink href={href}>{text}</ExternalLink>;
 }

@@ -1,6 +1,6 @@
-import type { RegulatoryDocumentSection } from "./types";
+import type { RegulatoryDocumentSection } from "../types";
 
-export const civilProtection: RegulatoryDocumentSection = {
+export const documents: RegulatoryDocumentSection = {
   section: "Цивільний захист",
   items: [
     "Кодекс-ВРУ-02.10.2012-5403-VI",

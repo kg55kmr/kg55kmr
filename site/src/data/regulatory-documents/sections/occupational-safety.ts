@@ -1,7 +1,7 @@
-import { civilProtection } from "./civil-protection";
-import type { RegulatoryDocuments } from "./types";
+import type { RegulatoryDocuments } from "../types";
+import { documents as civilProtection } from "./civil-protection";
 
-export const occupationalSafety: RegulatoryDocuments = [
+export const documents: RegulatoryDocuments = [
   {
     section: "Закони України",
     items: [

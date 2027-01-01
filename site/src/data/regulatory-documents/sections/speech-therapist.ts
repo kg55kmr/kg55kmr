@@ -1,6 +1,6 @@
-import type { RegulatoryDocumentSection } from "./types";
+import type { RegulatoryDocumentSection } from "../types";
 
-export const speechTherapist: RegulatoryDocumentSection[] = [
+export const documents: RegulatoryDocumentSection[] = [
   {
     section: "",
     items: [

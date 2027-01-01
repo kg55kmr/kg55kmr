@@ -1,6 +1,6 @@
-import type { RegulatoryDocumentSection } from "./types";
+import type { RegulatoryDocumentSection } from "../types";
 
-export const nationalAndPatrioticEducation: RegulatoryDocumentSection = {
+export const documents: RegulatoryDocumentSection = {
   section: "Національно-патріотичне виховання",
   items: [
     "Указ-Президент-27.09.2021-487/2021",

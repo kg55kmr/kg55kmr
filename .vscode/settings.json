@@ -1,5 +1,4 @@
 {
-  "js/ts.tsdk.path": "./node_modules/typescript",
   "tailwindCSS.classFunctions": ["cn"],
   "tailwindCSS.classAttributes": [".*class.*"],
   "editor.unicodeHighlight.allowedLocales": {

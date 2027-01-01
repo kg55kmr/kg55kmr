@@ -13,8 +13,8 @@
     },
     {
       "type": "shell",
-      "command": "pnpm -r check",
-      "label": "check",
+      "command": "pnpm -r typecheck",
+      "label": "typecheck",
       "presentation": {
         "reveal": "always",
         "close": true
